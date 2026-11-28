@@ -528,6 +528,25 @@ DTSTART:20261201T020000Z
 DTEND:20261201T030000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:adult-shinny-hockey-castle-2026-11-30@community.gamechangersai.org
+DTSTAMP:20261128T161405Z
+LAST-MODIFIED:20261128T161405Z
+SUMMARY:Shinny Hockey at The Rink at Castle — Ages 16+
+DESCRIPTION:Co-ed pickup ice hockey for players ages 16 and older. Reserve 
+ through the organizer’s form and select the Age 16 and Up division.\n\nC
+ ost: $25 to play.\n\nSource: The Rink at Castle — dated Shinny Hockey re
+ gistration\nhttps://docs.google.com/forms/d/e/1FAIpQLSd4UFJGturyjgHsdy8vK9
+ NSqSJNgr7K-VECO8r1x4ZjztXjdw/viewform
+LOCATION:The Rink at Castle\, 3450 D Street\, Atwater\, CA 95301
+CATEGORIES:Sports
+URL:https://docs.google.com/forms/d/e/1FAIpQLSd4UFJGturyjgHsdy8vK9NSqSJNgr7
+ K-VECO8r1x4ZjztXjdw/viewform
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20261201T033000Z
+DTEND:20261201T043000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:atwater-fire-police-toy-registration-deadline-2026-12-01@community.game
  changersai.org
 DTSTAMP:20261128T161405Z

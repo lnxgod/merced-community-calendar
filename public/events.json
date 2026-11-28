@@ -3438,6 +3438,20 @@
       "sourceName": "Merced Theatre",
       "timeNote": "Date updated from October 30, 2026 to February 19, 2027 to match the venue’s current ticket listing. Starts at 8 p.m. Pacific; end time is not published.",
       "id": "nineteen-minutes-later-2026-10-30"
+    },
+    {
+      "id": "adult-shinny-hockey-castle-2026-11-30",
+      "title": "Shinny Hockey at The Rink at Castle — Ages 16+",
+      "date": "2026-11-30",
+      "startTime": "19:30",
+      "endTime": "20:30",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Co-ed pickup ice hockey for players ages 16 and older. Reserve through the organizer’s form and select the Age 16 and Up division.",
+      "cost": "$25 to play.",
+      "sourceName": "The Rink at Castle — dated Shinny Hockey registration",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4UFJGturyjgHsdy8vK9NSqSJNgr7K-VECO8r1x4ZjztXjdw/viewform"
     }
   ],
   "dropOffLocations": [
