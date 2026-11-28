@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:02:42.652888+00:00",
+  "updatedAt": "2026-11-28T16:14:05.673924+00:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -51,21 +51,6 @@
       "timeNote": "Dates describe the season. Daily skating hours, holiday exceptions and ticket details have yet to be published.",
       "sourceName": "The Rink at Castle — Thunderbird Community Partner",
       "sourceUrl": "https://therinkatcastle.com/"
-    },
-    {
-      "id": "kids-discovery-story-puppet-theatre-2026-11-27",
-      "title": "Story Time and Puppet Theatre — Kids Discovery Station",
-      "date": "2026-11-27",
-      "startTime": "11:30",
-      "endTime": "12:00",
-      "city": "Merced",
-      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
-      "category": "Library & learning",
-      "description": "Story time with puppet theatre and dancing in Little Explorers Planet, designed for children ages 2–5 and their caregivers. The organizer says visitors can order the book of the day for free at the end of the program. Sponsored by Rotary Club of Merced.",
-      "cost": "Included with general admission: $7 per adult and child over 12 months; free for museum members. Children under 12 months receive free admission.",
-      "sourceName": "Kids Discovery Station",
-      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/story-time-and-puppet-theatre-2026-11-06-11-30",
-      "timeNote": "This date and full session time are explicitly listed in the organizer’s Other dates view. Check the organizer for changes."
     },
     {
       "title": "Merced Flea & Farmers Market",
@@ -152,6 +137,20 @@
       "id": "bear-creek-ukulele-society-group-jam-2026-11-28"
     },
     {
+      "id": "rink-at-castle-ribbon-cutting-2026-11-28",
+      "title": "Grand Opening Ribbon Cutting at The Rink at Castle",
+      "date": "2026-11-28",
+      "startTime": "12:45",
+      "endTime": "13:00",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "Join the ribbon cutting for the outdoor ice rink at Castle. The Small Business Saturday vendor fair follows separately at 4 p.m.",
+      "cost": "The organizer lists no separate admission price for the ceremony.",
+      "sourceName": "The Rink at Castle",
+      "sourceUrl": "https://therinkatcastle.com/"
+    },
+    {
       "id": "marketplace-at-merced-santa-arrival-2026-11-28",
       "title": "Santa’s Arrival at Marketplace at Merced",
       "date": "2026-11-28",
@@ -218,7 +217,7 @@
       "location": "The Mainzer, 655 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
       "description": "Stand-up comedy from Merced-area performers. Doors open at 6 p.m. Guests under 18 may attend with a parent or guardian.",
-      "cost": "The box office lists $20–$60 across ticket options.",
+      "cost": "The box office lists $15–$60 for in-person tickets.",
       "sourceName": "The Mainzer box office",
       "sourceUrl": "https://holdmyticket.com/event/468484"
     },
@@ -236,6 +235,20 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "Free admission; parking $2 per car",
       "id": "atwater-flea-farmers-market-2026-11-29"
+    },
+    {
+      "id": "earthworks-clayclub-hanging-snowflake-2026-11-29",
+      "title": "ClayClub: Hanging Snowflake — EarthWorks ClaySpace",
+      "date": "2026-11-29",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Youth drop-off workshop to make a hanging clay snowflake. No prior experience required. Registration closes November 28 at 10:30 a.m.",
+      "cost": "$35 plus an $0.88 ticket service fee.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-hanging-snowflake"
     },
     {
       "id": "queer-craft-meetup-merced-2026-11-29",
@@ -354,6 +367,36 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19431&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "youth-shinny-hockey-castle-2026-11-30",
+      "title": "Shinny Hockey at The Rink at Castle — Ages 12–15",
+      "date": "2026-11-30",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Co-ed pickup ice hockey for players ages 12 to 15. Use the rink’s reservation form and select the youth division.",
+      "cost": "Youth players $20 on the division registration form. The rink lists $5 for spectators.",
+      "sourceName": "The Rink at Castle — Shinny Hockey registration",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd4UFJGturyjgHsdy8vK9NSqSJNgr7K-VECO8r1x4ZjztXjdw/viewform"
+    },
+    {
+      "id": "atwater-youth-basketball-registration-deadline-2026-12-01",
+      "title": "Last Day to Register — Atwater Youth Basketball",
+      "date": "2026-12-01",
+      "startTime": null,
+      "endTime": null,
+      "city": "Atwater",
+      "location": "Atwater Community Center, 760 E Bellevue Road, Atwater, CA",
+      "category": "Sports",
+      "description": "City youth basketball registration is open online or in person, while spaces remain. Divisions are offered for grades 1–8 in the 2026–27 school year. Games and practices will be held at the Veterans Park Youth Center Gym.",
+      "cost": "$80 for Atwater residents and $105 for nonresidents.",
+      "sourceUrl": "https://secure.rec1.com/CA/atwater-ca/catalog",
+      "sourceName": "City of Atwater Recreation & Community Events",
+      "timeNote": "December 1 is the last registration date. The city lists weekday in-person registration from 8 a.m. to 5 p.m. and does not specify an online cutoff.",
+      "allDay": true
     },
     {
       "id": "merced-pd-walmart-toy-drop-off-2026-12-01",
@@ -703,6 +746,49 @@
       "timeNote": "Doors open at 5 p.m."
     },
     {
+      "id": "uc-merced-basketball-doubleheader-2026-12-03",
+      "title": "UC Merced Basketball Doubleheader vs. Cal Poly Pomona",
+      "date": "2026-12-03",
+      "startTime": "17:30",
+      "endTime": "21:30",
+      "city": "Merced",
+      "location": "Joseph Edward Gallo Recreation Center, 5200 North Lake Road, Merced, CA 95343",
+      "category": "Sports",
+      "description": "The UC Merced women tip off at 5:30 p.m. and the men at 7:30 p.m. against Cal Poly Pomona. Spectator parking is in the Bellevue Lot. A weekday parking permit is required.",
+      "cost": "Listed ticket prices are $10 for adults, $7 for UC Merced faculty and staff, and $5 for UC Merced graduate students and non-UC Merced students. Children 12 and under are free.",
+      "timeNote": "The ticket office lists the end time for the doubleheader. Individual game lengths can vary.",
+      "sourceName": "UC Merced Athletics ticket office",
+      "sourceUrl": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-cal-poly-pomona-hbirik"
+    },
+    {
+      "id": "earthworks-adult-clayclub-party-platter-2026-12-03",
+      "title": "Adult ClayClub: Party Platter — EarthWorks ClaySpace",
+      "date": "2026-12-03",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Glaze a ceramic platter and choose a wine or whiskey tasting. Ages 21 and up with valid ID. Register by December 2 at 6 p.m.",
+      "cost": "$90 for either tasting option.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/adult-clayclub-party-platter"
+    },
+    {
+      "id": "nk-designs-board-2026-12-03",
+      "title": "Holiday Charcuterie Board Workshop",
+      "date": "2026-12-03",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Merced",
+      "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
+      "category": "Arts & theatre",
+      "description": "Design, stain and paint a serving board with a choice of handles. Advance registration is required.",
+      "cost": "Including ticket fees, the medium board is $51.25, the large board is $61.50 and the round board is $66.63.",
+      "sourceName": "NK Designs & Gifts",
+      "sourceUrl": "https://www.nkdesignsgifts.com/events/holiday-charcuterie-board-6"
+    },
+    {
       "id": "harvest-time-perishable-food-pickup-2026-12-04",
       "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
       "date": "2026-12-04",
@@ -730,6 +816,20 @@
       "cost": "Free; no registration.",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19353&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "earthworks-kids-wheel-2026-12-04",
+      "title": "Kids’ Pottery Wheel — EarthWorks ClaySpace",
+      "date": "2026-12-04",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A drop-off pottery wheel lesson for ages 6–16. Students choose a keepsake and do not keep their practice pieces. Register by December 3 at 10:30 a.m.",
+      "cost": "$35 per participant.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/kids-wheel-23"
     },
     {
       "id": "kids-discovery-story-puppet-theatre-2026-12-04",
@@ -761,6 +861,20 @@
       "cost": "Free"
     },
     {
+      "id": "earthworks-ornament-party-afternoon-2026-12-04",
+      "title": "Family Ornament Party — EarthWorks ClaySpace",
+      "date": "2026-12-04",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Choose and glaze two ornaments. Designed for ages 4 and up. Register by December 3 at 11 p.m. The studio expects fired pieces to be ready for pickup in about two weeks.",
+      "cost": "$25 for ages 4–12 and $30 for ages 13 and up.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/ornament-party"
+    },
+    {
       "id": "nk-designs-wip-craft-night-2026-12-04",
       "title": "W.I.P. Craft Night — NK Designs & Gifts",
       "date": "2026-12-04",
@@ -787,6 +901,20 @@
       "cost": "$10 registration fee.",
       "sourceName": "Life Place Church — official event registration",
       "sourceUrl": "https://lifeplace.churchcenter.com/registrations/events/3995320"
+    },
+    {
+      "id": "mainzer-die-hard-movie-2026-12-04",
+      "title": "Die Hard — Movie at Mainzer",
+      "date": "2026-12-04",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Merced",
+      "location": "Mainzer, upstairs cinema, 655 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Mainzer screens Die Hard in its upstairs cinema. The venue welcomes all ages. Doors open at 5:30 p.m.",
+      "cost": "$7.58 general admission including fees.",
+      "sourceName": "Mainzer box office",
+      "sourceUrl": "https://tickets.holdmyticket.com/tickets/469239"
     },
     {
       "id": "merced-chess-club-marketplace-free-play-2026-12-04",
@@ -878,6 +1006,21 @@
       "sourceUrl": "https://www.tix.com/ticket-sales/mccd/4916/event/1492861"
     },
     {
+      "id": "learn-to-play-hockey-castle-2026-12-05",
+      "title": "Learn to Play Hockey at The Rink at Castle",
+      "date": "2026-12-05",
+      "startTime": "06:00",
+      "endTime": "08:00",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Beginner ice hockey lesson with a chance to play a scrimmage. Space is limited. Sign up for the specific session with the rink.",
+      "cost": "Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 off each session when signing up for five or more.",
+      "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
+      "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
+    },
+    {
       "id": "breakfast-with-the-grinch-atwater-2026-12-05",
       "title": "Breakfast with the Grinch — Leo’s Legacy",
       "date": "2026-12-05",
@@ -964,6 +1107,20 @@
       "sourceUrl": "https://www.nkdesignsgifts.com/events/beginner-english-paper-piecing-hexies-by-hand"
     },
     {
+      "id": "earthworks-festive-family-fun-with-elves-2026-12-05",
+      "title": "Festive Family Fun with Elves — EarthWorks ClaySpace",
+      "date": "2026-12-05",
+      "startTime": "11:00",
+      "endTime": "12:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Paint take-home ceramic holiday pieces, sing and hear stories with visiting elves. The first youth ticket includes one adult. Child drop-off is permitted with emergency contact information. The studio requests one adult per two youth artists. Register by December 4 at 7 p.m.",
+      "cost": "$40 for the first youth with an adult, $25 for each additional youth.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/festive-family-fun-with-elves"
+    },
+    {
       "id": "atwater-city-fire-tri-tip-dinner-2026-12-05",
       "title": "Atwater City Fire Tri-Tip Dinner for Four",
       "date": "2026-12-05",
@@ -976,6 +1133,21 @@
       "cost": "$60 per dinner ticket, which serves four people.",
       "sourceName": "City of Atwater",
       "sourceUrl": "https://www.atwater.org/event/atwater-city-fire-fundraiser/"
+    },
+    {
+      "id": "uc-merced-basketball-doubleheader-2026-12-05",
+      "title": "UC Merced Basketball Doubleheader vs. Cal State LA",
+      "date": "2026-12-05",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "Joseph Edward Gallo Recreation Center, 5200 North Lake Road, Merced, CA 95343",
+      "category": "Sports",
+      "description": "The UC Merced women tip off at 1:00 p.m. and the men at 3:00 p.m. against Cal State LA. Spectator parking is in the Bellevue Lot.",
+      "cost": "Listed ticket prices are $10 for adults, $7 for UC Merced faculty and staff, and $5 for UC Merced graduate students and non-UC Merced students. Children 12 and under are free.",
+      "timeNote": "The ticket office lists the end time for the doubleheader. Individual game lengths can vary.",
+      "sourceName": "UC Merced Athletics ticket office",
+      "sourceUrl": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-cal-state-la-a9a8j0"
     },
     {
       "id": "downtown-merced-christmas-parade-2026-12-05",
@@ -1020,6 +1192,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19295&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "earthworks-carved-ornaments-2026-12-05",
+      "title": "Carved Ornaments — EarthWorks ClaySpace",
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Hand-build and decorate up to three clay ornaments. Designed for ages 12 and up. Pieces are fired for pickup in approximately four weeks.",
+      "cost": "$50 for the workshop.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/carved-ornaments-2"
     },
     {
       "id": "ebony-socialites-black-white-ball-2026-12-05",
@@ -1224,6 +1410,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19432&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "nk-designs-social-2026-12-07",
+      "title": "Small Business Social and Potluck at NK Designs",
+      "date": "2026-12-07",
+      "startTime": "18:00",
+      "endTime": "19:30",
+      "city": "Merced",
+      "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Local business owners and visitors can meet over a potluck and exchange ideas. Bring business cards and register for visitors’ night on the organizer’s page.",
+      "cost": "Free visitors’ night ticket.",
+      "sourceName": "NK Designs & Gifts",
+      "sourceUrl": "https://www.nkdesignsgifts.com/events/small-business-social-potlock"
     },
     {
       "id": "merced-county-supervisors-2026-12-08",
@@ -1495,6 +1695,21 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18660&month=11&year=2026&day=7&calType=0"
     },
     {
+      "id": "publicly-engaged-humanities-uc-merced-2026-12-10",
+      "title": "Publicly Engaged Humanities — A Talk with UCLA’s David D. Kim",
+      "date": "2026-12-10",
+      "startTime": "14:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "UC Merced, Classroom and Office Building 2, Room 295, 5200 North Lake Road, Merced, CA 95343",
+      "category": "Library & learning",
+      "description": "David D. Kim discusses UCLA’s approach to community and publicly engaged humanities. UC Merced’s Center for the Humanities welcomes community members through its public RSVP form.",
+      "cost": "The university offers an RSVP form and does not list an admission fee.",
+      "sourceName": "UC Merced Center for the Humanities",
+      "sourceUrl": "https://centerforhumanities.ucmerced.edu/events/advocating-community-and-publicly-engaged-humanities-holistically-deep-dive-ucla%E2%80%99s-strategy",
+      "timeNote": "The university lists a 2 p.m. start. It has not confirmed an end time."
+    },
+    {
       "id": "teen-nintendo-switch-merced-library-2026-12-10",
       "title": "Teens: Nintendo Switch — Merced Main Library",
       "date": "2026-12-10",
@@ -1536,6 +1751,21 @@
       "sourceName": "A/BC Productions (Atwater & Buhach Colony Theatre)",
       "timeNote": "The start shown is the first ticketed tour of the day. Check Eventbrite for additional departures and availability.",
       "cost": "$18 per person. Choose a timed ticket on Eventbrite and check the final total."
+    },
+    {
+      "id": "merced-college-jazz-collective-2026-12-10",
+      "title": "The Jazz Collective — Merced College Jazz Ensemble",
+      "date": "2026-12-10",
+      "startTime": "19:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College Theater, 3600 M Street, Merced, CA",
+      "category": "Arts & performances",
+      "description": "The Jazz Collective performs at Merced College. The box office opens one hour before the performance. Parking permits are not required in lots P5 and P7.",
+      "cost": "$16.50 general admission including fees. $11.50 including fees for students, seniors, military, children and Merced College employees.",
+      "sourceUrl": "https://www.tix.com/ticket-sales/mccd/4916/event/1492862",
+      "sourceName": "Merced College box office",
+      "timeNote": "The box office lists a 7 p.m. start and does not give an end time."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-11",
@@ -1626,6 +1856,34 @@
       "cost": "$18 per person. Choose a timed ticket on Eventbrite and check the final total."
     },
     {
+      "id": "mainzer-elf-movie-2026-12-11",
+      "title": "Elf — Movie at Mainzer",
+      "date": "2026-12-11",
+      "startTime": "18:00",
+      "endTime": "20:15",
+      "city": "Merced",
+      "location": "Mainzer, upstairs cinema, 655 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Mainzer screens Elf in its upstairs cinema. The venue welcomes all ages. Doors open at 5:30 p.m.",
+      "cost": "$7.58 general admission including fees.",
+      "sourceName": "Mainzer box office",
+      "sourceUrl": "https://tickets.holdmyticket.com/tickets/468933"
+    },
+    {
+      "id": "nk-designs-paint-2026-12-11",
+      "title": "Guided Winter Canvas Painting at NK Designs",
+      "date": "2026-12-11",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Merced",
+      "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
+      "category": "Arts & theatre",
+      "description": "Artist Karen McComb leads a beginner-friendly paint night. The organizer describes a snowman project, while its ticket selector says “Cozy Owl.” Confirm the design when registering.",
+      "cost": "A ticket is $35.88 including the listed service fee.",
+      "sourceName": "NK Designs & Gifts",
+      "sourceUrl": "https://www.nkdesignsgifts.com/events/happy-snowman-canvas-paint"
+    },
+    {
       "id": "its-a-wonderful-life-merced-2026-12-11",
       "title": "It’s a Wonderful Life — Movie",
       "date": "2026-12-11",
@@ -1667,6 +1925,21 @@
       "cost": "Online prices including fees are $16.50 general and $11.50 discounted for children, students, seniors, military and Merced College employees.",
       "sourceUrl": "https://www.mccd.edu/event/merced-college-jazz-ensemble-fall-2026-concert/",
       "sourceName": "Merced College"
+    },
+    {
+      "id": "learn-to-play-hockey-castle-2026-12-12",
+      "title": "Learn to Play Hockey at The Rink at Castle",
+      "date": "2026-12-12",
+      "startTime": "07:30",
+      "endTime": "09:30",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Beginner ice hockey lesson with a chance to play a scrimmage. Space is limited. Sign up for the specific session with the rink.",
+      "cost": "Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 off each session when signing up for five or more.",
+      "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
+      "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
     },
     {
       "title": "Merced Flea & Farmers Market",
@@ -1712,6 +1985,20 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18506&month=11&year=2026&day=7&calType=0"
     },
     {
+      "id": "earthworks-pups-and-pots-2026-12-12",
+      "title": "Pups and Pots: SPCA Art & Adoption Fundraiser — EarthWorks ClaySpace",
+      "date": "2026-12-12",
+      "startTime": "10:00",
+      "endTime": "13:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Meet adoptable dogs and take part in family-friendly ceramic art activities. Half the event proceeds support the SPCA. The studio lists December 11 at 6 p.m. as the art ticket deadline and suggests allowing an hour per activity.",
+      "cost": "Art activities cost $15 for a painted pawprint, $25 for a pet bowl or $35 for a puppy pinch pot. General visitor admission is not specified.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/pups-and-pots"
+    },
+    {
       "id": "new-beginnings-holiday-bake-sale-gift-shoppe-2026-12-12",
       "title": "Holiday Bake Sale & Gift Shoppe — New Beginnings",
       "date": "2026-12-12",
@@ -1755,6 +2042,20 @@
       "sourceUrl": "https://moessidekickstkd.com/#christmas-wonderland"
     },
     {
+      "id": "nk-designs-throw-2026-12-12",
+      "title": "Chunky Handknit Throw Workshop",
+      "date": "2026-12-12",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "city": "Merced",
+      "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
+      "category": "Arts & theatre",
+      "description": "Learn to hand-knit a throw and choose a yarn color at the workshop. Advance registration is required. Check the ticket page for available places.",
+      "cost": "The workshop is $92.25 including the ticket fee. The $10.25 make-it-for-me option is an add-on to the workshop ticket.",
+      "sourceName": "NK Designs & Gifts",
+      "sourceUrl": "https://www.nkdesignsgifts.com/events/chunky-handknit-throw-27"
+    },
+    {
       "id": "drop-in-digital-help-merced-library-2026-12-12",
       "title": "Drop-In Digital Help — Merced Library",
       "date": "2026-12-12",
@@ -1767,6 +2068,21 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19296&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "mujeres-sabias-merced-2026-12-12",
+      "title": "Mujeres Sabias — Spanish-Language Women’s Faith Gathering",
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "1147 West Drive, Merced, CA 95341",
+      "category": "Festivals & community",
+      "description": "Iglesia de Cristo Nueva Esperanza invites women to a Spanish-language gathering about faith, family and community. Tickets are available on the organizer’s event page.",
+      "cost": "The organizer’s ticket listing shows $0 admission.",
+      "sourceName": "Iglesia de Cristo Nueva Esperanza",
+      "sourceUrl": "https://www.eventbrite.com/e/mujeres-sabias-tickets-2003991393203",
+      "timeNote": "The organizer confirms the 4 p.m. start and has not published an end time."
     },
     {
       "id": "a-christmas-adventure-bloss-house-2026-12-12",
@@ -2380,6 +2696,35 @@
       "cost": "Free"
     },
     {
+      "id": "uc-merced-basketball-doubleheader-2026-12-18",
+      "title": "UC Merced Basketball Doubleheader vs. Cal State San Bernardino",
+      "date": "2026-12-18",
+      "startTime": "17:30",
+      "endTime": "21:30",
+      "city": "Merced",
+      "location": "Joseph Edward Gallo Recreation Center, 5200 North Lake Road, Merced, CA 95343",
+      "category": "Sports",
+      "description": "The UC Merced women tip off at 5:30 p.m. and the men at 7:30 p.m. against Cal State San Bernardino. Spectator parking is in the Bellevue Lot. A weekday parking permit is required.",
+      "cost": "Listed ticket prices are $10 for adults, $7 for UC Merced faculty and staff, and $5 for UC Merced graduate students and non-UC Merced students. Children 12 and under are free.",
+      "timeNote": "The ticket office lists the end time for the doubleheader. Individual game lengths can vary.",
+      "sourceName": "UC Merced Athletics ticket office",
+      "sourceUrl": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-cal-state-san-bern-iqtjs8"
+    },
+    {
+      "id": "mainzer-home-alone-movie-2026-12-18",
+      "title": "Home Alone — Movie at Mainzer",
+      "date": "2026-12-18",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Merced",
+      "location": "Mainzer, upstairs cinema, 655 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Mainzer screens Home Alone in its upstairs cinema. The venue welcomes all ages. Doors open at 5:30 p.m.",
+      "cost": "$7.58 general admission including fees.",
+      "sourceName": "Mainzer box office",
+      "sourceUrl": "https://tickets.holdmyticket.com/tickets/468897"
+    },
+    {
       "id": "come-home-come-dance-merced-2026-12-18",
       "title": "Come Home, Come Dance — Performance & Community Offerings",
       "date": "2026-12-18",
@@ -2407,6 +2752,21 @@
       "cost": "$22–$25; check ticket availability",
       "timeNote": "End time has not been published. Confirm ticket availability before visiting.",
       "id": "mary-poppins-playhouse-merced-2026-12-18"
+    },
+    {
+      "id": "learn-to-play-hockey-castle-2026-12-19",
+      "title": "Learn to Play Hockey at The Rink at Castle",
+      "date": "2026-12-19",
+      "startTime": "07:30",
+      "endTime": "09:30",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Beginner ice hockey lesson with a chance to play a scrimmage. Space is limited. Sign up for the specific session with the rink.",
+      "cost": "Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 off each session when signing up for five or more.",
+      "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
+      "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
     },
     {
       "title": "Merced Flea & Farmers Market",
@@ -2538,6 +2898,20 @@
       "id": "atwater-flea-farmers-market-2026-12-20"
     },
     {
+      "id": "mainzer-all-i-want-for-christmas-brunch-2026-12-20",
+      "title": "All I Want for Christmas Is Brunch — Mainzer",
+      "date": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "city": "Merced",
+      "location": "Mainzer, 655 W Main Street, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "DJ Amanda plays R&B and holiday music at this all-ages brunch. Festive outfits are welcome. Mainzer encourages table reservations.",
+      "cost": "Free entry. Brunch and drinks are sold separately.",
+      "sourceName": "Mainzer box office",
+      "sourceUrl": "https://tickets.holdmyticket.com/tickets/468729"
+    },
+    {
       "id": "kids-discovery-story-puppet-theatre-2026-12-20",
       "title": "Story Time and Puppet Theatre — Kids Discovery Station",
       "date": "2026-12-20",
@@ -2551,6 +2925,21 @@
       "sourceName": "Kids Discovery Station",
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/story-time-and-puppet-theatre-2026-11-08-13-00",
       "timeNote": "This date and full session time are explicitly listed in the organizer’s Other dates view. Check the organizer for changes."
+    },
+    {
+      "id": "uc-merced-basketball-doubleheader-2026-12-20",
+      "title": "UC Merced Basketball Doubleheader vs. Fresno Pacific",
+      "date": "2026-12-20",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "Joseph Edward Gallo Recreation Center, 5200 North Lake Road, Merced, CA 95343",
+      "category": "Sports",
+      "description": "The UC Merced women tip off at 1:00 p.m. and the men at 3:00 p.m. against Fresno Pacific. Spectator parking is in the Bellevue Lot.",
+      "cost": "Listed ticket prices are $10 for adults, $7 for UC Merced faculty and staff, and $5 for UC Merced graduate students and non-UC Merced students. Children 12 and under are free.",
+      "timeNote": "The ticket office lists the end time for the doubleheader. Individual game lengths can vary.",
+      "sourceName": "UC Merced Athletics ticket office",
+      "sourceUrl": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-fresno-pacific-kv1c3m"
     },
     {
       "title": "Mary Poppins — Playhouse Merced",
@@ -2727,6 +3116,21 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18662&month=11&year=2026&day=7&calType=0"
     },
     {
+      "id": "learn-to-play-hockey-castle-2026-12-26",
+      "title": "Learn to Play Hockey at The Rink at Castle",
+      "date": "2026-12-26",
+      "startTime": "07:30",
+      "endTime": "09:30",
+      "city": "Atwater",
+      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Beginner ice hockey lesson with a chance to play a scrimmage. Space is limited. Sign up for the specific session with the rink.",
+      "cost": "Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 off each session when signing up for five or more.",
+      "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
+      "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
+    },
+    {
       "title": "Merced Flea & Farmers Market",
       "city": "Merced",
       "location": "900 G Street, Merced, CA 95348",
@@ -2770,6 +3174,21 @@
       "sourceName": "Kids Discovery Station",
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/story-time-and-puppet-theatre-2026-11-08-13-00",
       "timeNote": "This date and full session time are explicitly listed in the organizer’s Other dates view. Check the organizer for changes."
+    },
+    {
+      "id": "harvest-time-perishable-food-pickup-2026-12-28",
+      "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
+      "date": "2026-12-28",
+      "startTime": null,
+      "endTime": null,
+      "city": "Merced",
+      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
+      "category": "Community services",
+      "description": "Walk-up perishable food pickup. Bring two grocery bags and be in line by 9 a.m. to be served.",
+      "cost": "No charge is listed on the organizer’s distribution calendar.",
+      "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
+      "sourceName": "Harvest Time — public distribution calendar",
+      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
     },
     {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-28",
