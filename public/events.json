@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:46:47Z",
+  "updatedAt": "2026-11-29T16:09:29.986448+00:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -51,175 +51,6 @@
       "timeNote": "Dates describe the season. Daily skating hours, holiday exceptions and ticket details have yet to be published.",
       "sourceName": "The Rink at Castle — Thunderbird Community Partner",
       "sourceUrl": "https://therinkatcastle.com/"
-    },
-    {
-      "title": "Merced Flea & Farmers Market",
-      "city": "Merced",
-      "location": "900 G Street, Merced, CA 95348",
-      "category": "Markets",
-      "description": "Weekly market, rain or shine. Entry $1; children 10 and under free. Free parking.",
-      "date": "2026-11-28",
-      "startTime": "08:00",
-      "endTime": "15:00",
-      "sourceUrl": "https://mercedatwaterflea.com/merced-market",
-      "sourceName": "Merced/Atwater Flea & Farmers Market",
-      "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
-      "cost": "$1 admission; ages 10 and under free; free parking",
-      "id": "merced-flea-farmers-market-2026-11-28"
-    },
-    {
-      "id": "coloring-corner-atwater-library-2026-11-28",
-      "title": "Coloring Corner — Atwater Library",
-      "date": "2026-11-28",
-      "startTime": "10:00",
-      "endTime": "17:00",
-      "city": "Atwater",
-      "location": "Atwater Library, 1600 3rd Street, Atwater, CA 95301",
-      "category": "Library & learning",
-      "description": "Coloring activity for children ages 6–11.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18504&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "merced-county-fair-christmas-bazaar-2026-11-28",
-      "title": "Merced County Fair Christmas Bazaar",
-      "date": "2026-11-28",
-      "startTime": "10:00",
-      "endTime": "15:00",
-      "city": "Merced",
-      "location": "Half Dome Hall, Merced County Fairgrounds, 900 Martin Luther King Jr. Way, Merced, CA 95341",
-      "category": "Markets",
-      "description": "Shop holiday vendors and get free Santa photos from noon to 2 p.m. The fair is offering a free toy for children. Attendees may bring a new, unwrapped toy for Operation Christmas Star. Each donated toy earns a raffle ticket.",
-      "sourceUrl": "https://www.mercedcountyfair.com/holidaybazaar",
-      "sourceName": "Merced County Fair",
-      "cost": "Free admission and parking; shopping and food purchases separate.",
-      "toyDriveType": "event"
-    },
-    {
-      "id": "nk-designs-family-craft-day-2026-11-28",
-      "title": "Family Craft Day — NK Designs & Gifts",
-      "date": "2026-11-28",
-      "startTime": "10:00",
-      "endTime": "16:00",
-      "city": "Merced",
-      "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
-      "category": "Games & hobbies",
-      "description": "Drop in to make holiday crafts, including mini fairy gardens, bead projects and decorated nutcrackers. All ages are welcome. Walk-ins are accepted while supplies last.",
-      "cost": "Projects range from $5 to $30.",
-      "sourceName": "NK Designs & Gifts",
-      "sourceUrl": "https://www.facebook.com/events/1447671924245065/"
-    },
-    {
-      "id": "cars-and-toys-christmas-toy-drive-2026-11-28",
-      "title": "Cars & Toys Christmas Toy Drive",
-      "date": "2026-11-28",
-      "startTime": "11:00",
-      "endTime": "14:00",
-      "city": "Merced",
-      "location": "4355 M St., Merced, CA",
-      "category": "Community services",
-      "description": "A toy collection for the Merced Police Department holiday toy drive. The event flyer encourages at least one toy per car.",
-      "sourceUrl": "https://community.gamechangersai.org/assets/events/cars-and-toys-christmas-toy-drive-2026-11-28-flyer-v1.jpg",
-      "sourceName": "Cars & Toys event flyer / Merced Police Department"
-    },
-    {
-      "title": "Bear Creek Ukulele Society — Group Jam",
-      "date": "2026-11-28",
-      "city": "Merced",
-      "location": "The MAC, 645 W. Main Street, Merced, CA 95340",
-      "category": "Games & hobbies",
-      "description": "Ukulele group jam.",
-      "startTime": "11:30",
-      "endTime": "12:30",
-      "sourceUrl": "https://www.artsmerced.org/events-list/https-369df-dsl29-939b2-yt7bz-3dksd-cdfn9",
-      "sourceName": "Merced County Arts Council / The MAC",
-      "id": "bear-creek-ukulele-society-group-jam-2026-11-28"
-    },
-    {
-      "id": "rink-at-castle-ribbon-cutting-2026-11-28",
-      "title": "Grand Opening Ribbon Cutting at The Rink at Castle",
-      "date": "2026-11-28",
-      "startTime": "12:45",
-      "endTime": "13:00",
-      "city": "Atwater",
-      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
-      "category": "Festivals & community",
-      "description": "Join the ribbon cutting for the outdoor ice rink at Castle. The Small Business Saturday vendor fair follows separately at 4 p.m.",
-      "cost": "The organizer lists no separate admission price for the ceremony.",
-      "sourceName": "The Rink at Castle",
-      "sourceUrl": "https://therinkatcastle.com/"
-    },
-    {
-      "id": "marketplace-at-merced-santa-arrival-2026-11-28",
-      "title": "Santa’s Arrival at Marketplace at Merced",
-      "date": "2026-11-28",
-      "startTime": "13:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Marketplace at Merced, main entrance, 851 W Olive Avenue, Merced, CA 95348",
-      "category": "Festivals & community",
-      "description": "Santa arrives by Merced Fire Department truck at the main entrance, followed by a performance from Denisa’s School of Dance. The mall welcomes walk-ins. Check the photographer’s schedule and package prices for photos.",
-      "cost": "No admission fee is advertised for the arrival. Photo packages are sold separately.",
-      "timeNote": "The arrival is at 1 p.m. The mall has not published a ceremony end time.",
-      "sourceName": "Marketplace at Merced",
-      "sourceUrl": "https://www.marketplaceatmerced.com/events/santas-big-arrival-and-photos/"
-    },
-    {
-      "id": "drop-in-digital-help-merced-library-2026-11-28",
-      "title": "Drop-In Digital Help — Merced Library",
-      "date": "2026-11-28",
-      "startTime": "15:00",
-      "endTime": "16:30",
-      "city": "Merced",
-      "location": "Merced Main Library, Main Floor, 2100 O Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "Drop-in help with technology questions, including e-books and email. Laptops are provided.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19294&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "last-saturday-silent-book-club-merced-library-2026-11-28",
-      "title": "Last Saturday Silent Book Club — Merced Main Library",
-      "date": "2026-11-28",
-      "startTime": "15:00",
-      "endTime": "16:00",
-      "city": "Merced",
-      "location": "Merced Main Library, Main Floor, 2100 O Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "Silent Book Club for adults ages 18 and older.",
-      "cost": "Free",
-      "sourceName": "Merced County Library — official calendar",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20450&month=10&year=2026&day=30&calType=0"
-    },
-    {
-      "id": "rink-at-castle-small-business-vendor-fair-2026-11-28",
-      "title": "Small Business Saturday Vendor Fair at The Rink at Castle",
-      "date": "2026-11-28",
-      "startTime": "16:00",
-      "endTime": "21:00",
-      "city": "Atwater",
-      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
-      "category": "Markets",
-      "description": "Shop craft, clothing and food vendors and enjoy live entertainment at the outdoor rink. The separate grand opening ceremony is scheduled for 12:45 p.m.",
-      "cost": "A one-hour skate session is $16 including skate rental. The organizer lists no spectator fee. Vendor purchases are separate.",
-      "sourceName": "The Rink at Castle",
-      "sourceUrl": "https://www.facebook.com/events/1194086326278738/"
-    },
-    {
-      "id": "mainzer-local-merced-comedy-2026-11-28",
-      "title": "Local Merced Comedy Night",
-      "date": "2026-11-28",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "city": "Merced",
-      "location": "The Mainzer, 655 W Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Stand-up comedy from Merced-area performers. Doors open at 6 p.m. Guests under 18 may attend with a parent or guardian.",
-      "cost": "The box office lists $15–$60 for in-person tickets.",
-      "sourceName": "The Mainzer box office",
-      "sourceUrl": "https://holdmyticket.com/event/468484"
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -399,6 +230,20 @@
       "allDay": true
     },
     {
+      "id": "vitalant-uc-merced-blood-drive-2026-12-01",
+      "title": "Community Blood Drive — UC Merced Bloodmobile",
+      "date": "2026-12-01",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "UC Merced Bloodmobile, 5200 North Lake Road, Merced, CA 95340",
+      "category": "Community services",
+      "description": "Vitalant welcomes eligible blood donors to its mobile drive at UC Merced. Choose a donation appointment on the organizer’s public scheduling page and review its donor eligibility information before visiting.",
+      "cost": "No donor fee listed.",
+      "sourceName": "Vitalant — UC Merced blood drives",
+      "sourceUrl": "https://www.vitalant.org/ucmerced"
+    },
+    {
       "id": "merced-pd-walmart-toy-drop-off-2026-12-01",
       "title": "Merced Police Toy Drop-Off at Walmart",
       "date": "2026-12-01",
@@ -530,6 +375,20 @@
       "startTime": "10:30",
       "endTime": "11:30",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18389&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "vitalant-uc-merced-blood-drive-2026-12-02",
+      "title": "Community Blood Drive — UC Merced Bloodmobile",
+      "date": "2026-12-02",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "UC Merced Bloodmobile, 5200 North Lake Road, Merced, CA 95340",
+      "category": "Community services",
+      "description": "Vitalant welcomes eligible blood donors to its mobile drive at UC Merced. Choose a donation appointment on the organizer’s public scheduling page and review its donor eligibility information before visiting.",
+      "cost": "No donor fee listed.",
+      "sourceName": "Vitalant — UC Merced blood drives",
+      "sourceUrl": "https://www.vitalant.org/ucmerced"
     },
     {
       "title": "Wiggle & Read — Merced Main Library",
@@ -701,6 +560,21 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18659&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "merced-building-housing-board-2026-12-03",
+      "title": "Merced Building & Housing Board of Appeals Meeting",
+      "date": "2026-12-03",
+      "startTime": "15:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The City of Merced lists this public Building & Housing Board of Appeals meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "cost": "No admission fee listed.",
+      "timeNote": "The city lists the start time only.",
+      "sourceName": "City of Merced — official meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "teen-nintendo-switch-merced-library-2026-12-03",
@@ -1036,6 +910,20 @@
       "timeNote": "Arrive at the beginning of your seating. Late arrivals receive breakfast to go, and photos end at 10 a.m."
     },
     {
+      "id": "merced-breakfast-with-santa-2026-12-05-0800",
+      "title": "Breakfast with Santa — Merced (8 a.m. session)",
+      "date": "2026-12-05",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "city": "Merced",
+      "location": "Merced Senior Community Center, 755 West 15th Street, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Join the City of Merced for a family breakfast with Santa. Register for this session and bring your receipt. Holiday pajamas are welcome. The city asks guests to leave by 9:45 a.m.",
+      "cost": "Adults $20. Ages 6–17 $15. Ages 5 and under free.",
+      "sourceName": "City of Merced Parks & Community Services — registration",
+      "sourceUrl": "https://camercedweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=4489467&Module=AR"
+    },
+    {
       "title": "Merced Flea & Farmers Market",
       "city": "Merced",
       "location": "900 G Street, Merced, CA 95348",
@@ -1079,6 +967,20 @@
       "sourceUrl": "https://www.facebook.com/events/1606039164068225/"
     },
     {
+      "id": "merced-home-depot-holiday-train-2026-12-05",
+      "title": "Holiday Train Kids Workshop — Merced Home Depot",
+      "date": "2026-12-05",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "The Home Depot, 1735 Hwy 140, Merced, CA 95341",
+      "category": "Games & hobbies",
+      "sourceName": "The Home Depot",
+      "sourceUrl": "https://www.homedepot.com/c/kids-workshop",
+      "description": "Children ages 5–12 can build and paint a take-home holiday train with a parent or guardian. Kits are available while supplies last.",
+      "cost": "Free. Advance registration is recommended. Walk-ins are welcome while kits last."
+    },
+    {
       "id": "coloring-corner-atwater-library-2026-12-05",
       "title": "Coloring Corner — Atwater Library",
       "date": "2026-12-05",
@@ -1091,6 +993,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18505&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "merced-breakfast-with-santa-2026-12-05-1000",
+      "title": "Breakfast with Santa — Merced (10 a.m. session)",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "city": "Merced",
+      "location": "Merced Senior Community Center, 755 West 15th Street, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Join the City of Merced for a family breakfast with Santa. Register for this session and bring your receipt. Holiday pajamas are welcome. The city asks guests to leave by 11:45 a.m.",
+      "cost": "Adults $20. Ages 6–17 $15. Ages 5 and under free.",
+      "sourceName": "City of Merced Parks & Community Services — registration",
+      "sourceUrl": "https://camercedweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=4489483&Module=AR"
     },
     {
       "id": "nk-designs-beginner-paper-piecing-2026-12-05",
@@ -1410,6 +1326,21 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19432&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "merced-city-council-2026-12-07",
+      "title": "Merced City Council Meeting",
+      "date": "2026-12-07",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The City of Merced lists this public City Council meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "cost": "No admission fee listed.",
+      "timeNote": "The city lists the start time only.",
+      "sourceName": "City of Merced — official meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "nk-designs-social-2026-12-07",
@@ -1957,6 +1888,20 @@
       "id": "merced-flea-farmers-market-2026-12-12"
     },
     {
+      "id": "the-hope-mens-breakfast-atwater-2026-12-12",
+      "date": "2026-12-12",
+      "title": "Men’s Breakfast at The Hope",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "city": "Atwater",
+      "location": "The Hope Fireside Room, 2100 Fruitland Avenue, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "The Hope invites men to share breakfast and take part in a Bible discussion.",
+      "cost": "The organizer does not list a fee.",
+      "sourceName": "The Hope — public events calendar",
+      "sourceUrl": "https://thehope.live/events"
+    },
+    {
       "id": "christmas-at-the-mansion-house-merced-2026-12-12",
       "title": "Christmas at the Mansion House",
       "date": "2026-12-12",
@@ -2054,6 +1999,20 @@
       "cost": "The workshop is $92.25 including the ticket fee. The $10.25 make-it-for-me option is an add-on to the workshop ticket.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/chunky-handknit-throw-27"
+    },
+    {
+      "id": "merced-petsmart-santa-photos-2026-12-12",
+      "title": "Free Pet Photos with Santa — Merced PetSmart",
+      "date": "2026-12-12",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "PetSmart, 1196 W Olive Ave, Merced, CA 95348",
+      "category": "Festivals & community",
+      "sourceName": "PetSmart",
+      "sourceUrl": "https://www.petsmart.com/c/santa-photos",
+      "description": "Bring your phone for a photo of your pet with Santa. Dogs, cats and small pets that meet the store’s pet policy are welcome. Get a place in line at the store.",
+      "cost": "Free. Walk-ins are welcome. An optional RSVP provides event reminders."
     },
     {
       "id": "drop-in-digital-help-merced-library-2026-12-12",
@@ -2205,6 +2164,20 @@
       "id": "mary-poppins-playhouse-merced-2026-12-13"
     },
     {
+      "id": "merced-petsmart-santa-photos-2026-12-13",
+      "title": "Free Pet Photos with Santa — Merced PetSmart",
+      "date": "2026-12-13",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "PetSmart, 1196 W Olive Ave, Merced, CA 95348",
+      "category": "Festivals & community",
+      "sourceName": "PetSmart",
+      "sourceUrl": "https://www.petsmart.com/c/santa-photos",
+      "description": "Bring your phone for a photo of your pet with Santa. Dogs, cats and small pets that meet the store’s pet policy are welcome. Get a place in line at the store.",
+      "cost": "Free. Walk-ins are welcome. An optional RSVP provides event reminders."
+    },
+    {
       "id": "polar-express-merced-2026-12-13",
       "title": "The Polar Express — Movie with Santa",
       "date": "2026-12-13",
@@ -2232,6 +2205,20 @@
       "timeNote": "Gather at 5:30 p.m. and ride at 6 p.m. The organizer has not published an end time.",
       "sourceName": "Merced Bicycle Coalition",
       "sourceUrl": "https://www.facebook.com/events/1843538780015629/"
+    },
+    {
+      "id": "the-hope-second-sunday-prayer-atwater-2026-12-13",
+      "date": "2026-12-13",
+      "title": "Second Sunday Prayer at The Hope",
+      "startTime": "17:30",
+      "endTime": "18:30",
+      "city": "Atwater",
+      "location": "The Hope Fireside Room, 2100 Fruitland Avenue, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "Everyone is welcome to join this gathering for prayer for the community and to bring a prayer request.",
+      "cost": "The organizer does not list a fee.",
+      "sourceName": "The Hope — public events calendar",
+      "sourceUrl": "https://thehope.live/events"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-14",
@@ -2348,6 +2335,35 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18539&month=11&year=2026&day=7&calType=0",
       "sourceName": "Merced County Library",
       "cost": "Free"
+    },
+    {
+      "id": "kids-discovery-rhythm-play-2026-12-15",
+      "title": "Rhythm and Play — Kids Discovery Station",
+      "date": "2026-12-15",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "city": "Merced",
+      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
+      "category": "Library & learning",
+      "description": "Babies and toddlers explore music, movement and singing with a caregiver in the Little Explorers Planet play area.",
+      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/rhythm-and-play-toddler-tuesday-2026-12-15-13-00",
+      "sourceName": "Kids Discovery Station",
+      "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
+    },
+    {
+      "id": "merced-regional-airport-authority-2026-12-15",
+      "title": "Merced Regional Airport Authority Meeting",
+      "date": "2026-12-15",
+      "startTime": "19:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The City of Merced lists this public Regional Airport Authority meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "cost": "No admission fee listed.",
+      "timeNote": "The city lists the start time only.",
+      "sourceName": "City of Merced — official meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-16",
@@ -2854,6 +2870,21 @@
       "date": "2026-12-19"
     },
     {
+      "id": "the-hope-ornament-exchange-atwater-2026-12-19",
+      "date": "2026-12-19",
+      "title": "Women’s Ornament Exchange at The Hope",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Atwater",
+      "location": "The Hope Sanctuary, 2100 Fruitland Avenue, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "Bring a wrapped ornament to exchange at this holiday gathering hosted by the women’s ministry.",
+      "cost": "The organizer does not list a fee.",
+      "sourceName": "The Hope — public events calendar",
+      "sourceUrl": "https://thehope.live/events",
+      "timeNote": "The organizer lists the start time only."
+    },
+    {
       "id": "mainzer-comedy-open-mic-2026-12-19",
       "title": "Merced Comedy Open Mic",
       "date": "2026-12-19",
@@ -3001,6 +3032,21 @@
       "timeNote": "Organizer publishes Mondays from October 5 through December 21, 2026. Confirm availability and any schedule changes before attending."
     },
     {
+      "id": "merced-city-council-2026-12-21",
+      "title": "Merced City Council Meeting",
+      "date": "2026-12-21",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The City of Merced lists this public City Council meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "cost": "No admission fee listed.",
+      "timeNote": "The city lists the start time only.",
+      "sourceName": "City of Merced — official meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
+    },
+    {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-22",
       "title": "Winter STEAM Camp — Kids Discovery Station (Session A)",
       "date": "2026-12-22",
@@ -3013,6 +3059,35 @@
       "cost": "Free for MCSD students with registration. For non-MCSD students: $125 per child per three-day session for members; $150 for non-members.",
       "sourceName": "Kids Discovery Station",
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/kids-winter-camp-2026"
+    },
+    {
+      "id": "kids-discovery-rhythm-play-2026-12-22",
+      "title": "Rhythm and Play — Kids Discovery Station",
+      "date": "2026-12-22",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "city": "Merced",
+      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
+      "category": "Library & learning",
+      "description": "Babies and toddlers explore music, movement and singing with a caregiver in the Little Explorers Planet play area.",
+      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/rhythm-and-play-toddler-tuesday-2026-12-22-13-00",
+      "sourceName": "Kids Discovery Station",
+      "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
+    },
+    {
+      "id": "merced-bicycle-pedestrian-advisory-commission-2026-12-22",
+      "title": "Merced Bicycle and Pedestrian Advisory Commission Meeting",
+      "date": "2026-12-22",
+      "startTime": "16:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The City of Merced lists this public Bicycle and Pedestrian Advisory Commission meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "cost": "No admission fee listed.",
+      "timeNote": "The city lists the start time only.",
+      "sourceName": "City of Merced — official meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-23",
@@ -3044,6 +3119,20 @@
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/kids-winter-camp-2026"
     },
     {
+      "id": "kids-discovery-little-lab-2026-12-23",
+      "title": "Little Lab Explorers — Kids Discovery Station",
+      "date": "2026-12-23",
+      "startTime": "11:30",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
+      "category": "Library & learning",
+      "description": "Young children try hands-on science experiments with a museum guide. An adult caregiver must supervise children.",
+      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/little-lab-explorers-wednesdays-2026-12-23-11-30",
+      "sourceName": "Kids Discovery Station",
+      "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
+    },
+    {
       "title": "Chess Club — Merced Main Library",
       "city": "Merced",
       "location": "Merced Main Library, Gracey Meeting Room, 2100 O Street, Merced, CA 95340",
@@ -3056,6 +3145,21 @@
       "startTime": "17:30",
       "endTime": "19:30",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=16119&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "merced-planning-commission-2026-12-23",
+      "title": "Merced Planning Commission Meeting",
+      "date": "2026-12-23",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The City of Merced lists this public Planning Commission meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "cost": "No admission fee listed.",
+      "timeNote": "The city lists the start time only.",
+      "sourceName": "City of Merced — official meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3114,6 +3218,21 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18662&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "the-hope-christmas-eve-atwater-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Christmas Eve Candle Lighting Service at The Hope",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Atwater",
+      "location": "The Hope, 2100 Fruitland Avenue, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "The Hope invites families and friends to celebrate Christmas Eve with worship and candlelight.",
+      "cost": "The organizer does not list a fee.",
+      "sourceName": "The Hope — public events calendar",
+      "sourceUrl": "https://thehope.live/events",
+      "timeNote": "The organizer lists the start time only."
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-26",
@@ -3217,6 +3336,20 @@
       "cost": "Free for MCSD students with registration. For non-MCSD students: $125 per child per three-day session for members; $150 for non-members.",
       "sourceName": "Kids Discovery Station",
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/kids-winter-camp-2026"
+    },
+    {
+      "id": "kids-discovery-rhythm-play-2026-12-29",
+      "title": "Rhythm and Play — Kids Discovery Station",
+      "date": "2026-12-29",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "city": "Merced",
+      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
+      "category": "Library & learning",
+      "description": "Babies and toddlers explore music, movement and singing with a caregiver in the Little Explorers Planet play area.",
+      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/rhythm-and-play-toddler-tuesday-2026-12-29-13-00",
+      "sourceName": "Kids Discovery Station",
+      "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
     },
     {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-30",
