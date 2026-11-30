@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:24:04.569031+00:00",
+  "updatedAt": "2026-11-30T16:25:43.125431+00:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -744,6 +744,21 @@
       "sourceName": "Merced Civic Ballet and Merced Academy of Dance",
       "cost": "All ages welcome. Assigned seats are $20, $25 or $30 including fees and taxes. Ages 2 and older need a ticket. Children under 2 attend free on a lap.",
       "timeNote": "The box office opens one hour before the performance. The organizers have not published an end time for this public show."
+    },
+    {
+      "id": "merced-theatre-elf-free-family-screening-2026-12-04",
+      "title": "Elf — Free Family Movie at the Merced Theatre",
+      "date": "2026-12-04",
+      "startTime": "19:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced Theatre, 301 West Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "The Merced Theatre welcomes families for a free screening of Elf. Doors open at 6:30 p.m. The film starts at 7 p.m. without trailers.",
+      "cost": "Free admission.",
+      "timeNote": "The theatre has not announced an end time.",
+      "sourceName": "Merced Theatre — official event announcement",
+      "sourceUrl": "https://www.facebook.com/events/1462628435852653/"
     },
     {
       "id": "roger-wood-memorial-atwater-christmas-parade-2026-12-04",
