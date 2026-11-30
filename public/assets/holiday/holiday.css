@@ -164,3 +164,4 @@ h3 { font-size: clamp(1.22rem, 2.4vw, 1.6rem); letter-spacing: -.025em; line-hei
   .early-drives img { max-width: 317px; }
   .collection-grid img { height: 16rem; }
 }
+.pickup-video { display: block; width: min(100%, 24rem, 42vh); height: auto; background: #050b08; border-radius: .7rem; }
