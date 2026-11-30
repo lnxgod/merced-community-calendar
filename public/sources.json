@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:11:15.714073+00:00",
+  "updatedAt": "2026-11-30T16:24:04.569031+00:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3334,6 +3334,11 @@
     {
       "name": "City of Merced — public meeting calendar",
       "url": "https://www.cityofmerced.gov/Home/Components/Calendar/Event/2629/3546",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Walking By Faith Ministries International",
+      "url": "https://www.facebook.com/events/1156264390225653/",
       "lastChecked": "2026-11-30"
     }
   ]

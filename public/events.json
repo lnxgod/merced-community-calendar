@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:11:15.714073+00:00",
+  "updatedAt": "2026-11-30T16:24:04.569031+00:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -2936,6 +2936,20 @@
       "toyDriveType": "event",
       "sourceName": "Old Town Atwater — public calendar and event flyer",
       "sourceUrl": "https://www.instagram.com/oldtownatwater/p/Df8CGCWEqgR/"
+    },
+    {
+      "id": "walking-by-faith-merced-community-fun-day-toy-giveaway-2026-12-19",
+      "title": "Community Fun Day and Toy Giveaway — Walking By Faith",
+      "date": "2026-12-19",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "650 E Olive Avenue, Merced, CA",
+      "category": "Festivals & community",
+      "description": "Walking By Faith Ministries International invites all ages for games, activities, food and a toy giveaway for children. No advance registration is required.",
+      "cost": "The organizer does not list an admission fee.",
+      "sourceName": "Walking By Faith Ministries International",
+      "sourceUrl": "https://www.facebook.com/events/1156264390225653/"
     },
     {
       "id": "drop-in-digital-help-merced-library-2026-12-19",
