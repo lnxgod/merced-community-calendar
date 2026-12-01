@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:07:53.113893-08:00",
+  "updatedAt": "2026-12-01T08:16:26.909289-08:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -2260,6 +2260,20 @@
       "sourceUrl": "https://thehope.live/events"
     },
     {
+      "id": "marketplace-merced-holiday-island-show-2026-12-13",
+      "title": "Holiday Island Show — South Pacific Dance Co.",
+      "date": "2026-12-13",
+      "startTime": "13:00",
+      "endTime": "15:30",
+      "city": "Merced",
+      "location": "Food Court Stage near Burlington, Marketplace at Merced, 851 W Olive Ave, Merced, CA 95348",
+      "category": "Arts & performances",
+      "description": "South Pacific Dance Co. performs a Hawaiian holiday dance show. The mall lists two performance starts, at 1 p.m. and 3 p.m., within the overall 1–3:30 p.m. event window.",
+      "cost": "The venue does not list an admission charge.",
+      "sourceName": "Marketplace at Merced",
+      "sourceUrl": "https://www.marketplaceatmerced.com/events/south-pacific-dance-co-leons-dancers/"
+    },
+    {
       "id": "harvest-time-perishable-food-pickup-2026-12-14",
       "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
       "date": "2026-12-14",
@@ -2489,6 +2503,20 @@
       "startTime": "17:30",
       "endTime": "19:30",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=16092&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "old-town-atwater-monthly-mixer-2026-12-16",
+      "title": "Old Town Atwater Monthly Mixer",
+      "date": "2026-12-16",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "city": "Atwater",
+      "location": "Old Town Atwater Office, 1181 Third St, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "Old Town Atwater invites local business owners, community members and neighbors to meet at its December mixer. This month’s mixer takes place on Wednesday evening.",
+      "cost": "The organizer does not list an admission charge.",
+      "sourceName": "Old Town Atwater",
+      "sourceUrl": "https://www.oldtownatwater.org/our-events"
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3007,6 +3035,21 @@
       "cost": "$22–$25; check ticket availability",
       "timeNote": "End time has not been published. Confirm ticket availability before visiting.",
       "id": "mary-poppins-playhouse-merced-2026-12-19"
+    },
+    {
+      "id": "purrfect-note-piano-marketplace-merced-2026-12-19",
+      "title": "Holiday Piano Performance — The Purrfect Note Piano School",
+      "date": "2026-12-19",
+      "startTime": "15:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Food Court Stage near Burlington, Marketplace at Merced, 851 W Olive Ave, Merced, CA 95348",
+      "category": "Arts & performances",
+      "description": "Students from The Purrfect Note Piano School play festive piano music on the food court stage. The venue’s event description gives a 3 p.m. start.",
+      "cost": "The venue does not list an admission charge.",
+      "timeNote": "3 p.m. start per the venue’s event description. An exact end time is unconfirmed.",
+      "sourceName": "Marketplace at Merced",
+      "sourceUrl": "https://www.marketplaceatmerced.com/events/piano-performance-by-the-purrfect-note-piano-school/"
     },
     {
       "title": "Atwater Flea & Farmers Market",
