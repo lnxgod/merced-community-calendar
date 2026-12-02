@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:13:43.942346-08:00",
+  "updatedAt": "2026-12-02T08:22:27.189581-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3395,6 +3395,11 @@
       "name": "City of Clovis — Merry Mile",
       "url": "https://www.clovisca.gov/tourism/events/holidays_in_clovis/merry_mile/index.php",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Central Presbyterian Church — events and official flyer",
+      "url": "https://cpcmerced.org/events",
+      "lastChecked": "2026-12-02"
     }
   ]
 }
