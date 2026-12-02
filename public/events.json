@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:16:26.909289-08:00",
+  "updatedAt": "2026-12-01T20:13:43.942346-08:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -300,6 +300,23 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=16091&month=11&year=2026&day=7&calType=0"
     },
     {
+      "id": "fresno-christmas-tree-lane-2026-12-02",
+      "title": "Fresno Christmas Tree Lane",
+      "date": "2026-12-02",
+      "startTime": null,
+      "endTime": null,
+      "city": "Fresno",
+      "location": "North Van Ness Boulevard between Shields and Shaw avenues, Fresno, CA",
+      "category": "Festivals & community",
+      "description": "Walk or drive past decorated homes and trees in Old Fig Garden. Drivers enter from Shields Avenue. There are no car-free walking nights this season.",
+      "sourceUrl": "https://www.christmastreelane.com/?page_id=2539",
+      "sourceName": "Christmas Tree Lane / Fig Garden Homeowners Association",
+      "cost": "Free. Donations accepted.",
+      "timeNote": "Evenings only. Sunday–Thursday 6–10 p.m. Friday–Saturday 6–11 p.m. Pacific.",
+      "allDay": true,
+      "endDate": "2026-12-25"
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -514,6 +531,20 @@
       "cost": "General admission with meal $16. Registration and availability are on the organizer’s event page.",
       "sourceName": "Gateway Church — public event registration",
       "sourceUrl": "https://gatewaymerced.churchcenter.com/registrations/events/3993069"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-03",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-03",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-04",
@@ -746,6 +777,49 @@
       "cost": "Online prices including fees are $16.50 general and $11.50 discounted. The discount category includes children, students, seniors, military and Merced College employees.",
       "timeNote": "Starts at 7:30 p.m. Pacific. The box office has not published an end time.",
       "sourceUrl": "https://www.tix.com/ticket-sales/mccd/4916/event/1492861"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-04",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-04",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "livingston-court-of-trees-grand-lighting-2026-12-04",
+      "title": "Court of Trees Grand Lighting",
+      "date": "2026-12-04",
+      "startTime": "18:30",
+      "endTime": null,
+      "city": "Livingston",
+      "location": "Courtyard Plaza on Main Street, Livingston, CA",
+      "category": "Festivals & community",
+      "description": "See the opening of Livingston’s lighted Christmas tree display at Courtyard Plaza. The opening program includes carols, hot cocoa and cookies.",
+      "sourceUrl": "https://www.cityoflivingston.org/media/15956#page=2",
+      "sourceName": "City of Livingston Recreation"
+    },
+    {
+      "id": "livingston-court-of-trees-display-2026-12-04",
+      "title": "Court of Trees Holiday Display",
+      "date": "2026-12-04",
+      "startTime": null,
+      "endTime": null,
+      "city": "Livingston",
+      "location": "Courtyard Plaza on Main Street, Livingston, CA",
+      "category": "Festivals & community",
+      "description": "Decorated Christmas trees fill Courtyard Plaza. The 2026 event flyer, reported by The Merced FOCUS, lists the display through December 26.",
+      "sourceUrl": "https://www.cityoflivingston.org/media/15956#page=2",
+      "sourceName": "City of Livingston Recreation",
+      "timeNote": "Display dates only. Regular viewing hours are not published. The grand lighting is December 4 at 6:30 p.m.",
+      "allDay": true,
+      "endDate": "2026-12-26"
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-05",
@@ -1064,6 +1138,47 @@
       "sourceUrl": "https://www.instagram.com/gettoboy.official/reel/DgWQsgNtmX_/"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-05",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-05",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "chowchilla-hometown-christmas-parade-2026-12-05",
+      "title": "Chowchilla Hometown Christmas Parade & Tree Lighting",
+      "date": "2026-12-05",
+      "startTime": "17:30",
+      "endTime": "21:00",
+      "city": "Chowchilla",
+      "location": "Robertson Boulevard and Veterans Memorial Park, 600 W. Robertson Blvd., Chowchilla, CA",
+      "category": "Festivals & community",
+      "description": "Watch the lighted parade along Robertson Boulevard. The tree lighting follows at Veterans Memorial Park.",
+      "sourceUrl": "https://cityofchowchilla.org/Calendar.aspx?EID=1088",
+      "sourceName": "City of Chowchilla",
+      "timeNote": "The city lists 5:30–9 p.m. for the full event. A separate tree-lighting time is not published."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-05",
+      "title": "Rockin’ Holiday Opening Night",
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "The opening night at 10th Street Plaza follows the downtown parade. It features an LED tree lighting, simulated snow, live music and free photos with Santa.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-1",
+      "sourceName": "Downtown Modesto"
+    },
+    {
       "id": "christmas-at-the-courthouse-merced-2026-12-06",
       "title": "Christmas at the Courthouse Open House",
       "date": "2026-12-06",
@@ -1192,6 +1307,20 @@
       "cost": "$45 season pass for all five shows; single-show price and ticketing fees are not published.",
       "sourceName": "Merced County Arts Council / Multicultural Arts Center",
       "sourceUrl": "https://www.artsmerced.org/events-list/drama-island-16-fcjjd-533dz-tws6c"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-06",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-06",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-07",
@@ -1495,6 +1624,20 @@
       "sourceUrl": "https://www.cityofmerced.gov/Home/Components/Calendar/Event/2627/3546"
     },
     {
+      "id": "turlock-holiday-lights-tour-2026-12-09",
+      "title": "Turlock Holiday Lights Tour",
+      "date": "2026-12-09",
+      "startTime": "17:30",
+      "endTime": "21:00",
+      "city": "Turlock",
+      "location": "Multiple locations in Turlock, CA. Use the city’s display map.",
+      "category": "Festivals & community",
+      "description": "A self-guided drive past participating home, neighborhood and organization displays. The city’s page links to a map for each display.",
+      "sourceUrl": "https://www.cityofturlock.org/holidaylightstour/",
+      "sourceName": "City of Turlock Recreation",
+      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed."
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -1665,6 +1808,33 @@
       "sourceUrl": "https://www.tix.com/ticket-sales/mccd/4916/event/1492862",
       "sourceName": "Merced College box office",
       "timeNote": "The box office lists a 7 p.m. start and does not give an end time."
+    },
+    {
+      "id": "turlock-holiday-lights-tour-2026-12-10",
+      "title": "Turlock Holiday Lights Tour",
+      "date": "2026-12-10",
+      "startTime": "17:30",
+      "endTime": "21:00",
+      "city": "Turlock",
+      "location": "Multiple locations in Turlock, CA. Use the city’s display map.",
+      "category": "Festivals & community",
+      "description": "A self-guided drive past participating home, neighborhood and organization displays. The city’s page links to a map for each display.",
+      "sourceUrl": "https://www.cityofturlock.org/holidaylightstour/",
+      "sourceName": "City of Turlock Recreation",
+      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-10",
+      "title": "Rockin’ Holiday",
+      "date": "2026-12-10",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2",
+      "sourceName": "Downtown Modesto"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-11",
@@ -1853,6 +2023,61 @@
       "cost": "Online prices including fees are $16.50 general and $11.50 discounted for children, students, seniors, military and Merced College employees.",
       "sourceUrl": "https://www.mccd.edu/event/merced-college-jazz-ensemble-fall-2026-concert/",
       "sourceName": "Merced College"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-11",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-11",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "turlock-holiday-lights-tour-2026-12-11",
+      "title": "Turlock Holiday Lights Tour",
+      "date": "2026-12-11",
+      "startTime": "17:30",
+      "endTime": "21:00",
+      "city": "Turlock",
+      "location": "Multiple locations in Turlock, CA. Use the city’s display map.",
+      "category": "Festivals & community",
+      "description": "A self-guided drive past participating home, neighborhood and organization displays. The city’s page links to a map for each display.",
+      "sourceUrl": "https://www.cityofturlock.org/holidaylightstour/",
+      "sourceName": "City of Turlock Recreation",
+      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-11",
+      "title": "Rockin’ Holiday",
+      "date": "2026-12-11",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr",
+      "sourceName": "Downtown Modesto"
+    },
+    {
+      "id": "livingston-lighted-christmas-parade-2026-12-11",
+      "title": "Livingston Lighted Christmas Parade & Gift Fair",
+      "date": "2026-12-11",
+      "startTime": "18:30",
+      "endTime": null,
+      "city": "Livingston",
+      "location": "Main Street from Peach Street to D Street, Livingston, CA",
+      "category": "Festivals & community",
+      "description": "See lighted floats on Main Street. The city lists a gift fair and food trucks with the parade.",
+      "sourceUrl": "https://www.cityoflivingston.org/media/15956#page=2",
+      "sourceName": "City of Livingston Recreation",
+      "timeNote": "The parade starts at 6:30 p.m. The earlier 6 p.m. line-up is for participants."
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-12",
@@ -2113,6 +2338,46 @@
       "id": "mary-poppins-playhouse-merced-2026-12-12"
     },
     {
+      "id": "clovis-merry-mile-2026-12-12",
+      "title": "Merry Mile on the Old Town Trail",
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "city": "Clovis",
+      "location": "Clovis Old Town Trail east of Clovis Avenue between Sierra Avenue and Jefferson Avenue, Clovis, CA",
+      "category": "Festivals & community",
+      "description": "Walk a mile of holiday lights and community displays with carolers, local vendors, children’s activities, and free cocoa and cookies. Walk or park bicycles and other wheeled vehicles within the event area.",
+      "sourceUrl": "https://www.clovisca.gov/tourism/events/holidays_in_clovis/merry_mile/index.php",
+      "sourceName": "City of Clovis"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-12",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-12",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-12",
+      "title": "Rockin’ Holiday",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch",
+      "sourceName": "Downtown Modesto"
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -2272,6 +2537,20 @@
       "cost": "The venue does not list an admission charge.",
       "sourceName": "Marketplace at Merced",
       "sourceUrl": "https://www.marketplaceatmerced.com/events/south-pacific-dance-co-leons-dancers/"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-13",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-13",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-14",
@@ -2519,6 +2798,20 @@
       "sourceUrl": "https://www.oldtownatwater.org/our-events"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-16",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-16",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -2718,6 +3011,33 @@
       "id": "world-ballet-company-the-nutcracker-2026-12-17"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-17",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-17",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-17",
+      "title": "Rockin’ Holiday",
+      "date": "2026-12-17",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph",
+      "sourceName": "Downtown Modesto"
+    },
+    {
       "id": "merced-hmong-new-year-2026-12-18",
       "title": "Merced Hmong New Year 2026–2027 Celebration",
       "date": "2026-12-18",
@@ -2863,6 +3183,33 @@
       "cost": "$22–$25; check ticket availability",
       "timeNote": "End time has not been published. Confirm ticket availability before visiting.",
       "id": "mary-poppins-playhouse-merced-2026-12-18"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-18",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-18",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-18",
+      "title": "Rockin’ Holiday",
+      "date": "2026-12-18",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph-cf6b9",
+      "sourceName": "Downtown Modesto"
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-19",
@@ -3052,6 +3399,33 @@
       "sourceUrl": "https://www.marketplaceatmerced.com/events/piano-performance-by-the-purrfect-note-piano-school/"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-19",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-19",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-19",
+      "title": "Rockin’ Holiday",
+      "date": "2026-12-19",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph-cf6b9-thzba",
+      "sourceName": "Downtown Modesto"
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -3140,6 +3514,20 @@
       "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-20",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-20",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
       "id": "harvest-time-perishable-food-pickup-2026-12-21",
       "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
       "date": "2026-12-21",
@@ -3213,6 +3601,33 @@
       "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-21",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-21",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
+      "id": "modesto-rockin-holiday-2026-12-21",
+      "title": "Rockin’ Holiday Finale",
+      "date": "2026-12-21",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Modesto",
+      "location": "10th Street Plaza, Modesto, CA",
+      "category": "Festivals & community",
+      "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
+      "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph-b9bre",
+      "sourceName": "Downtown Modesto"
+    },
+    {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-22",
       "title": "Winter STEAM Camp — Kids Discovery Station (Session A)",
       "date": "2026-12-22",
@@ -3268,6 +3683,20 @@
       "timeNote": "The City of Merced publishes this scheduled meeting window.",
       "sourceName": "City of Merced — public meeting calendar",
       "sourceUrl": "https://www.cityofmerced.gov/Home/Components/Calendar/Event/2641/3546"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-22",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-22",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-23",
@@ -3354,6 +3783,20 @@
       "timeNote": "The City of Merced publishes this scheduled meeting window.",
       "sourceName": "City of Merced — public meeting calendar",
       "sourceUrl": "https://www.cityofmerced.gov/Home/Components/Calendar/Event/2629/3546"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-23",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-23",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3487,6 +3930,20 @@
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/date-night-take-a-spin-21"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-26",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-26",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -3529,6 +3986,20 @@
       "sourceName": "Kids Discovery Station",
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/story-time-and-puppet-theatre-2026-11-08-13-00",
       "timeNote": "This date and full session time are explicitly listed in the organizer’s Other dates view. Check the organizer for changes."
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-27",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-27",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-28",
@@ -3574,6 +4045,20 @@
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-4"
     },
     {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-28",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-28",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+    },
+    {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-29",
       "title": "Winter STEAM Camp — Kids Discovery Station (Session B)",
       "date": "2026-12-29",
@@ -3614,6 +4099,20 @@
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/rhythm-and-play-toddler-tuesday-2026-12-29-13-00",
       "sourceName": "Kids Discovery Station",
       "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-29",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-29",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-30",
@@ -3685,6 +4184,20 @@
       "startTime": "17:30",
       "endTime": "19:30",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=16093&month=11&year=2026&day=7&calType=0"
+    },
+    {
+      "id": "fresno-chaffee-zoo-zoolights-2026-12-30",
+      "title": "ZooLights at Fresno Chaffee Zoo",
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "city": "Fresno",
+      "location": "Fresno Chaffee Zoo, 894 W. Belmont Ave., Fresno, CA 93728",
+      "category": "Festivals & community",
+      "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
+      "sourceUrl": "https://fcz.org/zoolights/",
+      "sourceName": "Fresno Chaffee Zoo",
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
     },
     {
       "title": "Atwater Flea & Farmers Market",

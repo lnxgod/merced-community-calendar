@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import test from 'node:test';
 import { eventDateLabel, eventTime, localToday, pacificDateTime, stepMonth } from '../src/dates.js';
-import { eventMonths, eventOccursOnDate, filterEvents, isHalloweenCandyEvent, selectFeaturedEvent, selectVisibleEvents } from '../src/events.js';
+import { communityOptions, eventMonths, eventOccursOnDate, filterEvents, isHalloweenCandyEvent, selectFeaturedEvent, selectVisibleEvents, validEvent } from '../src/events.js';
 
 const event = (id, overrides = {}) => ({
   id, title: id, date: '2026-10-05', startTime: '10:00', endTime: '12:00',
@@ -11,6 +11,20 @@ const event = (id, overrides = {}) => ({
 });
 const ids = events => events.map(row => row.id);
 const at = value => new Date(value);
+
+test('regional listings appear in community options and filter by their published city', () => {
+  const records = [
+    event('local'),
+    event('tree-lane', { city: 'Fresno', allDay: true, endDate: '2026-10-12', timeNote: 'Open evenings only', startTime: null, endTime: null }),
+    event('merry-mile', { city: 'Clovis' }),
+    event('missing-city', { city: '' }),
+  ].filter(validEvent);
+  assert.deepEqual(communityOptions(records, [{ city: 'Clovis' }]),
+    ['Merced', 'Atwater', 'McSwain', 'Mariposa', 'Clovis', 'Fresno']);
+  const fresno = filterEvents(records, { city: 'Fresno' });
+  assert.deepEqual(ids(fresno), ['tree-lane']);
+  assert.equal(eventTime(fresno[0]), 'Check event hours');
+});
 
 test('fresh default omits completed events and includes ongoing and later occurrences across months', () => {
   const records = [

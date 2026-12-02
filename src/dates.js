@@ -32,7 +32,11 @@ export function timeLabel(value) {
   return `${hours % 12 || 12}${minutes ? `:${String(minutes).padStart(2, '0')}` : ''} ${hours < 12 ? 'AM' : 'PM'}`;
 }
 export function eventTime(event) {
-  if (event.allDay) return toyDriveType(event) === 'drop-off' ? 'Collection dates · check host hours' : 'All day';
+  if (event.allDay) {
+    if (toyDriveType(event) === 'drop-off') return 'Collection dates · check host hours';
+    if (event.endDate && event.timeNote) return 'Check event hours';
+    return 'All day';
+  }
   if (!event.startTime) return 'Time to be confirmed';
   return `${timeLabel(event.startTime)}${event.endTime ? `–${timeLabel(event.endTime)}` : ''}`;
 }

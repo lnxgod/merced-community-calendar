@@ -1,6 +1,19 @@
 import { eventEndDate, pacificDateTime, stepMonth } from './dates.js';
 import { toyDriveType } from './toy-drives.js';
 
+const CORE_COMMUNITIES = ['Merced', 'Atwater', 'McSwain', 'Mariposa'];
+
+export function validEvent(event) {
+  return Boolean(event && typeof event.id === 'string' && typeof event.title === 'string'
+    && /^\d{4}-\d{2}-\d{2}$/.test(event.date) && typeof event.city === 'string'
+    && event.city.trim() && typeof event.category === 'string');
+}
+
+export function communityOptions(events, dropOffLocations) {
+  const published = [...new Set([...events, ...dropOffLocations].map(record => record.city).filter(Boolean))];
+  return [...CORE_COMMUNITIES, ...published.filter(city => !CORE_COMMUNITIES.includes(city)).sort()];
+}
+
 export function eventOccursOnDate(event, date) {
   return event.date <= date && eventEndDate(event) >= date;
 }
