@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:13:43.942346-08:00",
+  "updatedAt": "2026-12-01T20:23:55.094182-08:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -51,6 +51,24 @@
       "timeNote": "Dates describe the season. Daily skating hours, holiday exceptions and ticket details have yet to be published.",
       "sourceName": "The Rink at Castle — Thunderbird Community Partner",
       "sourceUrl": "https://therinkatcastle.com/"
+    },
+    {
+      "id": "mcswain-hatzer-family-holiday-lights-show-2026",
+      "title": "McSwain Holiday Lights Show",
+      "date": "2026-11-27",
+      "startTime": null,
+      "endTime": null,
+      "allDay": true,
+      "endDate": "2027-01-01",
+      "lightShow": true,
+      "city": "McSwain",
+      "location": "4874 W. State Highway 140, Atwater, CA 95301",
+      "category": "Festivals & community",
+      "description": "See the Hatzer family’s lights synchronized to music. Tune your car radio to 103.5 FM. The show page has directions, videos, and information about requesting songs.",
+      "sourceUrl": "https://community.gamechangersai.org/toydrive/#show",
+      "sourceName": "GameChangers AI — official show page",
+      "cost": "Free to watch.",
+      "timeNote": "The organizer recommends visiting nightly from dusk to midnight, through January 1, 2027."
     },
     {
       "id": "atwater-youth-basketball-registration-deadline-2026-12-01",
@@ -314,7 +332,8 @@
       "cost": "Free. Donations accepted.",
       "timeNote": "Evenings only. Sunday–Thursday 6–10 p.m. Friday–Saturday 6–11 p.m. Pacific.",
       "allDay": true,
-      "endDate": "2026-12-25"
+      "endDate": "2026-12-25",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -544,7 +563,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-04",
@@ -790,7 +810,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "livingston-court-of-trees-grand-lighting-2026-12-04",
@@ -819,7 +840,8 @@
       "sourceName": "City of Livingston Recreation",
       "timeNote": "Display dates only. Regular viewing hours are not published. The grand lighting is December 4 at 6:30 p.m.",
       "allDay": true,
-      "endDate": "2026-12-26"
+      "endDate": "2026-12-26",
+      "lightShow": true
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-05",
@@ -1149,7 +1171,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "chowchilla-hometown-christmas-parade-2026-12-05",
@@ -1176,7 +1199,8 @@
       "category": "Festivals & community",
       "description": "The opening night at 10th Street Plaza follows the downtown parade. It features an LED tree lighting, simulated snow, live music and free photos with Santa.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-1",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "id": "christmas-at-the-courthouse-merced-2026-12-06",
@@ -1320,7 +1344,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-07",
@@ -1635,7 +1660,8 @@
       "description": "A self-guided drive past participating home, neighborhood and organization displays. The city’s page links to a map for each display.",
       "sourceUrl": "https://www.cityofturlock.org/holidaylightstour/",
       "sourceName": "City of Turlock Recreation",
-      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed."
+      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed.",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -1821,7 +1847,8 @@
       "description": "A self-guided drive past participating home, neighborhood and organization displays. The city’s page links to a map for each display.",
       "sourceUrl": "https://www.cityofturlock.org/holidaylightstour/",
       "sourceName": "City of Turlock Recreation",
-      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed."
+      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-10",
@@ -1834,7 +1861,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-11",
@@ -2036,7 +2064,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "turlock-holiday-lights-tour-2026-12-11",
@@ -2050,7 +2079,8 @@
       "description": "A self-guided drive past participating home, neighborhood and organization displays. The city’s page links to a map for each display.",
       "sourceUrl": "https://www.cityofturlock.org/holidaylightstour/",
       "sourceName": "City of Turlock Recreation",
-      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed."
+      "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-11",
@@ -2063,7 +2093,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "id": "livingston-lighted-christmas-parade-2026-12-11",
@@ -2348,7 +2379,8 @@
       "category": "Festivals & community",
       "description": "Walk a mile of holiday lights and community displays with carolers, local vendors, children’s activities, and free cocoa and cookies. Walk or park bicycles and other wheeled vehicles within the event area.",
       "sourceUrl": "https://www.clovisca.gov/tourism/events/holidays_in_clovis/merry_mile/index.php",
-      "sourceName": "City of Clovis"
+      "sourceName": "City of Clovis",
+      "lightShow": true
     },
     {
       "id": "fresno-chaffee-zoo-zoolights-2026-12-12",
@@ -2362,7 +2394,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-12",
@@ -2375,7 +2408,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -2550,7 +2584,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-14",
@@ -2809,7 +2844,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3022,7 +3058,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-17",
@@ -3035,7 +3072,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "id": "merced-hmong-new-year-2026-12-18",
@@ -3196,7 +3234,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-18",
@@ -3209,7 +3248,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph-cf6b9",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-19",
@@ -3410,7 +3450,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-19",
@@ -3423,7 +3464,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph-cf6b9-thzba",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3525,7 +3567,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-21",
@@ -3612,7 +3655,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "modesto-rockin-holiday-2026-12-21",
@@ -3625,7 +3669,8 @@
       "category": "Festivals & community",
       "description": "See retro holiday lights and live rockabilly music at 10th Street Plaza with Rockin’ Santa and his elves.",
       "sourceUrl": "https://www.downtown-modesto.com/events/rockin-holiday-2-y8syr-bszch-298ph-b9bre",
-      "sourceName": "Downtown Modesto"
+      "sourceName": "Downtown Modesto",
+      "lightShow": true
     },
     {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-22",
@@ -3696,7 +3741,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-23",
@@ -3796,7 +3842,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3941,7 +3988,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -3999,7 +4047,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-28",
@@ -4056,7 +4105,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-29",
@@ -4112,7 +4162,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-30",
@@ -4197,7 +4248,8 @@
       "description": "Walk through the zoo’s holiday light displays and see the Snowball & Flurry show. This is a separate evening ticket from daytime zoo admission. The zoo recommends buying online in advance. Train rides and other upgrades cost extra.",
       "sourceUrl": "https://fcz.org/zoolights/",
       "sourceName": "Fresno Chaffee Zoo",
-      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary."
+      "cost": "Nonmembers $19 ages 12+ and $14 ages 2–11. Members $17 and $13. Ages 0–1 free. Online and kiosk purchases incur a $2.50 convenience fee. Roeding Park parking is $5 per car and may vary.",
+      "lightShow": true
     },
     {
       "title": "Atwater Flea & Farmers Market",

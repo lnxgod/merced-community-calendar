@@ -38,12 +38,13 @@ export function isHalloweenCandyEvent(event) {
     || (/\b(?:halloween|boo bash)\b/.test(text) && /\b(?:candy|candies)\b/.test(text));
 }
 
-export function filterEvents(events, { query = '', city = 'all', category = 'all', halloweenOnly = false, toyDrive = 'all' } = {}) {
+export function filterEvents(events, { query = '', city = 'all', category = 'all', halloweenOnly = false, lightShowsOnly = false, toyDrive = 'all' } = {}) {
   const search = query.trim().toLowerCase();
   return events.filter(event => toyDriveType(event) !== 'drop-off'
     && (city === 'all' || event.city === city)
     && (category === 'all' || event.category === category)
     && (!halloweenOnly || toyDrive !== 'all' || isHalloweenCandyEvent(event))
+    && (!lightShowsOnly || event.lightShow === true)
     && (toyDrive === 'all' || toyDriveType(event) === (toyDrive === 'drop-offs' ? 'drop-off' : 'event'))
     && (!search || [event.title, event.description, event.location, event.city, event.category]
       .filter(Boolean).join(' ').toLowerCase().includes(search)));

@@ -8,6 +8,7 @@ export default function Icon({ name, size = 20, ...props }) {
     ghost: <><path d="M5 21V10a7 7 0 0 1 14 0v11l-3.5-3-3.5 3-3.5-3L5 21Z" /><circle cx="9" cy="10" r="1" /><circle cx="15" cy="10" r="1" /></>,
     gift: <><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M5 12v9h14v-9M12 8v13" /><path d="M12 8H8a3 3 0 1 1 3-3l1 3Zm0 0h4a3 3 0 1 0-3-3l-1 3Z" /></>,
     calendar: <><rect x="3" y="5" width="18" height="16" rx="1.5" /><path d="M7 3v5m10-5v5M3 10h18" /></>,
+    sparkles: <path d="M10 2 12.2 8.8 19 11l-6.8 2.2L10 20l-2.2-6.8L1 11l6.8-2.2L10 2Zm9 13v6m-3-3h6M21 3v4m-2-2h4" />,
     external: <><path d="M14 3h7v7m0-7L10 14" /><path d="M10 4H4v16h16v-6" /></>,
     check: <path d="m4 12 5 5L20 6" />,
     copy: <><rect x="8" y="8" width="12" height="13" rx="1.5" /><path d="M15 8V3H3v13h5" /></>,

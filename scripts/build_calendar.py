@@ -25,9 +25,9 @@ UTC = timezone.utc
 FIELDS = frozenset({
     "id", "title", "date", "startTime", "endTime", "city", "location",
     "category", "description", "sourceUrl", "sourceName", "cost", "timeNote",
-    "allDay", "endDate", "toyDriveType",
+    "allDay", "endDate", "toyDriveType", "lightShow",
 })
-REQUIRED_FIELDS = FIELDS - {"cost", "timeNote", "allDay", "endDate", "toyDriveType"}
+REQUIRED_FIELDS = FIELDS - {"cost", "timeNote", "allDay", "endDate", "toyDriveType", "lightShow"}
 DROP_OFF_FIELDS = frozenset({
     "id", "title", "location", "status", "city", "description", "timeNote",
     "sourceName", "sourceUrl", "songRequestUrl", "startDate", "endDate",
@@ -213,6 +213,8 @@ def validate_catalog(data: object) -> dict:
             raise ValidationError(f"{label} date is outside the supported range")
         if "allDay" in event and not isinstance(event["allDay"], bool):
             raise ValidationError(f"{label} allDay must be true or false")
+        if "lightShow" in event and not isinstance(event["lightShow"], bool):
+            raise ValidationError(f"{label} lightShow must be true or false")
         if "toyDriveType" in event and event["toyDriveType"] not in ("drop-off", "event"):
             raise ValidationError(f"{label} toyDriveType must be drop-off or event")
         if "endDate" in event:

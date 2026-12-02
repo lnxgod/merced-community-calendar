@@ -26,6 +26,19 @@ test('regional listings appear in community options and filter by their publishe
   assert.equal(eventTime(fresno[0]), 'Check event hours');
 });
 
+test('light shows use the catalog flag and retain date and community filtering', () => {
+  const records = [
+    event('old-display', { lightShow: true, date: '2026-10-04' }),
+    event('active-display', { lightShow: true, date: '2026-10-04', endDate: '2026-10-09', allDay: true, startTime: null, endTime: null }),
+    event('lighted-parade', { title: 'Holiday Parade of Lights' }),
+    event('regional-display', { city: 'Fresno', lightShow: true }),
+  ];
+  const filtered = filterEvents(records, { lightShowsOnly: true, city: 'Merced' });
+  assert.deepEqual(ids(selectVisibleEvents(filtered, { now: at('2026-10-05T18:00:00Z') })), ['active-display']);
+  assert.deepEqual(ids(filterEvents(records, { lightShowsOnly: true, city: 'Fresno' })), ['regional-display']);
+  assert.equal(filterEvents(records).length, records.length);
+});
+
 test('fresh default omits completed events and includes ongoing and later occurrences across months', () => {
   const records = [
     event('next-year', { date: '2027-01-01' }), event('past', { date: '2026-10-01' }),
