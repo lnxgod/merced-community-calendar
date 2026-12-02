@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:22:27.189581-08:00",
+  "updatedAt": "2026-12-02T14:15:40.564213-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3399,6 +3399,11 @@
     {
       "name": "Central Presbyterian Church — events and official flyer",
       "url": "https://cpcmerced.org/events",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Merced Police Department — Operation Santa 2026",
+      "url": "https://www.facebook.com/mercedpolice/posts/pfbid02BF7KYqyFxZfu2xtks52b78r1BsDu2judUGhbtp6vUwqQZ2LCdjQSMM2KiQEBnwR5l",
       "lastChecked": "2026-12-02"
     }
   ]

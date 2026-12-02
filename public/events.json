@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:22:27.189581-08:00",
+  "updatedAt": "2026-12-02T14:15:40.564213-08:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -1195,6 +1195,21 @@
       "sourceUrl": "https://www.nkdesignsgifts.com/events/small-business-social-potlock"
     },
     {
+      "id": "merced-pd-operation-santa-central-2026-12-07",
+      "title": "Operation Santa — Central Merced",
+      "date": "2026-12-07",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Merced",
+      "location": "Central Merced neighborhoods, Merced, CA",
+      "category": "Festivals & community",
+      "description": "Merced Police escort Santa on his sleigh through local neighborhoods. Families are invited to wave as Santa goes by, and helpers will hand out candy canes along the way.",
+      "sourceName": "Merced Police Department — official Operation Santa announcement",
+      "sourceUrl": "https://www.facebook.com/mercedpolice/posts/pfbid02BF7KYqyFxZfu2xtks52b78r1BsDu2judUGhbtp6vUwqQZ2LCdjQSMM2KiQEBnwR5l",
+      "cost": "Public neighborhood viewing. No ticket or registration announced.",
+      "timeNote": "The overall route is scheduled for 6–9 p.m. Arrival times vary along the route. Check the official announcement for specific streets and updates."
+    },
+    {
       "id": "merced-county-supervisors-2026-12-08",
       "title": "Merced County Board of Supervisors Public Meeting",
       "date": "2026-12-08",
@@ -1264,6 +1279,21 @@
       "cost": "$35 per participant. Register through Merced College Community Education.",
       "sourceName": "Merced College Community Education",
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
+    },
+    {
+      "id": "merced-pd-operation-santa-north-2026-12-08",
+      "title": "Operation Santa — North Merced",
+      "date": "2026-12-08",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Merced",
+      "location": "North Merced neighborhoods, Merced, CA",
+      "category": "Festivals & community",
+      "description": "Merced Police escort Santa on his sleigh through local neighborhoods. Families are invited to wave as Santa goes by, and helpers will hand out candy canes along the way.",
+      "sourceName": "Merced Police Department — official Operation Santa announcement",
+      "sourceUrl": "https://www.facebook.com/mercedpolice/posts/pfbid02BF7KYqyFxZfu2xtks52b78r1BsDu2judUGhbtp6vUwqQZ2LCdjQSMM2KiQEBnwR5l",
+      "cost": "Public neighborhood viewing. No ticket or registration announced.",
+      "timeNote": "The overall route is scheduled for 6–9 p.m. Arrival times vary along the route. Check the official announcement for specific streets and updates."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-09",
@@ -1436,6 +1466,21 @@
       "sourceName": "City of Turlock Recreation",
       "timeNote": "The city asks participating displays to be lit 5:30–9 p.m. on judging nights. Hours on other dates vary and are not listed.",
       "lightShow": true
+    },
+    {
+      "id": "merced-pd-operation-santa-south-2026-12-09",
+      "title": "Operation Santa — South Merced",
+      "date": "2026-12-09",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "city": "Merced",
+      "location": "South Merced neighborhoods, Merced, CA",
+      "category": "Festivals & community",
+      "description": "Merced Police escort Santa on his sleigh through local neighborhoods. Families are invited to wave as Santa goes by, and helpers will hand out candy canes along the way.",
+      "sourceName": "Merced Police Department — official Operation Santa announcement",
+      "sourceUrl": "https://www.facebook.com/mercedpolice/posts/pfbid02BF7KYqyFxZfu2xtks52b78r1BsDu2judUGhbtp6vUwqQZ2LCdjQSMM2KiQEBnwR5l",
+      "cost": "Public neighborhood viewing. No ticket or registration announced.",
+      "timeNote": "The overall route is scheduled for 6–9 p.m. Arrival times vary along the route. Check the official announcement for specific streets and updates."
     },
     {
       "title": "Atwater Flea & Farmers Market",
