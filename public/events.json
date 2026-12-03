@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:15:40.564213-08:00",
+  "updatedAt": "2026-12-03T02:23:48Z",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -2038,10 +2038,11 @@
       "city": "Atwater",
       "location": "Moe’s Sidekicks, 1279 Broadway Avenue, Atwater, CA 95301",
       "category": "Festivals & community",
-      "description": "A family event with games, crafts, obstacle courses and local gift vendors. Families should arrive together. Admission includes one treat ticket per person.",
+      "description": "A family event with games, crafts, obstacle courses and local gift vendors. Families should arrive together. Admission includes one treat ticket per person. Official toy drop-off for Merced Police and Merced Fire Rescue’s Cops & Fire for Kids: bring a new, unwrapped toy. Early drop-offs are welcome when the Atwater studio is open.",
       "cost": "$10 per family. Raffle tickets are optional.",
       "sourceName": "Moe’s Sidekicks Taekwondo",
-      "sourceUrl": "https://moessidekickstkd.com/#christmas-wonderland"
+      "sourceUrl": "https://moessidekickstkd.com/#christmas-wonderland",
+      "toyDriveType": "event"
     },
     {
       "id": "nk-designs-throw-2026-12-12",
@@ -3965,6 +3966,18 @@
       "status": "accepting",
       "endDate": "2026-12-12",
       "timeNote": "This date marks the collection deadline. Donate during dealership opening hours; confirm donation-desk and holiday availability before visiting."
+    },
+    {
+      "id": "moes-sidekicks-atwater-cops-fire-toy-drop-off-2026",
+      "title": "Moe’s Sidekicks Atwater Toy Drop-off",
+      "location": "Moe’s Sidekicks, 1279 Broadway Avenue, Atwater, CA 95301",
+      "status": "accepting",
+      "city": "Atwater",
+      "description": "Drop off new, unwrapped toys for Merced Police and Merced Fire Rescue’s Cops & Fire for Kids.",
+      "timeNote": "Early drop-offs are welcome when the studio is open. The official drop-off is during Christmas Wonderland on Saturday, December 12, from 1 to 4 p.m.",
+      "sourceName": "Moe’s Sidekicks Taekwondo",
+      "sourceUrl": "https://moessidekickstkd.com/#christmas-wonderland",
+      "endDate": "2026-12-12"
     }
   ]
 }
