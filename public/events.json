@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:23:48Z",
+  "updatedAt": "2026-12-03T05:48:53Z",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -543,20 +543,6 @@
       "timeNote": "The mall’s date header shows December 4, while its event notice says the 2026 sessions have ended. Confirm with the mall before going."
     },
     {
-      "title": "Leyendas del Mariachi — check schedule",
-      "date": "2026-12-04",
-      "city": "Merced",
-      "location": "Merced Theatre, 301 West Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "AXS lists resale tickets for this performance, but the Merced Theatre lists the film Elf in the same auditorium at 7 p.m. Confirm directly with the theatre before buying tickets or attending.",
-      "startTime": "19:00",
-      "endTime": null,
-      "sourceUrl": "https://www.axs.com/uk/events/1448573/leyendas-del-mariachi-tickets",
-      "sourceName": "AXS / Merced Theatre",
-      "timeNote": "December 4 at 7 p.m. is disputed. The artist’s December tour list omits Merced. The end time is unpublished.",
-      "id": "leyendas-del-mariachi-2026-12-04"
-    },
-    {
       "id": "merced-civic-ballet-nutcracker-friday-evening-2026-12-04",
       "title": "The Nutcracker — Merced Civic Ballet",
       "date": "2026-12-04",
@@ -573,6 +559,7 @@
     },
     {
       "id": "merced-theatre-elf-free-family-screening-2026-12-04",
+      "toyDriveType": "event",
       "title": "Elf — Free Family Movie at the Merced Theatre",
       "date": "2026-12-04",
       "startTime": "19:00",
@@ -580,7 +567,7 @@
       "city": "Merced",
       "location": "Merced Theatre, 301 West Main Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "The Merced Theatre welcomes families for a free screening of Elf. Doors open at 6:30 p.m. The film starts at 7 p.m. without trailers.",
+      "description": "The Merced Theatre welcomes families for a free screening of Elf. Doors open at 6:30 p.m. The film starts at 7 p.m. without trailers. Guests may bring a new, unwrapped toy for Merced’s Cops & Fire for Kids collection in the lobby. Toy donations are optional.",
       "cost": "Free admission.",
       "timeNote": "The theatre has not announced an end time.",
       "sourceName": "Merced Theatre — official event announcement",
