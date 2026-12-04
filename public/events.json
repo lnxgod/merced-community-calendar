@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:00:57Z",
+  "updatedAt": "2026-12-04T16:15:20Z",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -3494,6 +3494,20 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "Free admission; parking $2 per car",
       "id": "atwater-flea-farmers-market-2027-01-03"
+    },
+    {
+      "id": "petvet-merced-community-clinic-2027-01-03",
+      "title": "Walk-In Pet Vaccination Clinic — Merced",
+      "date": "2027-01-03",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "city": "Merced",
+      "location": "Tractor Supply Company, 882 South Coffee Street, Merced, CA 95341",
+      "category": "Community services",
+      "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $40 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "sourceName": "PetVet — Merced community clinic",
+      "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
     },
     {
       "title": "Atwater Flea & Farmers Market",
