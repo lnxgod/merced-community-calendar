@@ -2,6 +2,31 @@ const details = document.getElementById('dropoff-details');
 const dropoffId = 'game-changers-ai-holiday-show-toy-drop-off';
 const dateLabel = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 
+const notices = [...document.querySelectorAll('[data-expires-at]')].map(element => ({
+  element,
+  expiresAt: Date.parse(element.dataset.expiresAt),
+}));
+let noticeTimer;
+
+function refreshNotices() {
+  clearTimeout(noticeTimer);
+  const now = Date.now();
+  let nextExpiry = Infinity;
+  for (const { element, expiresAt } of notices) {
+    element.hidden = !(expiresAt > now);
+    if (!element.hidden) nextExpiry = Math.min(nextExpiry, expiresAt);
+  }
+  if (Number.isFinite(nextExpiry)) {
+    noticeTimer = setTimeout(refreshNotices, Math.min(nextExpiry - now, 2_147_483_647));
+  }
+}
+
+if (notices.length) {
+  refreshNotices();
+  window.addEventListener('pageshow', refreshNotices);
+  document.addEventListener('visibilitychange', refreshNotices);
+}
+
 function formatDate(date) {
   return date ? dateLabel.format(new Date(`${date}T00:00:00Z`)) : '';
 }
