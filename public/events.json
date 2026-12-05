@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:01:05-08:00",
+  "updatedAt": "2026-12-05T08:15:05-08:00",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -2332,10 +2332,11 @@
       "city": "Merced",
       "location": "Merced Multicultural Arts Center, 645 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "A community dance performance by tsim+nuj vang and local collaborators, presented in partnership with the Merced County Arts Council and the MAC. The work explores migration, grief, healing, change and belonging, with community activities around the performance. Reserve a free ticket through the organizer’s public booking page.",
-      "cost": "Free; advance ticket reservation requested.",
+      "description": "A community dance performance by tsim+nuj vang and local collaborators, presented in partnership with the Merced County Arts Council and the MAC. The work explores migration, grief, healing, change and belonging, with community activities around the performance. The organizer’s ticket page currently shows sold out.",
+      "cost": "Free tickets are sold out. Check the organizer’s booking page for any updates.",
       "sourceName": "tsim+nuj vang — official event registration",
-      "sourceUrl": "https://www.eventbrite.com/e/come-home-come-dance-performance-community-offerings-tickets-2003120853395"
+      "sourceUrl": "https://www.eventbrite.com/e/come-home-come-dance-performance-community-offerings-tickets-2003120853395",
+      "timeNote": "The organizer’s ticket page lists 7–10 p.m. The venue calendar lists 7–9:30 p.m."
     },
     {
       "title": "Mary Poppins — Playhouse Merced",
@@ -2437,6 +2438,20 @@
       "cost": "The organizer does not list an admission fee.",
       "sourceName": "Walking By Faith Ministries International",
       "sourceUrl": "https://www.facebook.com/events/1156264390225653/"
+    },
+    {
+      "id": "arbor-gallery-really-big-show-reception-2026-12-19",
+      "title": "Arbor Gallery’s Really BIG Show Reception",
+      "date": "2026-12-19",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "Merced Multicultural Arts Center, 645 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Public reception for Arbor Gallery’s Really BIG Show at the Merced Multicultural Arts Center.",
+      "cost": "Free.",
+      "sourceName": "Merced County Arts Council / The MAC",
+      "sourceUrl": "https://www.artsmerced.org/events-list/arbor-gallery-really-big-show-reception-2026"
     },
     {
       "id": "drop-in-digital-help-merced-library-2026-12-19",
@@ -2612,6 +2627,20 @@
       "cost": "$22–$25; check ticket availability",
       "timeNote": "End time has not been published. Confirm ticket availability before visiting.",
       "id": "mary-poppins-playhouse-merced-2026-12-20"
+    },
+    {
+      "id": "michelle-and-friends-holiday-merced-2026-12-20",
+      "title": "A Michelle & Friends Holiday!",
+      "date": "2026-12-20",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "Merced Multicultural Arts Center, 645 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Michelle W. Allison and friends present a holiday program with food, music, poetry and dance.",
+      "cost": "$20 adults, $10 seniors, $5 students.",
+      "sourceName": "Merced County Arts Council / The MAC",
+      "sourceUrl": "https://www.artsmerced.org/events-list/michelle-and-friends-holiday"
     },
     {
       "id": "petvet-merced-community-clinic-2026-12-20",
