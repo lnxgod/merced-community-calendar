@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import test from 'node:test';
-import { eventDateLabel, eventTime, localToday, pacificDateTime, stepMonth } from '../src/dates.js';
+import { eventDateLabel, eventListDate, eventTime, localToday, pacificDateTime, stepMonth } from '../src/dates.js';
 import { communityOptions, eventMonths, eventOccursOnDate, filterEvents, isHalloweenCandyEvent, selectFeaturedEvent, selectVisibleEvents, validEvent } from '../src/events.js';
 
 const event = (id, overrides = {}) => ({
@@ -186,13 +186,21 @@ test('month and day browsing never restore expired records and keep explicit sor
     event('active-span', { date: '2026-09-28', endDate: '2026-10-06', allDay: true, startTime: null, endTime: null }),
   ];
   const now = at('2026-10-05T18:30:00Z');
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10' })), ['active-span', 'z-ongoing', 'a-later']);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', selectedDate: '2026-10-05' })), ['active-span', 'z-ongoing', 'a-later']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10' })), ['z-ongoing', 'a-later', 'active-span']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', selectedDate: '2026-10-05' })), ['z-ongoing', 'a-later', 'active-span']);
   assert.deepEqual(ids(selectVisibleEvents(records, { now, selectedDate: '2026-10-01' })), []);
   assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-09' })), []);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'desc' })), ['a-later', 'z-ongoing', 'active-span']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'desc' })), ['active-span', 'a-later', 'z-ongoing']);
   assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'title' })), ['a-later', 'active-span', 'z-ongoing']);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now })), ['active-span', 'z-ongoing', 'a-later', 'future']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now })), ['z-ongoing', 'a-later', 'active-span', 'future']);
+});
+
+test('ongoing listing cards show the last date, without changing event details', () => {
+  const span = event('exhibit', { date: '2026-11-04', endDate: '2026-12-10', allDay: true, startTime: null, endTime: null });
+  assert.deepEqual(eventListDate(span, '2026-12-05'), { badgeDate: '2026-12-10', label: 'Through Dec 10, 2026' });
+  assert.equal(eventListDate(span, '2026-11-03').badgeDate, '2026-11-04');
+  assert.match(eventDateLabel(span), /November 4.*December 10/);
+  assert.deepEqual(eventListDate(event('single'), '2026-10-05'), { badgeDate: '2026-10-05', label: 'Oct 5, 2026' });
 });
 
 test('explicit recurring occurrences roll forward without manufacturing additional dates', () => {
