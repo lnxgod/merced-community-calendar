@@ -35,12 +35,15 @@ export default function App() {
   );
   const [now, setNow] = useState(() => new Date());
   const [browsingMonth, setBrowsingMonth] = useState(null);
-  const [selectedDate, setSelectedDate] = useState(null);
+  const [chosenDate, setSelectedDate] = useState(null);
   const [sort, setSort] = useState('asc');
   const [dialog, setDialog] = useState(null);
   const today = localToday(now);
-  const month = browsingMonth ?? today.slice(0, 7);
-  const upcoming = browsingMonth === null;
+  const currentMonth = today.slice(0, 7);
+  const activeMonth = browsingMonth && browsingMonth >= currentMonth ? browsingMonth : null;
+  const month = activeMonth ?? currentMonth;
+  const selectedDate = chosenDate && chosenDate >= today ? chosenDate : null;
+  const upcoming = activeMonth === null;
   useEffect(() => {
     let timer;
     const refresh = () => {
@@ -87,13 +90,14 @@ export default function App() {
   const categories = useMemo(() => [...new Set(data.events.map(event => event.category))].sort(), [data.events]);
   const cities = useMemo(() => communityOptions(data.events, data.dropOffLocations), [data.events, data.dropOffLocations]);
   const months = useMemo(() => {
-    const values = new Set([month, ...data.events.flatMap(eventMonths)]);
-    for (let index = 0; index < 12; index++) values.add(stepMonth(today.slice(0, 7), index));
+    const values = new Set([month, ...data.events.flatMap(eventMonths).filter(value => value >= currentMonth)]);
+    for (let index = 0; index < 12; index++) values.add(stepMonth(currentMonth, index));
     return [...values].sort();
-  }, [data.events, month, today]);
+  }, [data.events, month, currentMonth]);
   const illustratedEvents = useMemo(() => withEventImages(data.events, imageManifest), [data.events, imageManifest]);
   const matchingEvents = useMemo(() => filterEvents(illustratedEvents, { city, category, query, halloweenOnly, lightShowsOnly, toyDrive }), [illustratedEvents, city, category, query, halloweenOnly, lightShowsOnly, toyDrive]);
-  const visibleEvents = useMemo(() => selectVisibleEvents(matchingEvents, { now, month: browsingMonth, selectedDate, sort }), [matchingEvents, now, browsingMonth, selectedDate, sort]);
+  const upcomingMatches = useMemo(() => selectVisibleEvents(matchingEvents, { now }), [matchingEvents, now]);
+  const visibleEvents = useMemo(() => selectVisibleEvents(upcomingMatches, { now, month: activeMonth, selectedDate, sort }), [upcomingMatches, now, activeMonth, selectedDate, sort]);
   const featuredPlacement = toyDrive === 'events' ? 'toy-drive-events' : halloweenOnly ? 'halloween-events' : 'events';
   const featured = status === 'ready' && upcoming && toyDrive !== 'drop-offs'
     ? selectFeaturedEvent(featuredFeed, visibleEvents, { now, placement: featuredPlacement })
@@ -101,9 +105,9 @@ export default function App() {
   function showUpcoming() { setBrowsingMonth(null); setSelectedDate(null); setSort('asc'); }
   function setMonth(value) {
     if (value === 'upcoming') showUpcoming();
-    else { setBrowsingMonth(value); setSelectedDate(null); }
+    else if (value >= currentMonth) { setBrowsingMonth(value); setSelectedDate(null); }
   }
-  function selectDate(value) { setBrowsingMonth(month); setSelectedDate(value); }
+  function selectDate(value) { if (value && value < today) return; setBrowsingMonth(month); setSelectedDate(value); }
   function resetFilters() { setQuery(''); setCity('all'); setCategory('all'); setHalloweenOnly(false); setLightShowsOnly(false); setToyDrive('all'); showUpcoming(); }
   function toggleToyDrive(value) { setToyDrive(old => old === value ? 'all' : value); setHalloweenOnly(false); setLightShowsOnly(false); }
   function toggleHalloween() { setHalloweenOnly(old => !old); setLightShowsOnly(false); setToyDrive('all'); }
@@ -126,5 +130,5 @@ export default function App() {
       </button>
     </section> : null}
     <HolidayLinks />
-    <Filters query={query} setQuery={setQuery} city={city} setCity={setCity} cities={cities} category={category} setCategory={setCategory} month={upcoming ? 'upcoming' : month} setMonth={setMonth} months={months} categories={categories} halloweenOnly={halloweenOnly} setHalloweenOnly={setHalloweenOnly} toggleHalloween={toggleHalloween} lightShowsOnly={lightShowsOnly} toggleLightShows={toggleLightShows} toyDrive={toyDrive} toggleToyDrive={toggleToyDrive} onReset={resetFilters} /><div className="calendar-layout">{toyDrive === 'drop-offs' ? <DropOffLocations locations={dropOffLocations} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /> : <><details className="mobile-date-picker"><summary><Icon name="calendar" size={18} />Choose a date<Icon name="down" size={16} /></summary><MiniCalendar month={month} setMonth={setMonth} events={matchingEvents} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /></details><EventList toyDrive={toyDrive} events={visibleEvents} month={month} upcoming={upcoming} showUpcoming={showUpcoming} selectedDate={selectedDate} clearDate={() => setSelectedDate(null)} sort={sort} setSort={setSort} onSelect={onSelectEvent} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /><aside className="calendar-rail"><MiniCalendar month={month} setMonth={setMonth} events={matchingEvents} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /><SubscribeBand onSubscribe={onSubscribe} /></aside></>}</div></div></main><Footer onAbout={onAbout} onSubscribe={onSubscribe} /></div>{dialog?.type === 'event' ? <EventDialog event={withEventImages([dialog.event], imageManifest)[0]} onClose={onClose} /> : dialog?.type === 'about' ? <AboutDialog onClose={onClose} updatedAt={data.updatedAt} count={data.events.length} /> : dialog?.type === 'subscribe' ? <SubscribeDialog onClose={onClose} config={config} configStatus={configStatus} /> : null}</>;
+    <Filters query={query} setQuery={setQuery} city={city} setCity={setCity} cities={cities} category={category} setCategory={setCategory} month={upcoming ? 'upcoming' : month} setMonth={setMonth} months={months} categories={categories} halloweenOnly={halloweenOnly} setHalloweenOnly={setHalloweenOnly} toggleHalloween={toggleHalloween} lightShowsOnly={lightShowsOnly} toggleLightShows={toggleLightShows} toyDrive={toyDrive} toggleToyDrive={toggleToyDrive} onReset={resetFilters} /><div className="calendar-layout">{toyDrive === 'drop-offs' ? <DropOffLocations locations={dropOffLocations} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /> : <><details className="mobile-date-picker"><summary><Icon name="calendar" size={18} />Choose a date<Icon name="down" size={16} /></summary><MiniCalendar month={month} setMonth={setMonth} events={upcomingMatches} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /></details><EventList toyDrive={toyDrive} events={visibleEvents} month={month} upcoming={upcoming} showUpcoming={showUpcoming} selectedDate={selectedDate} clearDate={() => setSelectedDate(null)} sort={sort} setSort={setSort} onSelect={onSelectEvent} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /><aside className="calendar-rail"><MiniCalendar month={month} setMonth={setMonth} events={upcomingMatches} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /><SubscribeBand onSubscribe={onSubscribe} /></aside></>}</div></div></main><Footer onAbout={onAbout} onSubscribe={onSubscribe} /></div>{dialog?.type === 'event' ? <EventDialog event={withEventImages([dialog.event], imageManifest)[0]} onClose={onClose} /> : dialog?.type === 'about' ? <AboutDialog onClose={onClose} updatedAt={data.updatedAt} count={data.events.length} /> : dialog?.type === 'subscribe' ? <SubscribeDialog onClose={onClose} config={config} configStatus={configStatus} /> : null}</>;
 }

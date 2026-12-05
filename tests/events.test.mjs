@@ -99,12 +99,12 @@ test('an all-day span covers every inclusive date and expires after its last Pac
   for (let day = 7; day <= 14; day++) {
     const date = `2026-11-${String(day).padStart(2, '0')}`;
     assert.equal(eventOccursOnDate(field, date), true, date);
-    assert.deepEqual(ids(selectVisibleEvents(records, { selectedDate: date })), ['field-of-honor']);
+    assert.deepEqual(ids(selectVisibleEvents(records, { now: at('2026-11-07T20:00:00Z'), selectedDate: date })), ['field-of-honor']);
     assert.deepEqual(ids(selectVisibleEvents(records, { now: at(`${date}T20:00:00Z`) })), ['field-of-honor']);
   }
   for (const date of ['2026-11-06', '2026-11-15']) {
     assert.equal(eventOccursOnDate(field, date), false, date);
-    assert.deepEqual(selectVisibleEvents(records, { selectedDate: date }), []);
+    assert.deepEqual(selectVisibleEvents(records, { now: at('2026-11-07T20:00:00Z'), selectedDate: date }), []);
   }
   assert.equal(selectVisibleEvents(records, { now: at('2026-11-15T07:59:59Z') }).length, 1);
   assert.equal(selectVisibleEvents(records, { now: at('2026-11-15T08:00:00Z') }).length, 0);
@@ -129,9 +129,9 @@ test('all-day spans include intervening months and remain available across DST a
   });
   assert.deepEqual(eventMonths(long), ['2026-11', '2026-12', '2027-01']);
   for (const month of ['2026-11', '2026-12', '2027-01']) {
-    assert.deepEqual(ids(selectVisibleEvents([long], { month })), ['winter-display'], month);
+    assert.deepEqual(ids(selectVisibleEvents([long], { now: at('2026-11-30T20:00:00Z'), month })), ['winter-display'], month);
   }
-  for (const month of ['2026-10', '2027-02']) assert.deepEqual(selectVisibleEvents([long], { month }), []);
+  for (const month of ['2026-10', '2027-02']) assert.deepEqual(selectVisibleEvents([long], { now: at('2026-11-30T20:00:00Z'), month }), []);
   assert.equal(eventOccursOnDate(long, '2027-01-01'), true);
 });
 
@@ -178,14 +178,21 @@ test('visitor and build-host timezone cannot change the Pacific cutoff', () => {
   }
 });
 
-test('manual month/date browsing exposes history and keeps explicit sort choices', () => {
-  const records = [event('z-today'), event('a-past', { date: '2026-10-01' }), event('future', { date: '2026-11-01' })];
+test('month and day browsing never restore expired records and keep explicit sorting', () => {
+  const records = [
+    event('z-ongoing'), event('a-later', { startTime: '15:00', endTime: '16:00' }),
+    event('ended-today', { endTime: '11:00' }), event('a-past', { date: '2026-10-01' }),
+    event('future', { date: '2026-11-01' }),
+    event('active-span', { date: '2026-09-28', endDate: '2026-10-06', allDay: true, startTime: null, endTime: null }),
+  ];
   const now = at('2026-10-05T18:30:00Z');
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10' })), ['a-past', 'z-today']);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', selectedDate: '2026-10-01' })), ['a-past']);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'desc' })), ['z-today', 'a-past']);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'title' })), ['a-past', 'z-today']);
-  assert.deepEqual(ids(selectVisibleEvents(records, { now })), ['z-today', 'future']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10' })), ['active-span', 'z-ongoing', 'a-later']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', selectedDate: '2026-10-05' })), ['active-span', 'z-ongoing', 'a-later']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, selectedDate: '2026-10-01' })), []);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-09' })), []);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'desc' })), ['a-later', 'z-ongoing', 'active-span']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now, month: '2026-10', sort: 'title' })), ['a-later', 'active-span', 'z-ongoing']);
+  assert.deepEqual(ids(selectVisibleEvents(records, { now })), ['active-span', 'z-ongoing', 'a-later', 'future']);
 });
 
 test('explicit recurring occurrences roll forward without manufacturing additional dates', () => {
@@ -225,8 +232,8 @@ test('ghost toggle composes with search, community, category and explicit date f
   const filters = { halloweenOnly: true, query: 'trunk', city: 'Atwater', category: 'Festivals & community' };
   const matched = filterEvents(records, filters);
   assert.deepEqual(ids(matched), ['tarmac', 'atwater']);
-  assert.deepEqual(ids(selectVisibleEvents(matched, { selectedDate: '2026-10-24' })), ['atwater']);
-  assert.deepEqual(selectVisibleEvents(matched, { selectedDate: '2026-10-25' }), []);
+  assert.deepEqual(ids(selectVisibleEvents(matched, { now: at('2026-10-23T18:00:00Z'), selectedDate: '2026-10-24' })), ['atwater']);
+  assert.deepEqual(selectVisibleEvents(matched, { now: at('2026-10-23T18:00:00Z'), selectedDate: '2026-10-25' }), []);
   assert.deepEqual(filterEvents(records, { ...filters, category: 'Sports' }), []);
   const partySearch = { query: 'Halloween Party', city: 'Atwater' };
   assert.equal(filterEvents(records, { ...partySearch, halloweenOnly: true }).length, 0);

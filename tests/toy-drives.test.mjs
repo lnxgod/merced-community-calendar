@@ -88,15 +88,15 @@ test('collection spans intersect covered calendar dates and months including mon
   assert.deepEqual(eventMonths(dropOff), ['2026-11', '2026-12']);
   for (const date of ['2026-11-01', '2026-11-17', '2026-12-05']) {
     assert.equal(eventOccursOnDate(dropOff, date), true);
-    assert.deepEqual(selectVisibleEvents([dropOff], { selectedDate: date }), [dropOff]);
+    assert.deepEqual(selectVisibleEvents([dropOff], { now: new Date('2026-10-31T20:00:00Z'), selectedDate: date }), [dropOff]);
   }
   for (const date of ['2026-10-31', '2026-12-06']) {
     assert.equal(eventOccursOnDate(dropOff, date), false);
-    assert.deepEqual(selectVisibleEvents([dropOff], { selectedDate: date }), []);
+    assert.deepEqual(selectVisibleEvents([dropOff], { now: new Date('2026-10-31T20:00:00Z'), selectedDate: date }), []);
   }
   assert.equal(eventOverlapsMonth(dropOff, '2026-12'), true);
-  assert.deepEqual(selectVisibleEvents([dropOff], { month: '2026-12' }), [dropOff]);
-  assert.deepEqual(selectVisibleEvents([dropOff], { month: '2027-01' }), []);
+  assert.deepEqual(selectVisibleEvents([dropOff], { now: new Date('2026-10-31T20:00:00Z'), month: '2026-12' }), [dropOff]);
+  assert.deepEqual(selectVisibleEvents([dropOff], { now: new Date('2026-10-31T20:00:00Z'), month: '2027-01' }), []);
 });
 
 test('timed collection events keep their published times and expire at the known end', () => {

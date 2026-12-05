@@ -60,8 +60,9 @@ function hasNotEnded(event, current) {
 
 export function selectVisibleEvents(events, { now = new Date(), month = null, selectedDate = null, sort = 'asc' } = {}) {
   const current = pacificDateTime(now);
-  return events.filter(event => selectedDate ? eventOccursOnDate(event, selectedDate)
-    : month ? eventOverlapsMonth(event, month) : hasNotEnded(event, current))
+  if ((selectedDate && selectedDate < current.date) || (!selectedDate && month && month < current.date.slice(0, 7))) return [];
+  return events.filter(event => hasNotEnded(event, current) && (selectedDate
+    ? eventOccursOnDate(event, selectedDate) : month ? eventOverlapsMonth(event, month) : true))
     .sort((a, b) => {
       const chronological = a.date.localeCompare(b.date)
         || (a.startTime ?? '99:99').localeCompare(b.startTime ?? '99:99')
