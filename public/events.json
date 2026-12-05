@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:49:38Z",
+  "updatedAt": "2026-12-05T00:41:15Z",
   "events": [
     {
       "id": "uc-merced-la-galeria-chicano-prints-exhibition-2026-10-14",
@@ -749,6 +749,21 @@
       "cost": "Prices vary by service. The standard rabies vaccine is $40 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
       "sourceName": "PetVet — Merced community clinic",
       "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
+    },
+    {
+      "id": "earthworks-makers-market-toy-drop-off-2026-12-06",
+      "toyDriveType": "event",
+      "title": "Toy Drop-Off at the Main Street Makers Market",
+      "date": "2026-12-06",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main St., Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Bring a new, unwrapped toy to the GameChangers AI collection during the Main Street Makers Market. Donations support Merced’s Cops & Fire for Kids program. The posted hours are for this special collection.",
+      "cost": "No ticket or minimum donation announced for the toy drop-off.",
+      "sourceName": "GameChangers AI — public toy drop-off announcement",
+      "sourceUrl": "https://www.reddit.com/r/Merced/comments/1ycua7s/merced_toy_dropoffs_this_weekend_d%C3%B3nde_donar/"
     },
     {
       "id": "silent-book-club-merced-2026-12-06",
