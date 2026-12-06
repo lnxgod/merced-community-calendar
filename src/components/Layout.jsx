@@ -35,6 +35,7 @@ export function Hero() {
 export function HolidayLinks() {
   return <nav className="holiday-links" aria-label="Hatzer family toy drive and holiday light show">
     <a href="/toydrive/">GameChangers AI Toy Drive &amp; Holiday Lights Show</a>
+    <a href="https://kmph.com/news/local/mcswain-home-doubles-as-extravagant-holiday-light-show-and-toy-drive-drop-off-christmas-donation">As seen on the news: FOX26 on the McSwain light show and toy drive</a>
     <a href="/toydrive/#watch">Watch the YouTube videos</a>
     <a href="/toydrive/#request">Vote at the house</a>
   </nav>;
