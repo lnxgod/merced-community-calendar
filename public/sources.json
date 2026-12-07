@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:28:54-08:00",
+  "updatedAt": "2026-12-06T16:37:33-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3419,6 +3419,21 @@
     {
       "name": "Merced County Transit — bus routes and schedules",
       "url": "https://www.mercedthebus.com/128/Bus-Routes-Schedules",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Cornerstone Community Church — The Living Nativity",
+      "url": "https://ccchowchilla.com/thelivingnativity",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Cornerstone Community Church — This Week",
+      "url": "https://ccchowchilla.com/this-week-at-cornerstone",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Cornerstone Community Church — Living Nativity organizer updates",
+      "url": "https://www.facebook.com/events/4650705835164610/",
       "lastChecked": "2026-12-06"
     }
   ]

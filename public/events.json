@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:28:54-08:00",
+  "updatedAt": "2026-12-06T16:37:33-08:00",
   "events": [
     {
       "city": "Merced",
@@ -1183,6 +1183,20 @@
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/take-a-spin-41"
     },
     {
+      "id": "cornerstone-living-nativity-chowchilla-2026-12-12",
+      "title": "The Living Nativity — Cornerstone Community Church",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Chowchilla",
+      "location": "Cornerstone Community Church, 208 Fig Tree Road, Chowchilla, CA 93610",
+      "category": "Festivals & community",
+      "description": "Take a trailer ride along a lantern-lit path through the Christmas story, with live actors and animals. The story is shared in English and Spanish. The outdoor event is canceled if it rains. Check the organizer’s event announcement for weather updates.",
+      "cost": "Free admission and parking. Open to all ages. No tickets required.",
+      "sourceName": "Cornerstone Community Church",
+      "sourceUrl": "https://ccchowchilla.com/thelivingnativity"
+    },
+    {
       "title": "Mary Poppins — Playhouse Merced",
       "date": "2026-12-12",
       "startTime": "19:30",
@@ -1372,6 +1386,20 @@
       "cost": "The venue does not list an admission charge.",
       "sourceName": "Marketplace at Merced",
       "sourceUrl": "https://www.marketplaceatmerced.com/events/south-pacific-dance-co-leons-dancers/"
+    },
+    {
+      "id": "cornerstone-living-nativity-chowchilla-2026-12-13",
+      "title": "The Living Nativity — Cornerstone Community Church",
+      "date": "2026-12-13",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "city": "Chowchilla",
+      "location": "Cornerstone Community Church, 208 Fig Tree Road, Chowchilla, CA 93610",
+      "category": "Festivals & community",
+      "description": "Take a trailer ride along a lantern-lit path through the Christmas story, with live actors and animals. The story is shared in English and Spanish. The outdoor event is canceled if it rains. Check the organizer’s event announcement for weather updates.",
+      "cost": "Free admission and parking. Open to all ages. No tickets required.",
+      "sourceName": "Cornerstone Community Church",
+      "sourceUrl": "https://ccchowchilla.com/thelivingnativity"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-14",
