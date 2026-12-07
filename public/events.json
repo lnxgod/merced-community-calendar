@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:37:33-08:00",
+  "updatedAt": "2026-12-07T08:00:22-08:00",
   "events": [
     {
       "city": "Merced",
@@ -86,78 +86,6 @@
       "allDay": true,
       "endDate": "2026-12-26",
       "lightShow": true
-    },
-    {
-      "id": "kids-discovery-station-christmas-photos-santa-2026-12-06",
-      "title": "Christmas at Kids Discovery Station — Photos with Santa",
-      "date": "2026-12-06",
-      "startTime": "10:00",
-      "endTime": "17:00",
-      "city": "Merced",
-      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
-      "category": "Festivals & community",
-      "description": "The museum lists holiday crafts, Slime Time and photos with Santa. Santa is there from 11 a.m. to 1 p.m. No advance registration is required.",
-      "cost": "The museum lists regular admission at $7 per adult and per child over age 1. No separate event fee is listed.",
-      "sourceName": "Kids Discovery Station",
-      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/annual-christmas-event-photos-with-santa"
-    },
-    {
-      "title": "Mary Poppins — Playhouse Merced",
-      "date": "2026-12-06",
-      "startTime": "14:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Playhouse Merced, 452 W Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Community musical production; rated G by the venue. Tickets required.",
-      "sourceUrl": "https://playhousemerced.ludus.com/index.php",
-      "sourceName": "Playhouse Merced",
-      "cost": "$22–$25; check ticket availability",
-      "timeNote": "End time has not been published. Confirm ticket availability before visiting.",
-      "id": "mary-poppins-playhouse-merced-2026-12-06"
-    },
-    {
-      "id": "petvet-merced-community-clinic-2026-12-06",
-      "title": "Walk-In Pet Vaccination Clinic — Merced",
-      "date": "2026-12-06",
-      "startTime": "16:00",
-      "endTime": "17:30",
-      "city": "Merced",
-      "location": "Tractor Supply Company, 882 South Coffee Street, Merced, CA 95341",
-      "category": "Community services",
-      "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
-      "cost": "Prices vary by service. The standard rabies vaccine is $40 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
-      "sourceName": "PetVet — Merced community clinic",
-      "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
-    },
-    {
-      "id": "silent-book-club-merced-2026-12-06",
-      "title": "Silent Book Club — Coffee Bandits",
-      "date": "2026-12-06",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "city": "Merced",
-      "location": "Coffee Bandits, 309 W Main Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "LGBTQ Merced hosts a reading and social meetup. Bring a book of your choice; participants read their own books and can chat with other readers.",
-      "cost": "Admission charge not published; check with the organizer.",
-      "sourceName": "LGBTQ Merced",
-      "sourceUrl": "https://www.lgbtqmerced.org/events/silent-book-club/",
-      "timeNote": "This occurrence and its hours are explicitly listed in the public calendar: https://www.lgbtqmerced.org/events/"
-    },
-    {
-      "id": "drama-island-16-mac-2026-12-06",
-      "title": "Drama Island 16: No Safe Harbor",
-      "date": "2026-12-06",
-      "startTime": "18:30",
-      "endTime": "20:30",
-      "city": "Merced",
-      "location": "Merced Multicultural Arts Center, Black Box Theater, 645 W. Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "One of five live Drama Island performances featuring 14 contestants taking part in challenges while supporting their chosen charitable causes. The organizer lists a season pass covering all five Sunday shows from November 8 through December 6. Check with the organizer for single-show pricing, ticket availability and any ticketing fees.",
-      "cost": "$45 season pass for all five shows; single-show price and ticketing fees are not published.",
-      "sourceName": "Merced County Arts Council / Multicultural Arts Center",
-      "sourceUrl": "https://www.artsmerced.org/events-list/drama-island-16-fcjjd-533dz-tws6c"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-07",
