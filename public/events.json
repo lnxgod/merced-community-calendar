@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:00:22-08:00",
+  "updatedAt": "2026-12-08T08:03:32-08:00",
   "events": [
     {
       "city": "Merced",
@@ -86,94 +86,6 @@
       "allDay": true,
       "endDate": "2026-12-26",
       "lightShow": true
-    },
-    {
-      "id": "harvest-time-perishable-food-pickup-2026-12-07",
-      "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
-      "date": "2026-12-07",
-      "startTime": null,
-      "endTime": null,
-      "city": "Merced",
-      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
-      "category": "Community services",
-      "description": "Walk-up perishable food pickup. Bring two grocery bags and be in line by 9 a.m. to be served.",
-      "cost": "No charge is listed on the organizer’s distribution calendar.",
-      "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
-      "sourceName": "Harvest Time — public distribution calendar",
-      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
-    },
-    {
-      "id": "mommy-me-tap-ballet-mac-2026-12-07",
-      "title": "Mommy & Me — Merced Tap and Ballet",
-      "date": "2026-12-07",
-      "startTime": "09:00",
-      "endTime": "09:45",
-      "city": "Merced",
-      "location": "The MAC, 645 W. Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Tap and ballet movement class for parents with infants and toddlers. Advance registration through Merced Tap and Ballet is required.",
-      "sourceUrl": "https://www.artsmerced.org/events-list/merced-dance-tap-ballet-mommy-me-class",
-      "sourceName": "Merced County Arts Council / The MAC",
-      "cost": "Varies; confirm class fee when registering.",
-      "timeNote": "Organizer publishes Mondays from October 5 through December 21, 2026. Confirm availability and any schedule changes before attending."
-    },
-    {
-      "id": "teens-movie-merced-library-2026-12-07",
-      "title": "Teens: Movie — Merced Main Library",
-      "date": "2026-12-07",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "city": "Merced",
-      "location": "Merced Main Library, Teens Department, 2100 O Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "Movie program for teens ages 12–18.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19432&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "merced-city-council-2026-12-07",
-      "title": "Merced City Council Meeting",
-      "date": "2026-12-07",
-      "startTime": "18:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
-      "category": "Community services",
-      "description": "The City of Merced lists this public City Council meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
-      "cost": "No admission fee listed.",
-      "timeNote": "The city lists the start time only.",
-      "sourceName": "City of Merced — official meeting calendar",
-      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
-    },
-    {
-      "id": "nk-designs-social-2026-12-07",
-      "title": "Small Business Social and Potluck at NK Designs",
-      "date": "2026-12-07",
-      "startTime": "18:00",
-      "endTime": "19:30",
-      "city": "Merced",
-      "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
-      "category": "Festivals & community",
-      "description": "Local business owners and visitors can meet over a potluck and exchange ideas. Bring business cards and register for visitors’ night on the organizer’s page.",
-      "cost": "Free visitors’ night ticket.",
-      "sourceName": "NK Designs & Gifts",
-      "sourceUrl": "https://www.nkdesignsgifts.com/events/small-business-social-potlock"
-    },
-    {
-      "id": "merced-pd-operation-santa-central-2026-12-07",
-      "title": "Operation Santa — Central Merced",
-      "date": "2026-12-07",
-      "startTime": "18:00",
-      "endTime": "21:00",
-      "city": "Merced",
-      "location": "Central Merced neighborhoods, Merced, CA",
-      "category": "Festivals & community",
-      "description": "Merced Police escort Santa on his sleigh through local neighborhoods. Families are invited to wave as Santa goes by, and helpers will hand out candy canes along the way.",
-      "sourceName": "Merced Police Department — official Operation Santa announcement",
-      "sourceUrl": "https://www.facebook.com/mercedpolice/posts/pfbid02BF7KYqyFxZfu2xtks52b78r1BsDu2judUGhbtp6vUwqQZ2LCdjQSMM2KiQEBnwR5l",
-      "cost": "Public neighborhood viewing. No ticket or registration announced.",
-      "timeNote": "The overall route is scheduled for 6–9 p.m. Arrival times vary along the route. Check the official announcement for specific streets and updates."
     },
     {
       "id": "merced-county-supervisors-2026-12-08",
@@ -603,6 +515,20 @@
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16",
       "sourceName": "Merced College Community Education",
       "cost": "$55 per participant. Register through Merced College Community Education. See the class registration page for current availability."
+    },
+    {
+      "id": "atwater-womens-club-december-bunco-night-2026-12-10",
+      "title": "December Bunco Night — Atwater Women’s Club",
+      "date": "2026-12-10",
+      "startTime": "17:30",
+      "endTime": "20:00",
+      "city": "Atwater",
+      "location": "Atwater Women’s Club, 1201 Grove Avenue, Atwater, CA 95301",
+      "category": "Games & hobbies",
+      "description": "A public holiday Bunco night for beginners and experienced players. The club lists social time at 5:30 p.m. and play at 6 p.m. Participants are asked to bring a food item to share.",
+      "cost": "$5 to play.",
+      "sourceName": "Atwater Women’s Club",
+      "sourceUrl": "https://www.facebook.com/events/1159363676994421/"
     },
     {
       "id": "a-christmas-adventure-bloss-house-2026-12-10",
