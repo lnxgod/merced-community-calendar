@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "id": "moes-wonderland-gamechangers-demo-2026-12-12",
+      "title": "Meet GameChangers AI at Moe’s Christmas Wonderland",
+      "summary": "Saturday, Dec. 12, 1–4 p.m. at Moe’s Sidekicks in Atwater. See our technology demos and get a preview of our 2027 classes. Bring a new, unwrapped toy and your whole family gets in free.",
+      "actionLabel": "See Wonderland details",
+      "placements": ["events", "toy-drive-events"],
+      "target": {
+        "type": "event",
+        "id": "moes-sidekicks-christmas-wonderland-2026-12-12"
+      },
+      "theme": "toy-drive",
+      "startsAt": "2026-12-08T00:00:00-08:00",
+      "endsAt": "2026-12-12T16:00:00-08:00"
+    },
+    {
       "id": "merced-turkey-trot-weekend-2026-11-21",
       "title": "Merced Turkey Trot",
       "summary": "Saturday, November 21 at Lake Yosemite. Check-in opens at 9 a.m. Pacific. Bring a new, unwrapped toy to receive a raffle ticket.",

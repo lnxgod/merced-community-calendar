@@ -4,7 +4,6 @@ import '../holiday-links.css';
 const organizationLogo = `${import.meta.env.BASE_URL}assets/gamechangers-ai-logo.png`;
 const googlePlayUrl = 'https://play.google.com/store/apps/details?id=org.gamechangersai.aroundtown';
 const appStoreUrl = 'https://apps.apple.com/us/app/around-town-central-valley/id6832053925';
-const wonderlandEndsAt = Date.parse('2026-12-12T16:00:00-08:00');
 export function Header({ onAbout, onSubscribe }) {
   return <header className="site-header">
     <div className="brand-lockup">
@@ -33,24 +32,10 @@ export function Hero() {
     <img src={`${import.meta.env.BASE_URL}assets/valley-dark.png`} alt="" className="valley-illustration valley-dark" />
   </section>;
 }
-export function HolidayLinks({ now }) {
-  return <>
-    {now < wonderlandEndsAt && <section className="featured-event" aria-labelledby="holiday-feature-title">
-      <div>
-        <p className="featured-event-label">Featured: McSwain Holiday Lights Show</p>
-        <h2 id="holiday-feature-title">Come see us at Moe’s Christmas Wonderland!</h2>
-        <p className="featured-event-summary">Join GameChangers AI on Saturday, December 12, from 1 to 4 p.m. at Moe’s Sidekicks in Atwater. We’ll demonstrate our technology and share a preview of what we’ll teach in our 2027 classes.</p>
-        <p className="featured-event-summary">Bring a <strong>new, unwrapped toy</strong> and your <strong>whole family gets in free</strong>.</p>
-      </div>
-      <a className="button" href="/toydrive/#visit">Plan your visit to our house<Icon name="right" size={18} /></a>
-    </section>}
-    <nav className="holiday-links" aria-label="Hatzer family toy drive and holiday light show">
-      <a href="/toydrive/">GameChangers AI Toy Drive &amp; Holiday Lights Show</a>
-      <a href="https://kmph.com/news/local/mcswain-home-doubles-as-extravagant-holiday-light-show-and-toy-drive-drop-off-christmas-donation">As seen on the news: FOX26 on the McSwain light show and toy drive</a>
-      <a href="/toydrive/#watch">Watch the YouTube videos</a>
-      <a href="/toydrive/#request">Vote at the house</a>
-    </nav>
-  </>;
+export function HouseVisitLink() {
+  return <nav className="holiday-links" aria-label="McSwain holiday light show">
+    <a href="/toydrive/#visit">Visit the McSwain light show<Icon name="right" size={18} /></a>
+  </nav>;
 }
 export function SubscribeBand({ onSubscribe }) {
   return <section className="subscribe-band"><h2>Take your town with you.</h2><p>Subscribe once. See new events<br className="wide-rail-break" /> in your calendar.</p><button className="button button-light" onClick={onSubscribe}><Icon name="calendar" />Subscribe to calendar</button></section>;
