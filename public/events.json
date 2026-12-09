@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:03:32-08:00",
+  "updatedAt": "2026-12-09T08:12:42-08:00",
   "events": [
     {
       "city": "Merced",
@@ -86,106 +86,6 @@
       "allDay": true,
       "endDate": "2026-12-26",
       "lightShow": true
-    },
-    {
-      "id": "merced-county-supervisors-2026-12-08",
-      "title": "Merced County Board of Supervisors Public Meeting",
-      "date": "2026-12-08",
-      "startTime": "10:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Board Room, Merced County Administration Building, 2222 M Street, Merced, CA",
-      "category": "Community services",
-      "description": "The Board of Supervisors holds its regular public meeting. The county publishes the agenda and instructions for residents who wish to comment.",
-      "cost": "No admission fee listed.",
-      "sourceName": "Merced County Board of Supervisors",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=15423&calType=0&day=6&month=12&year=2026",
-      "timeNote": "The public session starts at 10 a.m. The county has not published an end time."
-    },
-    {
-      "id": "adult-coloring-atwater-library-2026-12-08",
-      "title": "Adult Coloring — Atwater Library",
-      "date": "2026-12-08",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "city": "Atwater",
-      "location": "Atwater Library, 1600 3rd Street, Atwater, CA 95301",
-      "category": "Library & learning",
-      "description": "Coloring activity for adults ages 18 and up.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18566&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "sensory-playgroup-atwater-library-2026-12-08",
-      "title": "Sensory Playgroup — Atwater Library",
-      "date": "2026-12-08",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "city": "Atwater",
-      "location": "Atwater Library, 1600 3rd Street, Atwater, CA 95301",
-      "category": "Library & learning",
-      "description": "Library sensory playgroup for children ages 0–2.",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18538&month=11&year=2026&day=7&calType=0",
-      "sourceName": "Merced County Library",
-      "cost": "Free"
-    },
-    {
-      "id": "kids-discovery-rhythm-play-2026-12-08",
-      "title": "Rhythm and Play — Kids Discovery Station",
-      "date": "2026-12-08",
-      "startTime": "13:00",
-      "endTime": "13:30",
-      "city": "Merced",
-      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
-      "category": "Library & learning",
-      "description": "Babies and toddlers explore music, movement and singing with a caregiver in the Little Explorers Planet play area.",
-      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/rhythm-and-play-toddler-tuesday-2026-11-17-13-00",
-      "sourceName": "Kids Discovery Station",
-      "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
-    },
-    {
-      "id": "kids-discovery-young-artist-holiday-drop-in-2026-12-08",
-      "title": "Young Artist Academy: Holiday Drop-In — Kids Discovery Station",
-      "date": "2026-12-08",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "city": "Merced",
-      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
-      "category": "Library & learning",
-      "description": "One-day drop-off art program with holiday wreath making and gingerbread house painting. The museum does not list an age range for this session. Confirm age eligibility with the museum before booking.",
-      "cost": "$15 per drop-in ticket. Book through the museum’s event page.",
-      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/young-artist-academy-holiday-drop-in",
-      "sourceName": "Kids Discovery Station"
-    },
-    {
-      "id": "merced-college-whimsical-winter-vintage-ornaments-2026-12-08",
-      "title": "Whimsical Winter — Vintage Folk Art Ornaments",
-      "date": "2026-12-08",
-      "startTime": "17:30",
-      "endTime": "19:30",
-      "city": "Merced",
-      "location": "Dr. Benjamin T. Duran Business Resource Center, room BRC-120, 630 W 19th Street, Merced, CA",
-      "category": "Arts & performances",
-      "description": "Make a vintage-inspired holiday ornament with paint, glazes and mixed-media details. Merced College describes this single-session workshop as kid-friendly and welcomes beginners.",
-      "cost": "$35 per participant. Register through Merced College Community Education.",
-      "sourceName": "Merced College Community Education",
-      "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
-    },
-    {
-      "id": "merced-pd-operation-santa-north-2026-12-08",
-      "title": "Operation Santa — North Merced",
-      "date": "2026-12-08",
-      "startTime": "18:00",
-      "endTime": "21:00",
-      "city": "Merced",
-      "location": "North Merced neighborhoods, Merced, CA",
-      "category": "Festivals & community",
-      "description": "Merced Police escort Santa on his sleigh through local neighborhoods. Families are invited to wave as Santa goes by, and helpers will hand out candy canes along the way.",
-      "sourceName": "Merced Police Department — official Operation Santa announcement",
-      "sourceUrl": "https://www.facebook.com/mercedpolice/posts/pfbid02BF7KYqyFxZfu2xtks52b78r1BsDu2judUGhbtp6vUwqQZ2LCdjQSMM2KiQEBnwR5l",
-      "cost": "Public neighborhood viewing. No ticket or registration announced.",
-      "timeNote": "The overall route is scheduled for 6–9 p.m. Arrival times vary along the route. Check the official announcement for specific streets and updates."
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-09",
@@ -300,6 +200,20 @@
       "timeNote": "Tip-off is the posted local time. The home schedule does not give a finish time.",
       "sourceName": "Merced College Athletics — Women’s Basketball",
       "sourceUrl": "https://mercedcollegebluedevils.com/sports/wbkb/2026-27/schedule"
+    },
+    {
+      "id": "merced-college-ags-habit-fundraiser-2026-12-09",
+      "title": "Merced College AGS Fundraiser at Habit Burger & Grill",
+      "date": "2026-12-09",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "city": "Merced",
+      "location": "Habit Burger & Grill, 3680 G Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "Support student scholarships, leadership and community service. Show the chapter’s flyer at the counter or use GIVEBACK at the kiosk, in the Habit app or on the Habit website. The restaurant donates 20% of qualifying net sales if qualifying sales reach $150. Third-party orders do not count.",
+      "cost": "Food and drinks are sold at menu prices.",
+      "sourceName": "Merced College Alpha Gamma Sigma, Gamma Tau Chapter",
+      "sourceUrl": "https://agsmercedchapter.weebly.com/fundraising.html"
     },
     {
       "title": "Chess Club — Merced Main Library",
@@ -979,6 +893,20 @@
       "cost": "Free. Walk-ins are welcome. An optional RSVP provides event reminders."
     },
     {
+      "id": "cups-christmas-on-clifford-street-matinee-2026-12-12",
+      "title": "Christmas on Clifford Street — Matinee",
+      "date": "2026-12-12",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "city": "Turlock",
+      "location": "Turlock Community Theatre, 1574 East Canal Drive, Turlock, CA 95380",
+      "category": "Arts & performances",
+      "description": "Local young performers tell a holiday story set in 1989 through dance and aerial arts. All ages are welcome. Tickets are available through CUPS Dance, at its office and at the theater on show day.",
+      "cost": "$10 through CUPS Dance. Eventbrite lists $12.51.",
+      "sourceName": "Westside Ministries and CUPS Dance",
+      "sourceUrl": "https://www.westsideministriesturlock.com/cups-dance-music"
+    },
+    {
       "id": "drop-in-digital-help-merced-library-2026-12-12",
       "title": "Drop-In Digital Help — Merced Library",
       "date": "2026-12-12",
@@ -1049,6 +977,20 @@
       "cost": "Free admission and parking. Open to all ages. No tickets required.",
       "sourceName": "Cornerstone Community Church",
       "sourceUrl": "https://ccchowchilla.com/thelivingnativity"
+    },
+    {
+      "id": "cups-christmas-on-clifford-street-evening-2026-12-12",
+      "title": "Christmas on Clifford Street — Evening",
+      "date": "2026-12-12",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "city": "Turlock",
+      "location": "Turlock Community Theatre, 1574 East Canal Drive, Turlock, CA 95380",
+      "category": "Arts & performances",
+      "description": "Local young performers tell a holiday story set in 1989 through dance and aerial arts. All ages are welcome. Tickets are available through CUPS Dance, at its office and at the theater on show day.",
+      "cost": "$10 through CUPS Dance. Eventbrite lists $12.51.",
+      "sourceName": "Westside Ministries and CUPS Dance",
+      "sourceUrl": "https://www.westsideministriesturlock.com/cups-dance-music"
     },
     {
       "title": "Mary Poppins — Playhouse Merced",
