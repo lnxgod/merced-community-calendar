@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:06:42-08:00",
+  "updatedAt": "2026-12-10T10:18:05-08:00",
   "events": [
     {
       "city": "Merced",
@@ -442,10 +442,11 @@
       "city": "Merced",
       "location": "Merced Theatre, 301 W. Main Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "Movie screening at Merced Theatre. See the organizer for admission details.",
+      "description": "Doors open at 6:30 p.m. for the 7 p.m. screening. The theatre will collect optional donations for the County Food Bank.",
       "sourceUrl": "https://www.facebook.com/events/1818219262304316/",
       "sourceName": "Merced Theatre",
-      "timeNote": "End time has not been published. Confirm ticket availability before visiting."
+      "timeNote": "The theatre has not published an end time.",
+      "cost": "Free admission."
     },
     {
       "title": "Mary Poppins — Playhouse Merced",
@@ -792,6 +793,21 @@
       "sourceUrl": "https://www.westsideministriesturlock.com/cups-dance-music"
     },
     {
+      "id": "our-lady-of-guadalupe-mass-merced-2026-12-12",
+      "title": "Our Lady of Guadalupe Mass in Spanish",
+      "date": "2026-12-12",
+      "startTime": "19:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "St. Patrick’s Parish, 671 E Yosemite Ave, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Bishop Joseph Brennan will celebrate Mass in Spanish for the feast of Our Lady of Guadalupe. The service includes a special blessing for families affected by immigration enforcement.",
+      "cost": "The organizer lists no fee or registration requirement.",
+      "timeNote": "The organizer has not published an end time.",
+      "sourceName": "Diocese of Fresno",
+      "sourceUrl": "https://www.dioceseoffresno.org/events/our-lady-of-guadalupe-mass"
+    },
+    {
       "title": "Mary Poppins — Playhouse Merced",
       "date": "2026-12-12",
       "startTime": "19:30",
@@ -919,10 +935,11 @@
       "city": "Merced",
       "location": "Merced Theatre, 301 W. Main Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "Movie screening with special guest Santa, as listed by the theatre. See the organizer for admission details.",
+      "description": "Doors open at 2 p.m. for the 3 p.m. screening. Stay after the movie for a free photo with Santa.",
       "sourceUrl": "https://www.facebook.com/events/1677869659934312/",
       "sourceName": "Merced Theatre",
-      "timeNote": "End time has not been published. Confirm ticket availability before visiting."
+      "timeNote": "The theatre has not published an end time.",
+      "cost": "$5 in advance or $7 at the door. Children ages 3 and under get in free."
     },
     {
       "id": "central-presbyterian-christmas-karol-oke-merced-2026-12-13",
@@ -1572,6 +1589,20 @@
       "sourceName": "tsim+nuj vang — official event registration",
       "sourceUrl": "https://www.eventbrite.com/e/come-home-come-dance-performance-community-offerings-tickets-2003120853395",
       "timeNote": "The organizer’s ticket page lists 7–10 p.m. The venue calendar lists 7–9:30 p.m."
+    },
+    {
+      "id": "carnegie-holiday-pajama-party-2026-12-18",
+      "title": "Family Friday Holiday Pajama Party",
+      "date": "2026-12-18",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "city": "Turlock",
+      "location": "Carnegie Arts Center, 250 N. Broadway, Turlock, CA 95380",
+      "category": "Festivals & community",
+      "description": "Families can wear pajamas for holiday stories, hot cocoa and graham cracker house decorating.",
+      "cost": "Free admission.",
+      "sourceName": "Carnegie Arts Center",
+      "sourceUrl": "https://carnegieartsturlock.org/calendar/family-friday-holiday-pajama-party-2/"
     },
     {
       "title": "Mary Poppins — Playhouse Merced",
