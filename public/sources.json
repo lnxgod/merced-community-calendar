@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:12:42-08:00",
+  "updatedAt": "2026-12-10T08:06:42-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3455,6 +3455,16 @@
       "name": "Westside Ministries and CUPS Dance — Turlock holiday performances",
       "url": "https://www.westsideministriesturlock.com/cups-dance-music",
       "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Merced College Athletics — Men’s Basketball — Merced College Men’s Basketball vs. Porterville",
+      "url": "https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=8va1vvkizaziixn5",
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Mainzer Theatre box office — The Linkin Park Experience — A Live Tribute to Linkin Park",
+      "url": "https://holdmyticket.com/event/469442",
+      "lastChecked": "2026-12-10"
     }
   ]
 }
