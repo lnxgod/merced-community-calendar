@@ -1,6 +1,8 @@
 const details = document.getElementById('dropoff-details');
 const dropoffId = 'game-changers-ai-holiday-show-toy-drop-off';
-const dateLabel = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+const instructions = document.getElementById('dropoff-instructions');
+const closedMessage = 'Toy drop-offs at our house have ended. / Ya terminó la colecta de juguetes en nuestra casa.';
+let collectionClosed = false;
 
 const notices = [...document.querySelectorAll('[data-expires-at]')].map(element => ({
   element,
@@ -16,6 +18,11 @@ function refreshNotices() {
     element.hidden = !(expiresAt > now);
     if (!element.hidden) nextExpiry = Math.min(nextExpiry, expiresAt);
   }
+  if (details && instructions && (collectionClosed || instructions.hidden)) {
+    collectionClosed = true;
+    instructions.hidden = true;
+    details.textContent = closedMessage;
+  }
   if (Number.isFinite(nextExpiry)) {
     noticeTimer = setTimeout(refreshNotices, Math.min(nextExpiry - now, 2_147_483_647));
   }
@@ -25,10 +32,6 @@ if (notices.length) {
   refreshNotices();
   window.addEventListener('pageshow', refreshNotices);
   document.addEventListener('visibilitychange', refreshNotices);
-}
-
-function formatDate(date) {
-  return date ? dateLabel.format(new Date(`${date}T00:00:00Z`)) : '';
 }
 
 async function findDropoff() {
@@ -44,15 +47,10 @@ if (details) {
     if (dropoff) {
       const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/Los_Angeles' }).format(new Date());
       if (dropoff.status === 'closed' || (dropoff.endDate && dropoff.endDate < today)) {
-        document.getElementById('dropoff-instructions').hidden = true;
-        document.getElementById('give-title').textContent = 'Toy collection';
-        details.textContent = 'Toy drop-offs at our house have ended. You can still donate online.';
-      } else {
-        const start = formatDate(dropoff.startDate);
-        const end = formatDate(dropoff.endDate);
-        const dates = start ? [start, end === start ? '' : end].filter(Boolean).join('–') : end && `through ${end}`;
-        const publicDetails = [dates && `Toy collection runs ${dates}.`, dropoff.timeNote].filter(Boolean);
-        if (publicDetails.length) details.textContent = publicDetails.join(' ');
+        collectionClosed = true;
+        refreshNotices();
+      } else if (!collectionClosed && dropoff.timeNote) {
+        details.textContent = dropoff.timeNote;
       }
     }
   } catch {
