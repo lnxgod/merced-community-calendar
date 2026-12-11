@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:18:05-08:00",
+  "updatedAt": "2026-12-11T08:07:21-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3119,7 +3119,7 @@
     {
       "name": "EarthWorks ClaySpace — Pups and Pots: SPCA Art & Adoption Fundraiser — EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/pups-and-pots",
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-12-11"
     },
     {
       "name": "Merced College box office — The Jazz Collective — Merced College Jazz Ensemble",
@@ -3239,7 +3239,7 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/family-movie-night-the-grinch",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-11"
     },
     {
       "name": "EarthWorks ClaySpace",
@@ -3480,6 +3480,26 @@
       "name": "Merced Theatre box office — The Polar Express",
       "url": "https://tickets.mercedtheatre.org/eventperformances.asp?evt=408",
       "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Yosemite Church — public calendar",
+      "url": "https://yosemitechurch.com/calendar",
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Christmas Eve Service at Yosemite Church — 2 p.m.",
+      "url": "https://yosemitechurch.com/calendar/2026/12/24/christmas-eve",
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Christmas Eve Service at Yosemite Church — 3:30 p.m.",
+      "url": "https://yosemitechurch.com/calendar/2026/12/24/christmas-eve-hfcxe",
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Christmas Eve Service at Yosemite Church — 5 p.m.",
+      "url": "https://yosemitechurch.com/calendar/2026/12/24/christmas-eve-hfcxe-jbg34",
+      "lastChecked": "2026-12-11"
     }
   ]
 }
