@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:14:57-08:00",
+  "updatedAt": "2026-12-11T08:22:10-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3524,6 +3524,11 @@
     {
       "name": "Downtown Merced — Pictures with Santa at Arbor Gallery",
       "url": "https://embed.vibemap.net/event/pictures-with-santa-arbor-gallery-reception?list=merced-events&theme=merced",
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Merced’s Most Wanted — Winter Flea Market",
+      "url": "https://www.facebook.com/events/1792532255190500/",
       "lastChecked": "2026-12-11"
     }
   ]

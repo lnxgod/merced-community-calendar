@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:14:57-08:00",
+  "updatedAt": "2026-12-11T08:22:10-08:00",
   "events": [
     {
       "id": "rink-at-castle-ice-skating-season-2026-11-22",
@@ -1645,6 +1645,20 @@
       "cost": "Free entry. Brunch and drinks are sold separately.",
       "sourceName": "Mainzer box office",
       "sourceUrl": "https://tickets.holdmyticket.com/tickets/468729"
+    },
+    {
+      "id": "merced-winter-flea-market-2026-12-20",
+      "title": "Merced’s Winter Flea Market",
+      "date": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "city": "Merced",
+      "location": "Applegate Park, Merced, CA",
+      "category": "Markets",
+      "description": "Browse vintage clothing, handmade gifts and custom apparel from local vendors. Enjoy a live DJ and take photos in the snow from a snow machine.",
+      "cost": "Free admission. Food, drinks and merchandise are sold separately.",
+      "sourceName": "Merced’s Most Wanted",
+      "sourceUrl": "https://www.facebook.com/events/1792532255190500/"
     },
     {
       "id": "kids-discovery-story-puppet-theatre-2026-12-20",
