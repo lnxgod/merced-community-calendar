@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:07:21-08:00",
+  "updatedAt": "2026-12-11T08:14:57-08:00",
   "events": [
     {
       "id": "rink-at-castle-ice-skating-season-2026-11-22",
@@ -411,10 +411,25 @@
       "city": "Merced",
       "location": "Joystiq Arcade & Bar, 325 W Main St, Merced, CA 95340",
       "category": "Games & hobbies",
-      "description": "Collectors can buy, sell and trade sports and trading cards at Joystiq Arcade & Bar. Ask the organizer about age restrictions before bringing younger visitors.",
+      "description": "Collectors can buy, sell and trade cards at Joystiq Arcade & Bar. Bring a new, unwrapped toy for Cops & Fire for Kids during Trade Day if you’d like to donate. Check with the organizer about age restrictions before bringing younger visitors.",
       "cost": "Free admission. Cards and refreshments are optional purchases.",
       "sourceName": "Merced Card Show",
-      "sourceUrl": "https://mercedcardshow.com/"
+      "sourceUrl": "https://mercedcardshow.com/",
+      "toyDriveType": "event"
+    },
+    {
+      "id": "tonia-hemme-old-style-holiday-decor-2026-12-12",
+      "title": "Old Style Holiday Decor Painting Workshop",
+      "date": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "Tonia Hemme Fine Art & Creations, 561 W 18th Street, Suite C, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Paint one or two 9-by-12-inch holiday canvases with step-by-step guidance. Paint and canvas are included. Doors open at 11:30 a.m. Space is limited, so reserve a spot through the studio.",
+      "cost": "One picture costs $25 plus a $0.63 ticket fee. Two pictures cost $40 plus a $1 ticket fee.",
+      "sourceName": "Tonia Hemme Fine Art & Creations",
+      "sourceUrl": "https://www.tonia-hemme-fineart.com/event-details/old-style-holiday-decor-pick-one-or-two"
     },
     {
       "id": "ron-smith-gmc-casa-toy-teen-care-package-drive-2026-12-12",
@@ -1496,8 +1511,8 @@
       "city": "Merced",
       "location": "Merced Multicultural Arts Center, 645 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "Public reception for Arbor Gallery’s Really BIG Show at the Merced Multicultural Arts Center.",
-      "cost": "Free.",
+      "description": "Meet local artists and enjoy appetizers at Arbor Gallery’s Really BIG Show reception. Downtown Merced also lists photos with Santa and Mrs. Claus during the reception.",
+      "cost": "Free reception. The listing does not specify a photo fee.",
       "sourceName": "Merced County Arts Council / The MAC",
       "sourceUrl": "https://www.artsmerced.org/events-list/arbor-gallery-really-big-show-reception-2026"
     },
