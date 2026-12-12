@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:06:10-08:00",
+  "updatedAt": "2026-12-12T08:08:16-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3539,6 +3539,11 @@
     {
       "name": "City of Atwater — December 14 agenda — Atwater City Council Meeting",
       "url": "https://www.atwater.org/wp-content/uploads/2026/12/CC-Agenda-12.14.26.pdf",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "Kids Discovery Station — academy age ranges",
+      "url": "https://www.kidsdiscoverystation.org/general-7",
       "lastChecked": "2026-12-12"
     }
   ]
