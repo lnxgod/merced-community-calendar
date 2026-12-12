@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:12:18-08:00",
+  "updatedAt": "2026-12-12T08:21:45-08:00",
   "events": [
     {
       "id": "rink-at-castle-ice-skating-season-2026-11-22",
@@ -315,6 +315,21 @@
       "timeNote": "The organizer confirms the 4 p.m. start and has not published an end time."
     },
     {
+      "id": "applegate-park-zoo-lights-before-christmas-2026-12-12",
+      "title": "Lights Before Christmas at Applegate Park Zoo",
+      "city": "Merced",
+      "date": "2026-12-12",
+      "startTime": "17:30",
+      "endTime": "19:30",
+      "location": "Applegate Park Zoo, 1045 W 25th St, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Stroll through the zoo’s holiday lights, play in the snow and meet Santa Claus.",
+      "lightShow": true,
+      "cost": "Free for ages 2 and under. Ages 3–13 are $6, ages 14–59 are $7, and ages 60 and older are $5.",
+      "sourceName": "Merced Applegate Zoo",
+      "sourceUrl": "https://www.facebook.com/photo/?fbid=1810646314402330&set=pcb.1810646364402325"
+    },
+    {
       "id": "a-christmas-adventure-bloss-house-2026-12-12",
       "title": "A Christmas Adventure at the Bloss House",
       "date": "2026-12-12",
@@ -577,6 +592,21 @@
       "cost": "The venue does not list an admission charge.",
       "sourceName": "Marketplace at Merced",
       "sourceUrl": "https://www.marketplaceatmerced.com/events/south-pacific-dance-co-leons-dancers/"
+    },
+    {
+      "id": "applegate-park-zoo-lights-before-christmas-2026-12-13",
+      "title": "Lights Before Christmas at Applegate Park Zoo",
+      "city": "Merced",
+      "date": "2026-12-13",
+      "startTime": "17:30",
+      "endTime": "19:30",
+      "location": "Applegate Park Zoo, 1045 W 25th St, Merced, CA 95340",
+      "category": "Festivals & community",
+      "description": "Stroll through the zoo’s holiday lights, play in the snow and meet Santa Claus.",
+      "lightShow": true,
+      "cost": "Free for ages 2 and under. Ages 3–13 are $6, ages 14–59 are $7, and ages 60 and older are $5.",
+      "sourceName": "Merced Applegate Zoo",
+      "sourceUrl": "https://www.facebook.com/photo/?fbid=1810646314402330&set=pcb.1810646364402325"
     },
     {
       "id": "cornerstone-living-nativity-chowchilla-2026-12-13",
