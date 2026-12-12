@@ -1,12 +1,5 @@
 {
   "images": {
-    "a-christmas-adventure-bloss-house-2026-12-11": {
-      "src": "assets/events/a-christmas-adventure-bloss-house-2026.webp",
-      "thumbnailSrc": "assets/events/a-christmas-adventure-bloss-house-2026-thumb.webp",
-      "alt": "A Christmas Adventure flyer for December 10–13, 2026 at the Bloss House in Atwater. Tickets $18.",
-      "width": 1440,
-      "height": 1920
-    },
     "a-christmas-adventure-bloss-house-2026-12-12": {
       "src": "assets/events/a-christmas-adventure-bloss-house-2026.webp",
       "thumbnailSrc": "assets/events/a-christmas-adventure-bloss-house-2026-thumb.webp",
@@ -34,20 +27,6 @@
       "alt": "Bear Creek Ukulele Society group photograph with the society’s banner.",
       "width": 1640,
       "height": 924
-    },
-    "its-a-wonderful-life-merced-2026-12-11": {
-      "src": "assets/events/its-a-wonderful-life-movie-1443e9fe85.webp",
-      "thumbnailSrc": "assets/events/its-a-wonderful-life-movie-1443e9fe85-thumb.webp",
-      "alt": "Merced Theatre promotional artwork for It’s a Wonderful Life.",
-      "width": 500,
-      "height": 500
-    },
-    "mary-poppins-playhouse-merced-2026-12-11": {
-      "src": "assets/events/playhouse-merced-2026-27-season-de31c9963e.webp",
-      "thumbnailSrc": "assets/events/playhouse-merced-2026-27-season-de31c9963e-thumb.webp",
-      "alt": "Playhouse Merced’s complete 2026–27 season poster, including Night of the Living Dead Live, October 16–25, and Mary Poppins, December 4–20.",
-      "width": 1728,
-      "height": 2592
     },
     "mary-poppins-playhouse-merced-2026-12-12": {
       "src": "assets/events/playhouse-merced-2026-27-season-de31c9963e.webp",

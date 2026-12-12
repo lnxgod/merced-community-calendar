@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:22:10-08:00",
+  "updatedAt": "2026-12-12T08:06:10-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -669,7 +669,7 @@
     {
       "name": "City of Atwater Recreation & Community Events",
       "url": "https://secure.rec1.com/CA/atwater-ca/catalog",
-      "lastChecked": "2026-11-18"
+      "lastChecked": "2026-12-12"
     },
     {
       "name": "The City of Atwater — public Facebook page",
@@ -3530,6 +3530,16 @@
       "name": "Merced’s Most Wanted — Winter Flea Market",
       "url": "https://www.facebook.com/events/1792532255190500/",
       "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Kids Discovery Station — Science and Engineering Academy — January Biology Series",
+      "url": "https://www.kidsdiscoverystation.org/event-details/science-and-engineering-academy-7",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "City of Atwater — December 14 agenda — Atwater City Council Meeting",
+      "url": "https://www.atwater.org/wp-content/uploads/2026/12/CC-Agenda-12.14.26.pdf",
+      "lastChecked": "2026-12-12"
     }
   ]
 }
