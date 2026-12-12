@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:08:16-08:00",
+  "updatedAt": "2026-12-12T08:12:18-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3544,6 +3544,21 @@
     {
       "name": "Kids Discovery Station — academy age ranges",
       "url": "https://www.kidsdiscoverystation.org/general-7",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "City of Merced — Planning Commission — Merced Planning Commission Special Meeting",
+      "url": "https://cityofmerced.legistar.com/MeetingDetail.aspx?ID=1470569&GUID=DC0FF0F6-BD37-4E4A-975B-0034A91F5930",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "City of Merced — official cancellation notice — Canceled — Merced Bicycle and Pedestrian Advisory Commission Meeting",
+      "url": "https://cityofmerced.legistar.com/View.ashx?M=A&ID=1359982&GUID=329DF000-3CB1-4838-93B7-CEE19CB14E69",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "name": "City of Merced — official cancellation notice — Canceled — Merced Planning Commission Meeting",
+      "url": "https://cityofmerced.legistar.com/View.ashx?M=A&ID=1359976&GUID=EB58294A-E4DA-466A-AC3A-AAC5BC9D6F8D",
       "lastChecked": "2026-12-12"
     }
   ]

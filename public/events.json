@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:08:16-08:00",
+  "updatedAt": "2026-12-12T08:12:18-08:00",
   "events": [
     {
       "id": "rink-at-castle-ice-skating-season-2026-11-22",
@@ -853,6 +853,21 @@
       "sourceUrl": "https://www.oldtownatwater.org/our-events"
     },
     {
+      "id": "merced-planning-commission-special-2026-12-16",
+      "title": "Merced Planning Commission Special Meeting",
+      "date": "2026-12-16",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "city": "Merced",
+      "location": "City Council Chamber, second floor, Merced Civic Center, 678 W 18th Street, Merced, CA 95340",
+      "category": "Community services",
+      "description": "The Planning Commission will hold a special meeting at the Civic Center. Check the city’s meeting page for the published agenda.",
+      "timeNote": "The city’s calendar feed lists 6–7 p.m. The actual adjournment time may vary.",
+      "cost": "The city lists no admission fee.",
+      "sourceName": "City of Merced — Planning Commission",
+      "sourceUrl": "https://cityofmerced.legistar.com/MeetingDetail.aspx?ID=1470569&GUID=DC0FF0F6-BD37-4E4A-975B-0034A91F5930"
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -1647,18 +1662,18 @@
     },
     {
       "id": "merced-bicycle-pedestrian-advisory-commission-2026-12-22",
-      "title": "Merced Bicycle and Pedestrian Advisory Commission Meeting",
+      "title": "Canceled — Merced Bicycle and Pedestrian Advisory Commission Meeting",
       "date": "2026-12-22",
       "startTime": "16:00",
       "endTime": "17:00",
       "city": "Merced",
       "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
       "category": "Community services",
-      "description": "The City of Merced lists this public Bicycle and Pedestrian Advisory Commission meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "description": "The City of Merced canceled the December 22 meeting because the commission has no items to consider.",
       "cost": "No admission fee listed.",
-      "timeNote": "The City of Merced publishes this scheduled meeting window.",
-      "sourceName": "City of Merced — public meeting calendar",
-      "sourceUrl": "https://www.cityofmerced.gov/Home/Components/Calendar/Event/2641/3546"
+      "timeNote": "The time shown is the canceled meeting’s original schedule.",
+      "sourceName": "City of Merced — official cancellation notice",
+      "sourceUrl": "https://cityofmerced.legistar.com/View.ashx?M=A&ID=1359982&GUID=329DF000-3CB1-4838-93B7-CEE19CB14E69"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-23",
@@ -1733,18 +1748,18 @@
     },
     {
       "id": "merced-planning-commission-2026-12-23",
-      "title": "Merced Planning Commission Meeting",
+      "title": "Canceled — Merced Planning Commission Meeting",
       "date": "2026-12-23",
       "startTime": "18:00",
       "endTime": "22:00",
       "city": "Merced",
       "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
       "category": "Community services",
-      "description": "The City of Merced lists this public Planning Commission meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "description": "The City of Merced canceled the December 23 regular meeting. A separate special meeting is scheduled for December 16 at 6 p.m.",
       "cost": "No admission fee listed.",
-      "timeNote": "The City of Merced publishes this scheduled meeting window.",
-      "sourceName": "City of Merced — public meeting calendar",
-      "sourceUrl": "https://www.cityofmerced.gov/Home/Components/Calendar/Event/2629/3546"
+      "timeNote": "The time shown is the canceled meeting’s original schedule.",
+      "sourceName": "City of Merced — official cancellation notice",
+      "sourceUrl": "https://cityofmerced.legistar.com/View.ashx?M=A&ID=1359976&GUID=EB58294A-E4DA-466A-AC3A-AAC5BC9D6F8D"
     },
     {
       "title": "Atwater Flea & Farmers Market",
