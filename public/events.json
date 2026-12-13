@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:06:24-08:00",
+  "updatedAt": "2026-12-13T08:20:35.941361-08:00",
   "events": [
     {
       "startTime": null,
@@ -150,6 +150,20 @@
       "timeNote": "This listing covers the verified 9–10 a.m. session only.",
       "sourceName": "City of Atwater Recreation — 2026 session details",
       "sourceUrl": "https://secure.rec1.com/CA/atwater-ca/catalog"
+    },
+    {
+      "id": "atwater-police-fire-stuff-the-truck-2026-12-13",
+      "title": "Stuff the Truck — Atwater Police and Fire Toy Drive",
+      "date": "2026-12-13",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "city": "Atwater",
+      "category": "Festivals & community",
+      "location": "Walmart, 800 Commerce Avenue, Atwater, CA 95301",
+      "description": "Bring a toy donation to Walmart for the Atwater Police and Fire holiday toy drive.",
+      "cost": "The city lists no admission fee.",
+      "sourceName": "City of Atwater",
+      "sourceUrl": "https://www.facebook.com/events/4656728384545946/"
     },
     {
       "id": "breakfast-santa-atwater-2026-12-13-1000",
