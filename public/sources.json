@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:11:47-08:00",
+  "updatedAt": "2026-12-15T08:03:39-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3630,6 +3630,11 @@
       "name": "Tonia Hemme Fine Art & Creations",
       "url": "https://www.tonia-hemme-fineart.com/event-details/family-craft-ornament-day-2",
       "lastChecked": "2026-12-14"
+    },
+    {
+      "name": "Gateway Church — Merced Campus",
+      "url": "https://gatewaymerced.churchcenter.com/registrations/events/4093119",
+      "lastChecked": "2026-12-15"
     }
   ]
 }

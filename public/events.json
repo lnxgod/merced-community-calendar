@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:11:47-08:00",
+  "updatedAt": "2026-12-15T08:03:39-08:00",
   "events": [
     {
       "startTime": null,
@@ -120,94 +120,6 @@
       "timeNote": "Regular museum hours are Wednesday–Sunday, 1–4 p.m. The museum is closed Mondays, Tuesdays and major holidays.",
       "sourceName": "Merced County Courthouse Museum",
       "sourceUrl": "https://www.mercedmuseum.org/"
-    },
-    {
-      "id": "harvest-time-perishable-food-pickup-2026-12-14",
-      "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
-      "date": "2026-12-14",
-      "startTime": null,
-      "endTime": null,
-      "city": "Merced",
-      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
-      "category": "Community services",
-      "description": "Walk-up perishable food pickup. Bring two grocery bags and be in line by 9 a.m. to be served.",
-      "cost": "No charge is listed on the organizer’s distribution calendar.",
-      "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
-      "sourceName": "Harvest Time — public distribution calendar",
-      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
-    },
-    {
-      "id": "mommy-me-tap-ballet-mac-2026-12-14",
-      "title": "Mommy & Me — Merced Tap and Ballet",
-      "date": "2026-12-14",
-      "startTime": "09:00",
-      "endTime": "09:45",
-      "city": "Merced",
-      "location": "The MAC, 645 W. Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Tap and ballet movement class for parents with infants and toddlers. Advance registration through Merced Tap and Ballet is required.",
-      "sourceUrl": "https://www.artsmerced.org/events-list/merced-dance-tap-ballet-mommy-me-class",
-      "sourceName": "Merced County Arts Council / The MAC",
-      "cost": "Varies; confirm class fee when registering.",
-      "timeNote": "Organizer publishes Mondays from October 5 through December 21, 2026. Confirm availability and any schedule changes before attending."
-    },
-    {
-      "id": "first-5-merced-county-commission-2026-12-14",
-      "title": "First 5 Merced County Commission Meeting",
-      "date": "2026-12-14",
-      "startTime": "15:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Merced County Department of Public Health, 260 E. 15th Street, Merced, CA",
-      "category": "Community services",
-      "description": "The public commission meeting includes the proposed 2027 schedule, safe play planning and a Merced Police Activities League grant. The county has published the agenda and public comment instructions.",
-      "cost": "Public meeting. The county lists no admission fee.",
-      "sourceName": "First 5 Merced County Commission",
-      "sourceUrl": "https://www.countyofmerced.com/AgendaCenter/ViewFile/Agenda/_12142026-1731",
-      "timeNote": "The county lists a 3 p.m. start. An end time has not been published."
-    },
-    {
-      "id": "teens-movie-merced-library-2026-12-14",
-      "title": "Teens: Movie — Merced Main Library",
-      "date": "2026-12-14",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "city": "Merced",
-      "location": "Merced Main Library, Teens Department, 2100 O Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "Movie program for teens ages 12–18.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=19433&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "merced-college-from-scratch-lentil-soup-2026-12-14",
-      "title": "From Scratch — Lentil Soup — Merced College Community Education",
-      "date": "2026-12-14",
-      "startTime": "17:30",
-      "endTime": "19:30",
-      "city": "Merced",
-      "location": "Dr. Benjamin T. Duran Business Resource Center, room BRC-120, 630 W. 19th Street, Merced, CA",
-      "category": "Library & learning",
-      "description": "Watch a chef make lentil soup, share dinner and take the recipe home. Register through Merced College Community Education.",
-      "cost": "$45 per participant.",
-      "sourceName": "Merced College Community Education",
-      "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
-    },
-    {
-      "id": "atwater-city-council-2026-12-14",
-      "title": "Atwater City Council Meeting",
-      "date": "2026-12-14",
-      "startTime": "18:00",
-      "endTime": null,
-      "city": "Atwater",
-      "location": "Council Chambers, 750 Bellevue Road, Atwater, CA 95301",
-      "category": "Community services",
-      "description": "Attend the regular session in person or remotely. The agenda includes certification of the November election results and instructions for public comment.",
-      "cost": "The city lists no admission fee.",
-      "timeNote": "The city published the start time only.",
-      "sourceName": "City of Atwater — December 14 agenda",
-      "sourceUrl": "https://www.atwater.org/wp-content/uploads/2026/12/CC-Agenda-12.14.26.pdf"
     },
     {
       "id": "merced-county-supervisors-2026-12-15",
@@ -1937,6 +1849,20 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "$1 admission; ages 10 and under free; free parking",
       "id": "merced-flea-farmers-market-2027-01-09"
+    },
+    {
+      "id": "gateway-merced-mens-breakfast-2027-01-09",
+      "title": "Men’s Breakfast at Gateway Church",
+      "date": "2027-01-09",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "city": "Merced",
+      "location": "Gateway Church, Room C6/Gym, 353 E Donna Dr, Merced, CA 95340",
+      "category": "Community services",
+      "description": "Gateway invites men to breakfast in the gym. Friends and family members attending as guests should be 14 or older. Optional prayer starts at 7:30 a.m.",
+      "cost": "Free. Registration is open through Gateway Church.",
+      "sourceName": "Gateway Church — Merced Campus",
+      "sourceUrl": "https://gatewaymerced.churchcenter.com/registrations/events/4093119"
     },
     {
       "id": "merced-college-m-basketball-porterville-2027-01-09",
