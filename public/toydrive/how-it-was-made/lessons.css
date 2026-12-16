@@ -42,6 +42,8 @@ button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); ou
 .story { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
 .story h2, #practice-title { font-size: clamp(1.85rem, 3.3vw, 2.8rem); }
 .story p { max-width: 58ch; }
+#song-24-template { margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); text-wrap: balance; }
+.story .text-link { margin-top: .85rem; }
 dialog {
   width: min(96%, 60rem);
   background: var(--bg);

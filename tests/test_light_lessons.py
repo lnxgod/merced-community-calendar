@@ -59,7 +59,7 @@ class LightLessons(TestCase):
         html = (GUIDE / "index.html").read_text(encoding="utf-8")
         page.feed(html)
         self.assertTrue({"main", "process-title", "time-title"} <= page.ids)
-        videos = ("CFMGs3LwmFo", "Z0rUAeSTfF8", "OgL6j0ArX_4")
+        videos = ("-6IjRCp_ebg", "cIIX0_gARwI", "OgL6j0ArX_4")
         self.assertEqual(page.topics, ["computer-use", "map", "song"])
         self.assertEqual(page.labels, ["Lesson 1 · Optional", "Lesson 2", "Lesson 3"])
         self.assertEqual(page.lessons, ["https://youtu.be/" + video for video in videos])
@@ -74,9 +74,25 @@ class LightLessons(TestCase):
         for path in page.assets:
             self.assertTrue(path.is_file(), path)
 
+    def test_pattern_approval_and_separate_song_template(self):
+        guide = (GUIDE / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("glowdeck", guide.casefold())
+        mapping = guide.split('id="map"', 1)[1].split("</article>", 1)[0]
+        self.assertIn("Output to Lights off until I approve", mapping)
+        self.assertIn("only one player", guide)
+        self.assertIn("send the test patterns through xLights", guide)
+        song = guide.split('id="time-title"', 1)[1].split("</section>", 1)[0]
+        self.assertIn("You Make It Feel Like Christmas", song)
+        self.assertIn("no music", song)
+        self.assertIn("your own matching recording", song)
+        self.assertIn('href="https://gamechangersai.org/assets/education/workshops/song-24-template.zip"', song)
+        self.assertNotIn("xlights-practice.zip", song)
+        self.assertEqual(guide.count("song-24-template.zip"), 1)
+
     def test_sample_has_only_inactive_practice_outputs(self):
         with ZipFile(GUIDE / "xlights-practice.zip") as kit:
             self.assertIsNone(kit.testzip())
+            self.assertNotIn("glowdeck", kit.read("Start here.md").decode("utf-8").casefold())
             self.assertEqual(len([n for n in kit.namelist() if n.endswith(".xsq")]), 3)
             network = ElementTree.fromstring(kit.read("Practice/xlights_networks.xml"))
             controllers = list(network.iter("Controller"))
