@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:03:15-08:00",
+  "updatedAt": "2026-12-16T08:17:38.254493-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3639,6 +3639,11 @@
     {
       "name": "Mainzer Theatre — HoldMyTicket box office",
       "url": "https://tickets.holdmyticket.com/tickets/469007",
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Marketplace at Merced",
+      "url": "https://www.marketplaceatmerced.com/events/cuivre-horn-choir/",
       "lastChecked": "2026-12-16"
     }
   ]
