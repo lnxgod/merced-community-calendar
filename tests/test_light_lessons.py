@@ -65,7 +65,8 @@ class LightLessons(TestCase):
         self.assertEqual(page.lessons, ["https://youtu.be/" + video for video in videos])
         for label, (minutes, seconds) in zip(page.labels, ((2, 20), (4, 3), (5, 1))):
             self.assertIn(f'{label} <time datetime="PT{minutes}M{seconds}S">{minutes}:{seconds:02}</time>', html)
-        self.assertIn(f"watch?v={videos[0]}&amp;list=PLGCd0qFfpRUs", html)
+        self.assertIn("https://www.youtube.com/watch_videos?video_ids=" + ",".join(videos) + '"', html)
+        self.assertNotIn("PLGCd0qFfpRUs", html)
         self.assertIn('href="#map">Skip to lesson 2</a>', html)
         self.assertIn('href="#song">Start with lesson 3</a>', html)
         self.assertIn("https://youtu.be/NGKmWb0b-AM", html)
@@ -88,6 +89,8 @@ class LightLessons(TestCase):
         self.assertIn('href="https://gamechangersai.org/assets/education/workshops/song-24-template.zip"', song)
         self.assertNotIn("xlights-practice.zip", song)
         self.assertEqual(guide.count("song-24-template.zip"), 1)
+        for path in (GUIDE / "index.html", GUIDE.parent / "index.html"):
+            self.assertIn('href="https://gamechangersai.org/assets/education/workshops/xlights.html#sequences"', path.read_text(encoding="utf-8"))
 
     def test_sample_has_only_inactive_practice_outputs(self):
         with ZipFile(GUIDE / "xlights-practice.zip") as kit:
