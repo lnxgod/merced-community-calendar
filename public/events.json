@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:03:39-08:00",
+  "updatedAt": "2026-12-16T08:03:15-08:00",
   "events": [
     {
       "startTime": null,
@@ -120,78 +120,6 @@
       "timeNote": "Regular museum hours are Wednesday–Sunday, 1–4 p.m. The museum is closed Mondays, Tuesdays and major holidays.",
       "sourceName": "Merced County Courthouse Museum",
       "sourceUrl": "https://www.mercedmuseum.org/"
-    },
-    {
-      "id": "merced-county-supervisors-2026-12-15",
-      "title": "Merced County Board of Supervisors Meeting at the Courthouse Museum",
-      "date": "2026-12-15",
-      "startTime": "10:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Merced County Courthouse Museum, 21st and N streets, Merced, CA 95340",
-      "category": "Community services",
-      "description": "The Board of Supervisors holds its regular public meeting at the Courthouse Museum. The county links to the agenda and instructions for public comment.",
-      "cost": "No admission fee listed.",
-      "sourceName": "Merced County Board of Supervisors",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=15424",
-      "timeNote": "The public session starts at 10 a.m. The county has not announced an end time."
-    },
-    {
-      "id": "adult-coloring-atwater-library-2026-12-15",
-      "title": "Adult Coloring — Atwater Library",
-      "date": "2026-12-15",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "city": "Atwater",
-      "location": "Atwater Library, 1600 3rd Street, Atwater, CA 95301",
-      "category": "Library & learning",
-      "description": "Coloring activity for adults ages 18 and up.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18567&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "sensory-playgroup-atwater-library-2026-12-15",
-      "title": "Sensory Playgroup — Atwater Library",
-      "date": "2026-12-15",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "city": "Atwater",
-      "location": "Atwater Library, 1600 3rd Street, Atwater, CA 95301",
-      "category": "Library & learning",
-      "description": "Library sensory playgroup for children ages 0–2.",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18539&month=11&year=2026&day=7&calType=0",
-      "sourceName": "Merced County Library",
-      "cost": "Free"
-    },
-    {
-      "id": "kids-discovery-rhythm-play-2026-12-15",
-      "title": "Rhythm and Play — Kids Discovery Station",
-      "date": "2026-12-15",
-      "startTime": "13:00",
-      "endTime": "13:30",
-      "city": "Merced",
-      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
-      "category": "Library & learning",
-      "description": "Babies and toddlers explore music, movement and singing with a caregiver in the Little Explorers Planet play area.",
-      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/rhythm-and-play-toddler-tuesday-2026-12-15-13-00",
-      "sourceName": "Kids Discovery Station",
-      "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
-    },
-    {
-      "id": "merced-regional-airport-authority-2026-12-15",
-      "title": "Merced Regional Airport Authority Meeting",
-      "date": "2026-12-15",
-      "startTime": "19:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
-      "category": "Community services",
-      "description": "The City of Merced lists this public Regional Airport Authority meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
-      "cost": "No admission fee listed.",
-      "timeNote": "The city lists the start time only.",
-      "sourceName": "City of Merced — official meeting calendar",
-      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2026-12-16",
@@ -1144,18 +1072,18 @@
     },
     {
       "id": "merced-city-council-2026-12-21",
-      "title": "Merced City Council Meeting",
+      "title": "Merced City Council Meeting — Listed as Canceled",
       "date": "2026-12-21",
       "startTime": "18:00",
       "endTime": null,
       "city": "Merced",
       "location": "Council Chamber, second floor, Merced Civic Center, 678 West 18th Street, Merced, CA 95340",
       "category": "Community services",
-      "description": "The City of Merced lists this public City Council meeting at the Civic Center. Check the city’s meeting calendar before attending for the agenda and any scheduling changes.",
+      "description": "The December 16 Planning Commission agenda lists the December 21 City Council meeting as canceled. The city’s meeting index still shows the original time. Check the City Clerk’s latest notice before making plans.",
       "cost": "No admission fee listed.",
-      "timeNote": "The city lists the start time only.",
-      "sourceName": "City of Merced — official meeting calendar",
-      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
+      "timeNote": "6 p.m. was the originally scheduled start.",
+      "sourceName": "City of Merced — December 16 agenda, Calendar of Meetings/Events",
+      "sourceUrl": "https://cityofmerced.legistar.com/MeetingDetail.aspx?ID=1470569&GUID=DC0FF0F6-BD37-4E4A-975B-0034A91F5930"
     },
     {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-22",
@@ -1936,6 +1864,20 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "Free admission and parking",
       "id": "atwater-flea-farmers-market-2027-01-14"
+    },
+    {
+      "id": "mainzer-high-ground-screening-2027-01-15",
+      "title": "High Ground — Film Screening and Q&A",
+      "date": "2027-01-15",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "city": "Merced",
+      "location": "Mainzer Theatre, 655 W Main St, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Watch a documentary about Yosemite, followed by a Q&A with Rick Schloss and Ken Yager. All ages are welcome. Doors open at 6 p.m.",
+      "cost": "The box office lists reserved balcony tables at $10.83 for up to two guests or $21.65 for up to four. Food and drinks are sold separately.",
+      "sourceName": "Mainzer Theatre — HoldMyTicket box office",
+      "sourceUrl": "https://tickets.holdmyticket.com/tickets/469007"
     },
     {
       "title": "Merced Flea & Farmers Market",

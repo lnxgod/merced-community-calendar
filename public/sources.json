@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:03:39-08:00",
+  "updatedAt": "2026-12-16T08:03:15-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3635,6 +3635,11 @@
       "name": "Gateway Church — Merced Campus",
       "url": "https://gatewaymerced.churchcenter.com/registrations/events/4093119",
       "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Mainzer Theatre — HoldMyTicket box office",
+      "url": "https://tickets.holdmyticket.com/tickets/469007",
+      "lastChecked": "2026-12-16"
     }
   ]
 }
