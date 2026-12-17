@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:17:38.254493-08:00",
+  "updatedAt": "2026-12-17T08:28:02-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3645,6 +3645,11 @@
       "name": "Marketplace at Merced",
       "url": "https://www.marketplaceatmerced.com/events/cuivre-horn-choir/",
       "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "MAC Theater Camp — Eventbrite box office",
+      "url": "https://www.eventbrite.com/e/mac-theater-camp-presents-wish-upon-a-song-tickets-2005210955948",
+      "lastChecked": "2026-12-17"
     }
   ]
 }
