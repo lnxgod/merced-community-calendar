@@ -1,12 +1,5 @@
 {
   "images": {
-    "art-spirits-paint-along-2026-12-17": {
-      "src": "assets/events/art-spirits-paint-along-0a8dac6aee.webp",
-      "thumbnailSrc": "assets/events/art-spirits-paint-along-0a8dac6aee-thumb.webp",
-      "alt": "Art & Spirits participants painting at easels, from the Merced Multicultural Arts Center program page.",
-      "width": 2500,
-      "height": 3333
-    },
     "bear-creek-ukulele-society-group-jam-2026-12-19": {
       "src": "assets/events/bear-creek-ukulele-society-group-jam-7ff260fdc3.webp",
       "thumbnailSrc": "assets/events/bear-creek-ukulele-society-group-jam-7ff260fdc3-thumb.webp",
@@ -41,13 +34,6 @@
       "alt": "Mommy & Me tap and ballet class flyer advertising Monday sessions at 9 a.m., October through April.",
       "width": 1605,
       "height": 2047
-    },
-    "world-ballet-company-the-nutcracker-2026-12-17": {
-      "src": "assets/events/world-ballet-company-the-nutcracker-9ce41293e6.webp",
-      "thumbnailSrc": "assets/events/world-ballet-company-the-nutcracker-9ce41293e6-thumb.webp",
-      "alt": "World Ballet Company The Nutcracker promotional poster published by Merced Theatre.",
-      "width": 250,
-      "height": 250
     }
   }
 }

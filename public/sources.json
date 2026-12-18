@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:28:02-08:00",
+  "updatedAt": "2026-12-18T08:19:43-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -479,7 +479,7 @@
     {
       "name": "United Methodist Church of Merced / LGBTQ Merced calendar",
       "url": "https://www.lgbtqmerced.org/events/free-food-in-merced-5/",
-      "lastChecked": "2026-10-11"
+      "lastChecked": "2026-12-18"
     },
     {
       "name": "LGBTQ Merced public event calendar",
@@ -3324,7 +3324,7 @@
     {
       "name": "PetVet — Merced community clinic",
       "url": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-18"
     },
     {
       "name": "City of Merced — public meeting calendar",
@@ -3650,6 +3650,21 @@
       "name": "MAC Theater Camp — Eventbrite box office",
       "url": "https://www.eventbrite.com/e/mac-theater-camp-presents-wish-upon-a-song-tickets-2005210955948",
       "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "NK Designs & Gifts — public event",
+      "url": "https://www.facebook.com/events/1304477301861804/",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Bibbidi Bobbidi Bark Dog Spa — public event",
+      "url": "https://www.facebook.com/events/1011333055318588/",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "City of Merced — December 21 City Council agenda",
+      "url": "https://cityofmerced.legistar.com/MeetingDetail.aspx?ID=1340084&GUID=2995EFDC-20D5-4775-920A-0BADAEA61AB0",
+      "lastChecked": "2026-12-18"
     }
   ]
 }
