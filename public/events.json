@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:14:58-08:00",
+  "updatedAt": "2026-12-19T08:18:33.891748-08:00",
   "events": [
     {
       "startTime": null,
@@ -211,6 +211,21 @@
       "sourceUrl": "https://www.facebook.com/events/1304477301861804/"
     },
     {
+      "id": "bellevue-bowl-christmas-tournament-2026-12-19",
+      "title": "Christmas Bowling Tournament at Bellevue Bowl",
+      "date": "2026-12-19",
+      "startTime": "10:00",
+      "endTime": null,
+      "city": "Atwater",
+      "location": "Bellevue Bowl, 785 Bellevue Rd, Atwater, CA",
+      "category": "Sports",
+      "description": "Adults 18 and older can bowl three singles games. All skill levels are welcome. Check-in starts at 9 a.m.",
+      "cost": "$30 on tournament day. Early registration was $25.",
+      "sourceName": "Bellevue Bowl — public event",
+      "sourceUrl": "https://www.facebook.com/events/3429525133902048/",
+      "timeNote": "The organizer has not announced an end time."
+    },
+    {
       "city": "Merced",
       "location": "Tonia Hemme Fine Art & Creations, 561 W 18th St, Suite C, Merced, CA 95340",
       "category": "Arts & theatre",
@@ -265,6 +280,20 @@
       "cost": "The organizer does not list an admission fee.",
       "sourceName": "Walking By Faith Ministries International",
       "sourceUrl": "https://www.facebook.com/events/1156264390225653/"
+    },
+    {
+      "id": "meowy-little-christmas-market-2026-12-19",
+      "title": "A Meowy Little Christmas Market",
+      "date": "2026-12-19",
+      "startTime": "12:00",
+      "endTime": "16:00",
+      "city": "Atwater",
+      "location": "Veterans Park, Atwater, CA",
+      "category": "Markets",
+      "description": "Shop local vendors, meet Merced SPCA kittens and see the Grinch. Families are welcome.",
+      "cost": "Free entry.",
+      "sourceName": "Valley Glow Scents — public event",
+      "sourceUrl": "https://www.facebook.com/events/1708779524217152/"
     },
     {
       "id": "arbor-gallery-really-big-show-reception-2026-12-19",
@@ -467,6 +496,21 @@
       "sourceUrl": "https://www.facebook.com/events/1792532255190500/"
     },
     {
+      "id": "winton-first-baptist-christmas-dinner-2026-12-20",
+      "title": "Winton First Baptist Church Christmas Dinner",
+      "date": "2026-12-20",
+      "startTime": "12:00",
+      "endTime": null,
+      "city": "Winton",
+      "location": "Winton First Baptist Church, 7264 Myrtle Ave, Winton, CA",
+      "category": "Festivals & community",
+      "description": "Christmas dinner follows the Sunday service. The church provides ham and invites guests to bring a side dish to share.",
+      "cost": "Admission price is not listed.",
+      "sourceName": "Winton First Baptist Church — public event",
+      "sourceUrl": "https://www.facebook.com/events/2369456397188820/",
+      "timeNote": "The organizer has not announced an end time."
+    },
+    {
       "id": "kids-discovery-story-puppet-theatre-2026-12-20",
       "title": "Story Time and Puppet Theatre — Kids Discovery Station",
       "date": "2026-12-20",
@@ -655,6 +699,35 @@
       "sourceUrl": "https://cityofmerced.legistar.com/MeetingDetail.aspx?ID=1340084&GUID=2995EFDC-20D5-4775-920A-0BADAEA61AB0"
     },
     {
+      "id": "afcn-blue-christmas-2026-12-21",
+      "title": "Blue Christmas — Longest Night Service",
+      "date": "2026-12-21",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Atwater",
+      "location": "Atwater First Church of the Nazarene, 1374 Shaffer Rd, Atwater, CA",
+      "category": "Festivals & community",
+      "description": "A gathering for people coping with loss during the holidays.",
+      "cost": "Admission price is not listed.",
+      "sourceName": "Atwater First Church of the Nazarene — public event",
+      "sourceUrl": "https://www.facebook.com/events/2377427626383641/",
+      "timeNote": "The organizer has not announced an end time."
+    },
+    {
+      "id": "planet-fitness-anniversary-2026-12-22",
+      "title": "Planet Fitness Atwater Anniversary — Community Workout",
+      "date": "2026-12-22",
+      "startTime": "00:00",
+      "endTime": "23:45",
+      "city": "Atwater",
+      "location": "Planet Fitness, 571 Bellevue Rd, Atwater, CA",
+      "category": "Sports",
+      "description": "Nonmembers can try a workout. Members may bring up to two guests. Check with the club for guest and age requirements.",
+      "cost": "Free workout for nonmembers. Members can bring two guests free.",
+      "sourceName": "Planet Fitness Atwater — public event",
+      "sourceUrl": "https://www.facebook.com/events/1477192394500712/"
+    },
+    {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-22",
       "title": "Winter STEAM Camp — Kids Discovery Station (Session A)",
       "date": "2026-12-22",
@@ -767,6 +840,20 @@
       "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/little-lab-explorers-wednesdays-2026-12-23-11-30",
       "sourceName": "Kids Discovery Station",
       "cost": "Museum admission is $7 per adult and per child over 12 months. Children under 12 months enter free. The museum does not specify a separate program fee."
+    },
+    {
+      "id": "hairdressers-workshop-christmas-giving-2026-12-23",
+      "title": "Christmas Giving — Free Youth Haircuts",
+      "date": "2026-12-23",
+      "startTime": "12:00",
+      "endTime": "19:00",
+      "city": "Merced",
+      "location": "The Hairdressers Workshop, 1006 W 18th St, Merced, CA",
+      "category": "Community services",
+      "description": "Children and teens ages 7–18 can receive a haircut at the workshop. For details, call the organizer at 209-722-3030.",
+      "cost": "Free haircuts for ages 7–18.",
+      "sourceName": "The Hairdressers Workshop — public event",
+      "sourceUrl": "https://www.facebook.com/events/29438422755851651/"
     },
     {
       "title": "Chess Club — Merced Main Library",
@@ -928,6 +1015,20 @@
       "timeNote": "The organizer lists the start time only."
     },
     {
+      "id": "afcn-christmas-eve-2026-12-24",
+      "title": "Christmas Eve at Atwater First Church of the Nazarene",
+      "date": "2026-12-24",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "city": "Atwater",
+      "location": "Atwater First Church of the Nazarene, 1374 Shaffer Rd, Atwater, CA",
+      "category": "Festivals & community",
+      "description": "All are welcome for Advent candles and carols telling the Christmas story.",
+      "cost": "Admission price is not listed.",
+      "sourceName": "Atwater First Church of the Nazarene — public event",
+      "sourceUrl": "https://www.facebook.com/events/1917937256224824/"
+    },
+    {
       "startTime": "19:00",
       "endTime": null,
       "city": "Chowchilla",
@@ -941,6 +1042,20 @@
       "timeNote": "The church publishes the start time only.",
       "sourceName": "Cornerstone Community Church",
       "sourceUrl": "https://ccchowchilla.com/this-week-at-cornerstone"
+    },
+    {
+      "id": "afcn-christmas-morning-2026-12-25",
+      "title": "Christmas Morning at Atwater First Church of the Nazarene",
+      "date": "2026-12-25",
+      "startTime": "10:45",
+      "endTime": "11:30",
+      "city": "Atwater",
+      "location": "Atwater First Church of the Nazarene, 1374 Shaffer Rd, Atwater, CA",
+      "category": "Festivals & community",
+      "description": "The service includes scripture readings, carols and an opportunity to receive the Eucharist.",
+      "cost": "Admission price is not listed.",
+      "sourceName": "Atwater First Church of the Nazarene — public event",
+      "sourceUrl": "https://www.facebook.com/events/4850234711866333/"
     },
     {
       "id": "learn-to-play-hockey-castle-2026-12-26",
@@ -1229,6 +1344,21 @@
       "sourceName": "Merced Lao Family Community, Inc.",
       "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2026-10-22-08-30-1",
       "timeNote": "Published event window is 8:30–11:30 a.m. Organizer says pickup may begin around 8:30–9 a.m. and finish around 11–11:30 a.m. Only the six explicitly published dates are listed. Service details: https://www.mercedlaofamily.org/food-drive"
+    },
+    {
+      "id": "bellevue-bowl-new-years-eve-2026-12-31",
+      "title": "New Year’s Eve Bowling Tournament at Bellevue Bowl",
+      "date": "2026-12-31",
+      "startTime": "11:00",
+      "endTime": null,
+      "city": "Atwater",
+      "location": "Bellevue Bowl, 785 Bellevue Rd, Atwater, CA",
+      "category": "Sports",
+      "description": "Adults 18 and older can bowl three no-tap games. All skill levels are welcome. Check-in starts at 10 a.m.",
+      "cost": "$25 early registration or $30 on tournament day.",
+      "sourceName": "Bellevue Bowl — public event",
+      "sourceUrl": "https://www.facebook.com/events/1144554714862736/",
+      "timeNote": "The organizer has not announced an end time."
     },
     {
       "id": "bookmobile-stephen-leonard-park-2026-12-31",
