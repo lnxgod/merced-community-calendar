@@ -7,8 +7,8 @@ X-WR-CALNAME:Merced · Atwater · McSwain Community Calendar
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
 UID:courthouse-mac-at-30-exhibit-2026-10-08@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:The MAC at 30 — A Canvas of Community
 DESCRIPTION:Explore the first 30 years of the Merced Multicultural Arts Cen
  ter\, from the renovation of the former Montgomery Ward building to the ar
@@ -28,8 +28,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rink-at-castle-ice-skating-season-2026-11-22@community.gamechangersai.o
  rg
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:The Rink at Castle — Outdoor Ice Skating Season
 DESCRIPTION:Thunderbird Community Partner’s seasonal outdoor ice-skating 
  rink is at Castle Commerce Center near Castle Airport. The organizer lists
@@ -50,8 +50,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mcswain-hatzer-family-holiday-lights-show-2026@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:McSwain Holiday Lights Show
 DESCRIPTION:See the Hatzer family’s lights synchronized to music. Tune yo
  ur car radio to 103.5 FM. The show page has directions\, videos\, and info
@@ -70,8 +70,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:downtown-merced-holiday-storefront-voting-2026-11-28@community.gamechan
  gersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Downtown Merced Holiday Storefront Walk and Vote
 DESCRIPTION:Walk downtown to see the holiday windows. To vote for a favorit
  e\, scan the sign at a participating business. December 20 is the last day
@@ -93,8 +93,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-transit-december-free-fares-2026-12-01@community.gamechangersai.
  org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Free December Fares — The Bus
 DESCRIPTION:Ride The Bus fixed routes and The Micro Bus fare-free during De
  cember. Riders already covered by an existing free-fare program should con
@@ -115,8 +115,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:livingston-court-of-trees-display-2026-12-04@community.gamechangersai.o
  rg
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Court of Trees Holiday Display
 DESCRIPTION:Decorated Christmas trees fill Courtyard Plaza. The 2026 event 
  flyer\, reported by The Merced FOCUS\, lists the display through December 
@@ -134,8 +134,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-courthouse-christmas-tree-exhibit-2026-12-06@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Tree Exhibit at the Courthouse Museum
 DESCRIPTION:Visit the courthouse to see 92 decorated Christmas trees. The t
  ree exhibit continues after the December 6 open house.\n\nCost: Free admis
@@ -153,8 +153,8 @@ DTEND;VALUE=DATE:20261231
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-hmong-new-year-2026-12-18@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced Hmong New Year 2026–2027 Celebration
 DESCRIPTION:Merced Lao Family Community\, Inc. welcomes everyone to three d
  ays of Hmong cultural performances\, music\, traditional food\, games and 
@@ -173,394 +173,9 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 END:VEVENT
 BEGIN:VEVENT
-UID:learn-to-play-hockey-castle-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Learn to Play Hockey at The Rink at Castle
-DESCRIPTION:Beginner ice hockey lesson with a chance to play a scrimmage. S
- pace is limited. Sign up for the specific session with the rink.\n\nCost: 
- Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 
- off each session when signing up for five or more.\n\nThese are the times 
- on the dated registration form. The rink advises that session times may ch
- ange.\n\nSource: The Rink at Castle — Learn to Play Hockey registration\
- nhttps://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXX
- sKS4Qs5kAt74wjZqQ/viewform
-LOCATION:The Rink at Castle\, 3450 D Street\, Atwater\, CA 95301
-CATEGORIES:Sports
-URL:https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5g
- XXsKS4Qs5kAt74wjZqQ/viewform
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T153000Z
-DTEND:20261219T173000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:merced-flea-farmers-market-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Merced Flea & Farmers Market
-DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
-  free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
-  parking\n\nBased on the organizer’s published weekly schedule. Check fo
- r holiday or weather changes.\n\nSource: Merced/Atwater Flea & Farmers Mar
- ket\nhttps://mercedatwaterflea.com/merced-market
-LOCATION:900 G Street\, Merced\, CA 95348
-CATEGORIES:Markets
-URL:https://mercedatwaterflea.com/merced-market
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T160000Z
-DTEND:20261219T230000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:love-inc-salvation-army-breakfast-santa-merced-2026-12-19@community.gam
- echangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Breakfast with Santa at the Salvation Army
-DESCRIPTION:Love INC of Greater Merced invites local families for a holiday
-  breakfast with Santa. Reserve tickets through the organizer.\n\nCost: Fre
- e admission.\n\nSource: Love INC of Greater Merced\nhttps://www.eventbrite
- .com/e/breakfast-with-santa-at-the-salvation-army-tickets-2006471279610
-LOCATION:Salvation Army Merced Corps Community Center\, 1440 W 12th Street\
- , Merced\, CA 95341
-CATEGORIES:Festivals & community
-URL:https://www.eventbrite.com/e/breakfast-with-santa-at-the-salvation-army
- -tickets-2006471279610
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T170000Z
-DTEND:20261219T200000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:bellevue-bowl-christmas-tournament-2026-12-19@community.gamechangersai.
- org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Christmas Bowling Tournament at Bellevue Bowl
-DESCRIPTION:Adults 18 and older can bowl three singles games. All skill lev
- els are welcome. Check-in starts at 9 a.m.\n\nCost: $30 on tournament day.
-  Early registration was $25.\n\nThe organizer has not announced an end tim
- e.\n\nEnd time not published\; confirm with the organizer.\n\nSource: Bell
- evue Bowl — public event\nhttps://www.facebook.com/events/34295251339020
- 48/
-LOCATION:Bellevue Bowl\, 785 Bellevue Rd\, Atwater\, CA
-CATEGORIES:Sports
-URL:https://www.facebook.com/events/3429525133902048/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T180000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:coloring-corner-atwater-library-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Coloring Corner — Atwater Library
-DESCRIPTION:Coloring activity for children ages 6–11.\n\nCost: Free\n\nSo
- urce: Merced County Library\nhttps://www.countyofmerced.com/Calendar.aspx?
- EID=18507&month=11&year=2026&day=7&calType=0
-LOCATION:Atwater Library\, 1600 3rd Street\, Atwater\, CA 95301
-CATEGORIES:Library & learning
-URL:https://www.countyofmerced.com/Calendar.aspx?EID=18507&month=11&year=20
- 26&day=7&calType=0
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T180000Z
-DTEND:20261220T010000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:nk-designs-merry-little-craft-day-2026-12-19@community.gamechangersai.o
- rg
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:A Merry Little Craft Day
-DESCRIPTION:Families can drop in to make holiday gifts and decorations. Hot
-  cocoa and treats are included.\n\nCost: Pay per craft project. Walk-ins w
- elcome.\n\nSource: NK Designs & Gifts — public event\nhttps://www.facebo
- ok.com/events/1304477301861804/
-LOCATION:NK Designs & Gifts\, inside Bear Creek Galleria\, 2836 G St\, Merc
- ed\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://www.facebook.com/events/1304477301861804/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T180000Z
-DTEND:20261220T000000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:tonia-hemme-jolly-snowfolk-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Youth and Family Paint Out — Jolly Snowfolk
-DESCRIPTION:Choose a red or green snowfolk design to paint on a 10-inch can
- vas. Advance signup is requested.\n\nCost: The current ticket is $20 per p
- ainter. The studio description also mentions $18. Check the price when boo
- king.\n\nSource: Tonia Hemme Fine Art & Creations\nhttps://www.tonia-hemme
- -fineart.com/event-details/youth-family-paint-out-jolly-snowfolk-in-red-or
- -green
-LOCATION:Tonia Hemme Fine Art & Creations\, 561 W 18th St\, Suite C\, Merce
- d\, CA 95340
-CATEGORIES:Arts & theatre
-URL:https://www.tonia-hemme-fineart.com/event-details/youth-family-paint-ou
- t-jolly-snowfolk-in-red-or-green
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T183000Z
-DTEND:20261219T210000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:bear-creek-ukulele-society-group-jam-2026-12-19@community.gamechangersa
- i.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Bear Creek Ukulele Society — Group Jam
-DESCRIPTION:Ukulele group jam.\n\nSource: Merced County Arts Council / The 
- MAC\nhttps://www.artsmerced.org/events-list/https-369df-dsl29-939b2-yt7bz-
- 3dksd-cdfn9-9jkg3
-LOCATION:The MAC\, 645 W. Main Street\, Merced\, CA 95340
-CATEGORIES:Games & hobbies
-URL:https://www.artsmerced.org/events-list/https-369df-dsl29-939b2-yt7bz-3d
- ksd-cdfn9-9jkg3
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T193000Z
-DTEND:20261219T213000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:christmas-artwater-old-town-atwater-2026-12-19@community.gamechangersai
- .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Christmas ArtWater — Old Town Atwater
-DESCRIPTION:A community arts event with local artists\, craft vendors\, foo
- d\, live music and activities. The organizer also lists a local toy drive 
- at the event. Santa may visit.\n\nCost: The organizer did not publish an a
- dmission price. Food and vendor purchases cost extra.\n\nSource: Old Town 
- Atwater — public calendar and event flyer\nhttps://www.instagram.com/old
- townatwater/p/Df8CGCWEqgR/
-LOCATION:Broadway Avenue and Third Street\, Downtown Atwater\, CA 95301
-CATEGORIES:Markets
-URL:https://www.instagram.com/oldtownatwater/p/Df8CGCWEqgR/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T200000Z
-DTEND:20261220T010000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:meowy-little-christmas-market-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:A Meowy Little Christmas Market
-DESCRIPTION:Shop local vendors\, meet Merced SPCA kittens and see the Grinc
- h. Families are welcome.\n\nCost: Free entry.\n\nSource: Valley Glow Scent
- s — public event\nhttps://www.facebook.com/events/1708779524217152/
-LOCATION:Veterans Park\, Atwater\, CA
-CATEGORIES:Markets
-URL:https://www.facebook.com/events/1708779524217152/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T200000Z
-DTEND:20261220T000000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:walking-by-faith-merced-community-fun-day-toy-giveaway-2026-12-19@commu
- nity.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Community Fun Day and Toy Giveaway — Walking By Faith
-DESCRIPTION:Walking By Faith Ministries International invites all ages for 
- games\, activities\, food and a toy giveaway for children. No advance regi
- stration is required.\n\nCost: The organizer does not list an admission fe
- e.\n\nSource: Walking By Faith Ministries International\nhttps://www.faceb
- ook.com/events/1156264390225653/
-LOCATION:650 E Olive Avenue\, Merced\, CA
-CATEGORIES:Festivals & community
-URL:https://www.facebook.com/events/1156264390225653/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:arbor-gallery-really-big-show-reception-2026-12-19@community.gamechange
- rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Arbor Gallery’s Really BIG Show Reception
-DESCRIPTION:Meet local artists and enjoy appetizers at Arbor Gallery’s Re
- ally BIG Show reception. Downtown Merced also lists photos with Santa and 
- Mrs. Claus during the reception.\n\nCost: Free reception. The listing does
-  not specify a photo fee.\n\nSource: Merced County Arts Council / The MAC\
- nhttps://www.artsmerced.org/events-list/arbor-gallery-really-big-show-rece
- ption-2026
-LOCATION:Merced Multicultural Arts Center\, 645 W Main Street\, Merced\, CA
-  95340
-CATEGORIES:Arts & performances
-URL:https://www.artsmerced.org/events-list/arbor-gallery-really-big-show-re
- ception-2026
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T220000Z
-DTEND:20261220T010000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:drop-in-digital-help-merced-library-2026-12-19@community.gamechangersai
- .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Drop-In Digital Help — Merced Library
-DESCRIPTION:Drop-in help with technology questions\, including e-books and 
- email. Laptops are provided.\n\nCost: Free\n\nSource: Merced County Librar
- y\nhttps://www.countyofmerced.com/Calendar.aspx?EID=19297&month=11&year=20
- 26&day=7&calType=0
-LOCATION:Merced Main Library\, Main Floor\, 2100 O Street\, Merced\, CA 953
- 40
-CATEGORIES:Library & learning
-URL:https://www.countyofmerced.com/Calendar.aspx?EID=19297&month=11&year=20
- 26&day=7&calType=0
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T230000Z
-DTEND:20261220T003000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:purrfect-note-piano-marketplace-merced-2026-12-19@community.gamechanger
- sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Holiday Piano Performance — The Purrfect Note Piano School
-DESCRIPTION:Students from The Purrfect Note Piano School play festive piano
-  music on the food court stage. The venue’s event description gives a 3 
- p.m. start.\n\nCost: The venue does not list an admission charge.\n\n3 p.m
- . start per the venue’s event description. An exact end time is unconfir
- med.\n\nEnd time not published\; confirm with the organizer.\n\nSource: Ma
- rketplace at Merced\nhttps://www.marketplaceatmerced.com/events/piano-perf
- ormance-by-the-purrfect-note-piano-school/
-LOCATION:Food Court Stage near Burlington\, Marketplace at Merced\, 851 W O
- live Ave\, Merced\, CA 95348
-CATEGORIES:Arts & performances
-URL:https://www.marketplaceatmerced.com/events/piano-performance-by-the-pur
- rfect-note-piano-school/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261219T230000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:let-them-be-little-parents-night-out-2026-12-19@community.gamechangersa
- i.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Parent’s Night Out — Kids’ Party
-DESCRIPTION:An advance-registration childcare event for ages 0–12 with di
- nner\, snacks\, crafts\, sensory play and free play. The organizer lists s
- ibling and multi-session discounts. Select the correct date and check capa
- city with the organizer before making plans.\n\nCost: The organizer lists 
- $50 per child before fees. Eventbrite displayed $55.20 when checked. Confi
- rm discounts and the final total at registration.\n\nSource: Let Them Be L
- ittle: Faithful PLAYcare — organizer registration\nhttps://www.eventbrit
- e.com/e/parents-night-out-kids-party-tickets-1979425283307
-LOCATION:Let Them Be Little: Faithful PLAYcare\, 1951 Union Avenue\, Merced
- \, CA 95340
-CATEGORIES:Festivals & community
-URL:https://www.eventbrite.com/e/parents-night-out-kids-party-tickets-19794
- 25283307
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261220T000000Z
-DTEND:20261220T040000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:earthworks-wine-wheel-22-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Wine + Wheel Pottery Workshop — EarthWorks ClaySpace
-DESCRIPTION:An introductory pottery-wheel lesson with wine. Ages 21 and up 
- only. Bring identification for entry.\n\nCost: $85 per person. Registratio
- n is closed.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthworksclaysp
- ace.com/event-details/wine-wheel-22
-LOCATION:EarthWorks ClaySpace\, 355 W Main St\, Merced\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://www.earthworksclayspace.com/event-details/wine-wheel-22
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:the-hope-ornament-exchange-atwater-2026-12-19@community.gamechangersai.
- org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Women’s Ornament Exchange at The Hope
-DESCRIPTION:Bring a wrapped ornament to exchange at this holiday gathering 
- hosted by the women’s ministry.\n\nCost: The organizer does not list a f
- ee.\n\nThe organizer lists the start time only.\n\nEnd time not published\
- ; confirm with the organizer.\n\nSource: The Hope — public events calend
- ar\nhttps://thehope.live/events
-LOCATION:The Hope Sanctuary\, 2100 Fruitland Avenue\, Atwater\, CA 95301
-CATEGORIES:Festivals & community
-URL:https://thehope.live/events
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261220T020000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:tonia-hemme-let-it-snow-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Let It Snow or Penguin Painting Workshop
-DESCRIPTION:Choose a penguin or winter design to paint on canvas. Reserve a
- nd pay before class. Paint and canvas are included.\n\nCost: $35 plus a $0
- .88 online ticket fee.\n\nSource: Tonia Hemme Fine Art & Creations\nhttps:
- //www.tonia-hemme-fineart.com/event-details/let-it-snow-or-penguin
-LOCATION:Tonia Hemme Fine Art & Creations\, 561 W 18th St\, Suite C\, Merce
- d\, CA 95340
-CATEGORIES:Arts & theatre
-URL:https://www.tonia-hemme-fineart.com/event-details/let-it-snow-or-pengui
- n
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261220T020000Z
-DTEND:20261220T050000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:mainzer-comedy-open-mic-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Merced Comedy Open Mic
-DESCRIPTION:Local stand-up comedy for mature audiences. Doors open at 6 p.m
- . Guests under 18 may attend with a parent or guardian.\n\nCost: The box o
- ffice lists $20–$60 across ticket options.\n\nSource: The Mainzer box of
- fice\nhttps://holdmyticket.com/event/467867
-LOCATION:The Mainzer\, 655 W Main Street\, Merced\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://holdmyticket.com/event/467867
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:mary-poppins-playhouse-merced-2026-12-19@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
-SUMMARY:Mary Poppins — Playhouse Merced
-DESCRIPTION:Community musical production\; rated G by the venue. Tickets re
- quired.\n\nCost: $22–$25\; check ticket availability\n\nEnd time has not
-  been published. Confirm ticket availability before visiting.\n\nEnd time 
- not published\; confirm with the organizer.\n\nSource: Playhouse Merced\nh
- ttps://playhousemerced.ludus.com/index.php
-LOCATION:Playhouse Merced\, 452 W Main Street\, Merced\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://playhousemerced.ludus.com/index.php
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261220T033000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2026-12-20@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -578,8 +193,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bibbidi-bobbidi-bark-pet-pictures-with-santa-2026-12-20@community.gamec
  hangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Pet Pictures with Santa and Mrs. Claus
 DESCRIPTION:Bibbidi Bobbidi Bark Dog Spa and Cozy Coats Pet Spa welcome pet
  s of all kinds. Secure your pet on a leash or in a carrier. One family ent
@@ -597,8 +212,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonia-hemme-family-craft-ornament-1030-2026-12-20@community.gamechanger
  sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Family Craft & Ornament Day — Morning Session
 DESCRIPTION:Make two crafts or ornaments at the downtown studio. Book this 
  two-hour session in advance. The studio limits each session to 35 people. 
@@ -618,8 +233,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mainzer-all-i-want-for-christmas-brunch-2026-12-20@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:All I Want for Christmas Is Brunch — Mainzer
 DESCRIPTION:DJ Amanda plays R&B and holiday music at this all-ages brunch. 
  Festive outfits are welcome. Mainzer encourages table reservations.\n\nCos
@@ -635,8 +250,8 @@ DTEND:20261220T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-winter-flea-market-2026-12-20@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced’s Winter Flea Market
 DESCRIPTION:Browse vintage clothing\, handmade gifts and custom apparel fro
  m local vendors. Enjoy a live DJ and take photos in the snow from a snow m
@@ -654,8 +269,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winton-first-baptist-christmas-dinner-2026-12-20@community.gamechangers
  ai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winton First Baptist Church Christmas Dinner
 DESCRIPTION:Christmas dinner follows the Sunday service. The church provide
  s ham and invites guests to bring a side dish to share.\n\nCost: Admission
@@ -673,8 +288,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-story-puppet-theatre-2026-12-20@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Story Time and Puppet Theatre — Kids Discovery Station
 DESCRIPTION:Story time with puppet theatre and dancing in Little Explorers 
  Planet\, designed for children ages 2–5 and their caregivers. The organi
@@ -698,8 +313,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uc-merced-basketball-doubleheader-2026-12-20@community.gamechangersai.o
  rg
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:UC Merced Basketball Doubleheader vs. Fresno Pacific
 DESCRIPTION:The UC Merced women tip off at 1:00 p.m. and the men at 3:00 p.
  m. against Fresno Pacific. Spectator parking is in the Bellevue Lot.\n\nCo
@@ -722,8 +337,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonia-hemme-family-craft-ornament-1330-2026-12-20@community.gamechanger
  sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Family Craft & Ornament Day — Early Afternoon Session
 DESCRIPTION:Make two crafts or ornaments at the downtown studio. Book this 
  two-hour session in advance. The studio limits each session to 35 people. 
@@ -742,8 +357,8 @@ DTEND:20261220T233000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mary-poppins-playhouse-merced-2026-12-20@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Mary Poppins — Playhouse Merced
 DESCRIPTION:Community musical production\; rated G by the venue. Tickets re
  quired.\n\nCost: $22–$25\; check ticket availability\n\nEnd time has not
@@ -760,8 +375,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:michelle-and-friends-holiday-merced-2026-12-20@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:A Michelle & Friends Holiday!
 DESCRIPTION:Michelle W. Allison and friends present a holiday program with 
  food\, music\, poetry and dance.\n\nCost: $20 adults\, $10 seniors\, $5 st
@@ -778,8 +393,8 @@ DTEND:20261221T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:petvet-merced-community-clinic-2026-12-20@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Walk-In Pet Vaccination Clinic — Merced
 DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
  een in arrival order. Optional preregistration does not reserve a place in
@@ -801,8 +416,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonia-hemme-family-craft-ornament-1630-2026-12-20@community.gamechanger
  sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Family Craft & Ornament Day — Late Afternoon Session
 DESCRIPTION:Make two crafts or ornaments at the downtown studio. Book this 
  two-hour session in advance. The studio limits each session to 35 people. 
@@ -822,8 +437,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2026-12-21@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -845,8 +460,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-steam-camp-kids-discovery-station-2026-12-21@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winter STEAM Camp — Kids Discovery Station (Session A)
 DESCRIPTION:Registration required for children in grades TK–5. Session A 
  runs December 21–23\, 2026\, with drop-off at 8:30 a.m. and pickup at 3:
@@ -870,8 +485,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-claycamp-holiday-break-day-1-2026-12-21@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Break ClayCamp — Day 1 — EarthWorks ClaySpace
 DESCRIPTION:Campers ages 5–11 make ceramics and mixed-media art. The half
  -day session ends at noon. Bring nut-free snacks and a water bottle\, plus
@@ -890,8 +505,8 @@ DTEND:20261221T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mommy-me-tap-ballet-mac-2026-12-21@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Mommy & Me — Merced Tap and Ballet
 DESCRIPTION:Tap and ballet movement class for parents with infants and todd
  lers. Advance registration through Merced Tap and Ballet is required.\n\nC
@@ -911,8 +526,8 @@ DTEND:20261221T174500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:western-motors-christmas-posada-2026-12-21@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Posada at Western Motors
 DESCRIPTION:Bring the family for live music and piñatas. Tamales and champ
  urrado are offered from 5 to 6 p.m. The children’s toy giveaway runs fro
@@ -929,8 +544,8 @@ DTEND:20261222T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:afcn-blue-christmas-2026-12-21@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Blue Christmas — Longest Night Service
 DESCRIPTION:A gathering for people coping with loss during the holidays.\n\
  nCost: Admission price is not listed.\n\nThe organizer has not announced a
@@ -947,8 +562,8 @@ DTSTART:20261222T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-city-council-2026-12-21@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced City Council Meeting — Check Status
 DESCRIPTION:The City Clerk has posted a final agenda for 6 p.m. December 21
  \, including a public hearing. A December 16 Planning Commission notice li
@@ -969,8 +584,8 @@ DTSTART:20261222T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:planet-fitness-anniversary-2026-12-22@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Planet Fitness Atwater Anniversary — Community Workout
 DESCRIPTION:Nonmembers can try a workout. Members may bring up to two guest
  s. Check with the club for guest and age requirements.\n\nCost: Free worko
@@ -988,8 +603,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-steam-camp-kids-discovery-station-2026-12-22@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winter STEAM Camp — Kids Discovery Station (Session A)
 DESCRIPTION:Registration required for children in grades TK–5. Session A 
  runs December 21–23\, 2026\, with drop-off at 8:30 a.m. and pickup at 3:
@@ -1013,15 +628,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-claycamp-holiday-break-day-2-2026-12-22@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Break ClayCamp — Day 2 — EarthWorks ClaySpace
 DESCRIPTION:Campers ages 5–11 make ceramics and mixed-media art. The half
  -day session ends at noon. Bring nut-free snacks and a water bottle\, plus
   lunch for the full day. Closed-toe shoes are required and long hair must 
- be tied back.\n\nCost: $60 for the half day or $85 for the full day. Regis
- tration is closed.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthworks
- clayspace.com/event-details/claycamp-holiday-break-day-2
+ be tied back.\n\nCost: $60 half-day tickets are available until December 2
+ 0 at 9 p.m. The registration page currently offers only the half-day optio
+ n\, ending at noon.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthwork
+ sclayspace.com/event-details/claycamp-holiday-break-day-2
 LOCATION:EarthWorks ClaySpace\, 355 W Main St\, Merced\, CA 95340
 CATEGORIES:Arts & performances
 URL:https://www.earthworksclayspace.com/event-details/claycamp-holiday-brea
@@ -1033,8 +649,8 @@ DTEND:20261222T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-rhythm-play-2026-12-22@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Rhythm and Play — Kids Discovery Station
 DESCRIPTION:Babies and toddlers explore music\, movement and singing with a
   caregiver in the Little Explorers Planet play area.\n\nCost: Museum admis
@@ -1054,8 +670,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-bicycle-pedestrian-advisory-commission-2026-12-22@community.game
  changersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Canceled — Merced Bicycle and Pedestrian Advisory Commission Meet
  ing
 DESCRIPTION:The City of Merced canceled the December 22 meeting because the
@@ -1077,8 +693,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2026-12-23@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -1100,8 +716,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-steam-camp-kids-discovery-station-2026-12-23@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winter STEAM Camp — Kids Discovery Station (Session A)
 DESCRIPTION:Registration required for children in grades TK–5. Session A 
  runs December 21–23\, 2026\, with drop-off at 8:30 a.m. and pickup at 3:
@@ -1125,15 +741,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-claycamp-holiday-break-day-3-2026-12-23@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Break ClayCamp — Day 3 — EarthWorks ClaySpace
 DESCRIPTION:Campers ages 5–11 make ceramics and mixed-media art. The half
  -day session ends at noon. Bring nut-free snacks and a water bottle\, plus
   lunch for the full day. Closed-toe shoes are required and long hair must 
- be tied back.\n\nCost: $60 for the half day or $85 for the full day. Regis
- tration is closed.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthworks
- clayspace.com/event-details/claycamp-holiday-break-day-3
+ be tied back.\n\nCost: $60 half-day tickets are available until December 2
+ 0 at 9 p.m. The registration page currently offers only the half-day optio
+ n\, ending at noon.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthwork
+ sclayspace.com/event-details/claycamp-holiday-break-day-3
 LOCATION:EarthWorks ClaySpace\, 355 W Main St\, Merced\, CA 95340
 CATEGORIES:Arts & performances
 URL:https://www.earthworksclayspace.com/event-details/claycamp-holiday-brea
@@ -1145,8 +762,8 @@ DTEND:20261223T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-little-lab-2026-12-23@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Little Lab Explorers — Kids Discovery Station
 DESCRIPTION:Young children try hands-on science experiments with a museum g
  uide. An adult caregiver must supervise children.\n\nCost: Museum admissio
@@ -1166,8 +783,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hairdressers-workshop-christmas-giving-2026-12-23@community.gamechanger
  sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Giving — Free Youth Haircuts
 DESCRIPTION:Children and teens ages 7–18 can receive a haircut at the wor
  kshop. For details\, call the organizer at 209-722-3030.\n\nCost: Free hai
@@ -1183,8 +800,8 @@ DTEND:20261224T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-club-merced-library-2026-12-23@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Chess Club — Merced Main Library
 DESCRIPTION:Casual chess play and an opportunity to meet other chess enthus
  iasts.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyo
@@ -1201,8 +818,8 @@ DTEND:20261224T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-planning-commission-2026-12-23@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Canceled — Merced Planning Commission Meeting
 DESCRIPTION:The City of Merced canceled the December 23 regular meeting. A 
  separate special meeting is scheduled for December 16 at 6 p.m.\n\nCost: N
@@ -1222,8 +839,8 @@ DTEND:20261224T060000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -1240,8 +857,8 @@ DTEND:20261224T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-christmas-eve-fun-run-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Fun Run
 DESCRIPTION:Approximately 5.3 miles along Bear Creek. No registration requi
  red. An optional gift exchange follows\; a gift is not required to join th
@@ -1258,8 +875,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-county-rescue-mission-christmas-eve-banquet-2026-12-24@community
  .gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced County Rescue Mission Christmas Eve Banquet
 DESCRIPTION:A community Christmas Eve meal. No reservation or advance signu
  p is required. Children should stay with their accompanying adults. Guests
@@ -1277,8 +894,8 @@ DTEND:20261224T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bookmobile-stephen-leonard-park-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Bookmobile — Stephen Leonard Park
 DESCRIPTION:The county library bookmobile brings books\, internet-accessibl
  e computers\, Wi-Fi and programming to South Merced. Materials are availab
@@ -1298,8 +915,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:yosemite-church-christmas-eve-2026-12-24-1400@community.gamechangersai.
  org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Service at Yosemite Church — 2 p.m.
 DESCRIPTION:Families and friends are invited to worship together. The churc
  h offers three Christmas Eve services and does not provide childcare durin
@@ -1317,8 +934,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:yosemite-church-christmas-eve-2026-12-24-1530@community.gamechangersai.
  org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Service at Yosemite Church — 3:30 p.m.
 DESCRIPTION:Families and friends are invited to worship together. The churc
  h offers three Christmas Eve services and does not provide childcare durin
@@ -1336,8 +953,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:yosemite-church-christmas-eve-2026-12-24-1700@community.gamechangersai.
  org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Service at Yosemite Church — 5 p.m.
 DESCRIPTION:Families and friends are invited to worship together. The churc
  h offers three Christmas Eve services and does not provide childcare durin
@@ -1355,8 +972,8 @@ DTEND:20261225T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cornerstone-christmas-eve-en-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Candlelight Service at Cornerstone
 DESCRIPTION:Cornerstone invites families and visitors to its Christmas Eve 
  candlelight service.\n\nCost: The church lists no admission fee.\n\nThe ch
@@ -1373,8 +990,8 @@ DTSTART:20261225T013000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:afcn-christmas-eve-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve at Atwater First Church of the Nazarene
 DESCRIPTION:All are welcome for Advent candles and carols telling the Chris
  tmas story.\n\nCost: Admission price is not listed.\n\nSource: Atwater Fir
@@ -1391,8 +1008,8 @@ DTEND:20261225T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:the-hope-christmas-eve-atwater-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Candle Lighting Service at The Hope
 DESCRIPTION:The Hope invites families and friends to celebrate Christmas Ev
  e with worship and candlelight.\n\nCost: The organizer does not list a fee
@@ -1408,8 +1025,8 @@ DTSTART:20261225T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cornerstone-christmas-eve-es-2026-12-24@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Eve Spanish-Language Service at Cornerstone
 DESCRIPTION:Cornerstone invites families and visitors to its Christmas Eve 
  service in Spanish.\n\nCost: The church lists no admission fee.\n\nThe chu
@@ -1426,8 +1043,8 @@ DTSTART:20261225T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:afcn-christmas-morning-2026-12-25@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Christmas Morning at Atwater First Church of the Nazarene
 DESCRIPTION:The service includes scripture readings\, carols and an opportu
  nity to receive the Eucharist.\n\nCost: Admission price is not listed.\n\n
@@ -1444,8 +1061,8 @@ DTEND:20261225T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:learn-to-play-hockey-castle-2026-12-26@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Learn to Play Hockey at The Rink at Castle
 DESCRIPTION:Beginner ice hockey lesson with a chance to play a scrimmage. S
  pace is limited. Sign up for the specific session with the rink.\n\nCost: 
@@ -1466,8 +1083,8 @@ DTEND:20261226T173000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-flea-farmers-market-2026-12-26@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
   free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
@@ -1485,8 +1102,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-holiday-hangover-glaze-go-3-2026-12-26@community.gamechanger
  sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Hangover: Glaze+Go — EarthWorks ClaySpace
 DESCRIPTION:Paint a ceramic piece over coffee and mimosas. Ages 21 and up o
  nly. Bring identification for entry.\n\nCost: $40 per person. Advance regi
@@ -1504,8 +1121,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-date-night-take-a-spin-21-2026-12-26@community.gamechangersa
  i.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Date Night: Take a Spin — EarthWorks ClaySpace
 DESCRIPTION:Two people share a pottery wheel and make one piece apiece. Fri
  ends\, siblings and couples can register together.\n\nCost: $130 per pair.
@@ -1523,8 +1140,8 @@ DTEND:20261227T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2026-12-27@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -1541,8 +1158,8 @@ DTEND:20261227T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:queer-craft-meetup-merced-2026-12-27@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Queer Craft Meetup — Coffee Bandits
 DESCRIPTION:LGBTQ Merced welcomes everyone to bring a craft project to this
   open meetup. Some supplies are available.\n\nCost: The organizer has not 
@@ -1559,8 +1176,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-story-puppet-theatre-2026-12-27@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Story Time and Puppet Theatre — Kids Discovery Station
 DESCRIPTION:Story time with puppet theatre and dancing in Little Explorers 
  Planet\, designed for children ages 2–5 and their caregivers. The organi
@@ -1584,8 +1201,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2026-12-28@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -1607,8 +1224,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-steam-camp-kids-discovery-station-2026-12-28@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winter STEAM Camp — Kids Discovery Station (Session B)
 DESCRIPTION:Registration required for children in grades TK–5. Session B 
  runs December 28–30\, 2026\, with drop-off at 8:30 a.m. and pickup at 3:
@@ -1632,8 +1249,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-claycamp-holiday-break-day-4-2026-12-28@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Break ClayCamp — Day 4 — EarthWorks ClaySpace
 DESCRIPTION:Campers ages 5–11 make ceramics and mixed-media art. The half
  -day session ends at noon. Bring nut-free snacks and a water bottle\, plus
@@ -1653,8 +1270,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-steam-camp-kids-discovery-station-2026-12-29@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winter STEAM Camp — Kids Discovery Station (Session B)
 DESCRIPTION:Registration required for children in grades TK–5. Session B 
  runs December 28–30\, 2026\, with drop-off at 8:30 a.m. and pickup at 3:
@@ -1678,8 +1295,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-claycamp-holiday-break-day-5-2026-12-29@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Break ClayCamp — Day 5 — EarthWorks ClaySpace
 DESCRIPTION:Campers ages 5–11 make ceramics and mixed-media art. The half
  -day session ends at noon. Bring nut-free snacks and a water bottle\, plus
@@ -1698,8 +1315,8 @@ DTEND:20261229T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-rhythm-play-2026-12-29@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Rhythm and Play — Kids Discovery Station
 DESCRIPTION:Babies and toddlers explore music\, movement and singing with a
   caregiver in the Little Explorers Planet play area.\n\nCost: Museum admis
@@ -1719,8 +1336,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2026-12-30@community.gamechangersai
  .org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -1742,8 +1359,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-steam-camp-kids-discovery-station-2026-12-30@community.gamechang
  ersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Winter STEAM Camp — Kids Discovery Station (Session B)
 DESCRIPTION:Registration required for children in grades TK–5. Session B 
  runs December 28–30\, 2026\, with drop-off at 8:30 a.m. and pickup at 3:
@@ -1767,8 +1384,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-claycamp-holiday-break-day-6-2026-12-30@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Holiday Break ClayCamp — Day 6 — EarthWorks ClaySpace
 DESCRIPTION:Campers ages 5–11 make ceramics and mixed-media art. The half
  -day session ends at noon. Bring nut-free snacks and a water bottle\, plus
@@ -1787,8 +1404,8 @@ DTEND:20261230T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-little-lab-2026-12-30@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Little Lab Explorers — Kids Discovery Station
 DESCRIPTION:Young children try hands-on science experiments with a museum g
  uide. An adult caregiver must supervise children.\n\nCost: Museum admissio
@@ -1807,8 +1424,8 @@ DTEND:20261230T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-game-night-merced-library-2026-12-30@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Adults: Game Night — Merced Main Library
 DESCRIPTION:Adult tabletop game night with the Central Valley Tabletop Comm
  unity\, including games such as D&D\, Magic: The Gathering and Settlers.\n
@@ -1826,8 +1443,8 @@ DTEND:20261231T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -1844,8 +1461,8 @@ DTEND:20261231T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-lao-family-food-drive-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Free Food Drive — Merced Lao Family
 DESCRIPTION:Free drive-through groceries from Merced Lao Family and the loc
  al food bank. Queue in the parking lot behind the building. First come\, f
@@ -1868,8 +1485,8 @@ DTEND:20261231T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bellevue-bowl-new-years-eve-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:New Year’s Eve Bowling Tournament at Bellevue Bowl
 DESCRIPTION:Adults 18 and older can bowl three no-tap games. All skill leve
  ls are welcome. Check-in starts at 10 a.m.\n\nCost: $25 early registration
@@ -1886,8 +1503,8 @@ DTSTART:20261231T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bookmobile-stephen-leonard-park-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Bookmobile — Stephen Leonard Park
 DESCRIPTION:The county library bookmobile brings books\, internet-accessibl
  e computers\, Wi-Fi and programming to South Merced. Materials are availab
@@ -1906,8 +1523,8 @@ DTEND:20270101T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:learn-to-play-hockey-castle-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Learn to Play Hockey at The Rink at Castle
 DESCRIPTION:Beginner ice hockey lesson with a chance to play a scrimmage. S
  pace is limited. Sign up for the specific session with the rink.\n\nCost: 
@@ -1928,8 +1545,8 @@ DTEND:20270102T173000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-flea-farmers-market-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
   free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
@@ -1945,9 +1562,29 @@ DTSTART:20270102T160000Z
 DTEND:20270102T230000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:earthworks-sober-social-handbuilt-mugs-2027-01-02@community.gamechanger
+ sai.org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Sober Social — Handbuilt Mugs
+DESCRIPTION:Handbuild a clay mug at an alcohol-free workshop with nonalcoho
+ lic drinks and light snacks. The studio fires the mugs for later pickup.\n
+ \nCost: $65. Ticket sales close at 1 p.m. January 2.\n\nSource: EarthWorks
+  ClaySpace\nhttps://www.earthworksclayspace.com/event-details/sober-social
+ -handbuilt-mugs
+LOCATION:EarthWorks ClaySpace\, 355 W Main St\, Merced\, CA
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/sober-social-handbuil
+ t-mugs
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270103T023000Z
+DTEND:20270103T043000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -1964,8 +1601,8 @@ DTEND:20270103T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:petvet-merced-community-clinic-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Walk-In Pet Vaccination Clinic — Merced
 DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
  een in arrival order. Optional preregistration does not reserve a place in
@@ -1985,10 +1622,76 @@ DTSTART:20270104T000000Z
 DTEND:20270104T013000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:harvest-time-perishable-food-pickup-2027-01-04@community.gamechangersai
+ .org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
+ ME TBD
+DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
+ n line by 9 a.m. to be served.\n\nCost: No charge is listed on the organiz
+ er’s distribution calendar.\n\n9 a.m. is the line cutoff. Pickup start a
+ nd end times are unpublished.\n\nTime TBD. This is a date placeholder\, no
+ t an all-day event.\n\nSource: Harvest Time — public distribution calend
+ ar\nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2
+ edd0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-college-design-your-destiny-2027-01-05@community.gamechangersai.
+ org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Design Your Destiny — Session 1 of 3
+DESCRIPTION:Part of a three-Tuesday course on setting goals. Participants m
+ ake a vision board and plan practical steps toward their goals.\n\nCost: $
+ 125 for the three-session course. Register through Merced College.\n\nSour
+ ce: Merced College Community Education\nhttps://www.campusce.net/merced/co
+ urse/course.aspx?catId=16
+LOCATION:Merced College Business Resource Center\, 630 W 19th St\, Merced\,
+  CA (Room BRC-121)
+CATEGORIES:Library & learning
+URL:https://www.campusce.net/merced/course/course.aspx?catId=16
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270106T013000Z
+DTEND:20270106T033000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:harvest-time-perishable-food-pickup-2027-01-06@community.gamechangersai
+ .org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
+ ME TBD
+DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
+ n line by 9 a.m. to be served.\n\nCost: No charge is listed on the organiz
+ er’s distribution calendar.\n\n9 a.m. is the line cutoff. Pickup start a
+ nd end times are unpublished.\n\nTime TBD. This is a date placeholder\, no
+ t an all-day event.\n\nSource: Harvest Time — public distribution calend
+ ar\nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2
+ edd0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+END:VEVENT
+BEGIN:VEVENT
 UID:kids-discovery-science-engineering-biology-2027-01-06@community.gamecha
  ngersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Science and Engineering Academy — January Biology Series
 DESCRIPTION:Children ages 8–13 explore biology through hands-on experimen
  ts. One ticket covers the four Wednesday classes on January 6\, 13\, 20 an
@@ -2007,8 +1710,8 @@ DTEND:20270107T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -2025,8 +1728,8 @@ DTEND:20270107T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:free-food-umc-merced-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Free Food Distribution — United Methodist Church of Merced
 DESCRIPTION:Collect free food provided by Merced Food Bank at the United Me
  thodist Church of Merced. The public listing welcomes everyone.\n\nCost: F
@@ -2042,9 +1745,32 @@ DTSTART:20270107T180000Z
 DTEND:20270107T200000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:harvest-time-perishable-food-pickup-2027-01-08@community.gamechangersai
+ .org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
+ ME TBD
+DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
+ n line by 9 a.m. to be served.\n\nCost: No charge is listed on the organiz
+ er’s distribution calendar.\n\n9 a.m. is the line cutoff. Pickup start a
+ nd end times are unpublished.\n\nTime TBD. This is a date placeholder\, no
+ t an all-day event.\n\nSource: Harvest Time — public distribution calend
+ ar\nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2
+ edd0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+END:VEVENT
+BEGIN:VEVENT
 UID:gateway-merced-mens-breakfast-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Men’s Breakfast at Gateway Church
 DESCRIPTION:Gateway invites men to breakfast in the gym. Friends and family
   members attending as guests should be 14 or older. Optional prayer starts
@@ -2061,8 +1787,8 @@ DTEND:20270109T173000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-flea-farmers-market-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
   free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
@@ -2078,10 +1804,29 @@ DTSTART:20270109T160000Z
 DTEND:20270109T230000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-college-paper-bag-alchemy-2027-01-09@community.gamechangersai.or
+ g
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Paper Bag Alchemy — Faux-Leather Journal
+DESCRIPTION:Make a journal from paper grocery bags using texturing and book
+ making techniques.\n\nCost: $45. Registration through Merced College.\n\nS
+ ource: Merced College Community Education\nhttps://www.campusce.net/merced
+ /course/course.aspx?catId=16
+LOCATION:Merced College Business Resource Center\, 630 W 19th St\, Merced\,
+  CA (Room BRC-121)
+CATEGORIES:Library & learning
+URL:https://www.campusce.net/merced/course/course.aspx?catId=16
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:merced-college-m-basketball-porterville-2027-01-09@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced College Men’s Basketball vs. Porterville
 DESCRIPTION:The Blue Devils host Porterville College in a men’s conferenc
  e basketball game.\n\nCost: The home schedule does not list spectator admi
@@ -2100,8 +1845,8 @@ DTSTART:20270110T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mainzer-linkin-park-experience-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:The Linkin Park Experience — A Live Tribute to Linkin Park
 DESCRIPTION:All ages are welcome at this live tribute concert. Doors open a
  t 6 p.m. Contact the Mainzer about accessible seating.\n\nCost: $15–$90\
@@ -2117,8 +1862,8 @@ DTEND:20270110T050000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-10@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -2134,10 +1879,76 @@ DTSTART:20270110T150000Z
 DTEND:20270110T230000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:harvest-time-perishable-food-pickup-2027-01-11@community.gamechangersai
+ .org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
+ ME TBD
+DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
+ n line by 9 a.m. to be served.\n\nCost: No charge is listed on the organiz
+ er’s distribution calendar.\n\n9 a.m. is the line cutoff. Pickup start a
+ nd end times are unpublished.\n\nTime TBD. This is a date placeholder\, no
+ t an all-day event.\n\nSource: Harvest Time — public distribution calend
+ ar\nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2
+ edd0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-college-design-your-destiny-2027-01-12@community.gamechangersai.
+ org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Design Your Destiny — Session 2 of 3
+DESCRIPTION:Part of a three-Tuesday course on setting goals. Participants m
+ ake a vision board and plan practical steps toward their goals.\n\nCost: $
+ 125 for the three-session course. Register through Merced College.\n\nSour
+ ce: Merced College Community Education\nhttps://www.campusce.net/merced/co
+ urse/course.aspx?catId=16
+LOCATION:Merced College Business Resource Center\, 630 W 19th St\, Merced\,
+  CA (Room BRC-121)
+CATEGORIES:Library & learning
+URL:https://www.campusce.net/merced/course/course.aspx?catId=16
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270113T013000Z
+DTEND:20270113T033000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:harvest-time-perishable-food-pickup-2027-01-13@community.gamechangersai
+ .org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
+ ME TBD
+DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
+ n line by 9 a.m. to be served.\n\nCost: No charge is listed on the organiz
+ er’s distribution calendar.\n\n9 a.m. is the line cutoff. Pickup start a
+ nd end times are unpublished.\n\nTime TBD. This is a date placeholder\, no
+ t an all-day event.\n\nSource: Harvest Time — public distribution calend
+ ar\nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2
+ edd0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+END:VEVENT
+BEGIN:VEVENT
 UID:kids-discovery-science-engineering-biology-2027-01-13@community.gamecha
  ngersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Science and Engineering Academy — January Biology Series\, Sessio
  n 2
 DESCRIPTION:Second class in the four-Wednesday biology series for ages 8–
@@ -2155,9 +1966,28 @@ DTSTART:20270114T003000Z
 DTEND:20270114T020000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-college-mystery-mentor-experience-2027-01-13@community.gamechang
+ ersai.org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Mystery Mentor Experience
+DESCRIPTION:Meet a mentor over a shared meal. Participants complete a surve
+ y before the event so the college can match them by interests.\n\nCost: $4
+ 5 listed. Advance registration required. Early-bird registration runs thro
+ ugh December 25.\n\nSource: Merced College Community Education\nhttps://ww
+ w.campusce.net/merced/course/course.aspx?catId=16
+LOCATION:Bella Luna\, 350 W Main St\, Merced\, CA
+CATEGORIES:Library & learning
+URL:https://www.campusce.net/merced/course/course.aspx?catId=16
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270114T020000Z
+DTEND:20270114T040000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -2173,9 +2003,68 @@ DTSTART:20270114T150000Z
 DTEND:20270114T230000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:harvest-time-food-box-distribution-2027-01-14@community.gamechangersai.
+ org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Drive-Through Food Box Distribution
+DESCRIPTION:Drive through for a food box while supplies last. Bring ID show
+ ing your address.\n\nCost: No charge is listed on the organizer’s distri
+ bution calendar.\n\nSource: Harvest Time — public distribution calendar\
+ nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd
+ 0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270114T153000Z
+DTEND:20270114T180000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:earthworks-hoppy-pottery-beverage-mug-2027-01-14@community.gamechangers
+ ai.org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Hoppy Pottery — Paint a Beverage Mug
+DESCRIPTION:Glaze a ceramic mug at the taproom. Supplies and two beverages 
+ are included\, one at the workshop and one when picking up the fired mug. 
+ Nonalcoholic options are available.\n\nCost: $35. Ticket sales close at 10
+  p.m. January 13.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthworksc
+ layspace.com/event-details/hoppy-pottery-beverage-mug-2
+LOCATION:Tioga-Sequoia Merced Taproom\, 1707 N St\, Merced\, CA
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/hoppy-pottery-beverag
+ e-mug-2
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270115T020000Z
+DTEND:20270115T040000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-college-healthy-eating-on-a-budget-2027-01-15@community.gamechan
+ gersai.org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Healthy Eating on a Budget
+DESCRIPTION:Learn to plan affordable meals\, stretch groceries and reduce f
+ ood waste.\n\nCost: $20. Registration through Merced College.\n\nSource: M
+ erced College Community Education\nhttps://www.campusce.net/merced/course/
+ course.aspx?catId=16
+LOCATION:Merced College Business Resource Center\, 630 W 19th St\, Merced\,
+  CA (Room BRC-120)
+CATEGORIES:Library & learning
+URL:https://www.campusce.net/merced/course/course.aspx?catId=16
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270115T200000Z
+DTEND:20270115T210000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:mainzer-high-ground-screening-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:High Ground — Film Screening and Q&A
 DESCRIPTION:Watch a documentary about Yosemite\, followed by a Q&A with Ric
  k Schloss and Ken Yager. All ages are welcome. Doors open at 6 p.m.\n\nCos
@@ -2193,8 +2082,8 @@ DTEND:20270116T050000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-flea-farmers-market-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
   free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
@@ -2212,8 +2101,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mac-theater-camp-wish-upon-a-song-early-2027-01-16@community.gamechange
  rsai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Wish Upon a Song — MAC Theater Camp
 DESCRIPTION:MAC Theater Camp performers ages 8–18 sing Disney Channel son
  gs with a live band. Audience members of all ages are welcome. Select a pe
@@ -2233,8 +2122,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mac-theater-camp-wish-upon-a-song-late-2027-01-16@community.gamechanger
  sai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Wish Upon a Song — MAC Theater Camp
 DESCRIPTION:MAC Theater Camp performers ages 8–18 sing Disney Channel son
  gs with a live band. Audience members of all ages are welcome. Select a pe
@@ -2253,8 +2142,8 @@ DTEND:20270117T043000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-17@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -2271,8 +2160,8 @@ DTEND:20270117T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:petvet-merced-community-clinic-2027-01-17@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Walk-In Pet Vaccination Clinic — Merced
 DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
  een in arrival order. Optional preregistration does not reserve a place in
@@ -2292,10 +2181,33 @@ DTSTART:20270118T000000Z
 DTEND:20270118T013000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:harvest-time-perishable-food-pickup-2027-01-18@community.gamechangersai
+ .org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
+ ME TBD
+DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
+ n line by 9 a.m. to be served.\n\nCost: No charge is listed on the organiz
+ er’s distribution calendar.\n\n9 a.m. is the line cutoff. Pickup start a
+ nd end times are unpublished.\n\nTime TBD. This is a date placeholder\, no
+ t an all-day event.\n\nSource: Harvest Time — public distribution calend
+ ar\nhttps://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2
+ edd0dd89c851a234827b1.html
+LOCATION:Harvest Time\, 1155 W 10th Street\, Merced\, CA 95341
+CATEGORIES:Community services
+URL:https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2e
+ dd0dd89c851a234827b1.html
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+END:VEVENT
+BEGIN:VEVENT
 UID:earthworks-january-half-day-claycamp-2027-01-18@community.gamechangersa
  i.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:EarthWorks January half-day ClayCamp
 DESCRIPTION:Children ages 5–11 can try handbuilding with clay and mixed-m
  edia art in this half-day workshop.\n\nCost: $60 per child. Register by De
@@ -2312,8 +2224,8 @@ DTEND:20270118T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-unity-march-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:MLK Unity March
 DESCRIPTION:Gather at the Amtrak station for the march to the Merced Theatr
  e. Volunteers arrive at 10 a.m. The public march starts at 11 a.m.\n\nCost
@@ -2331,8 +2243,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mlk-valley-childrens-service-project-2027-01-18@community.gamechangersa
  i.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Valley Children’s Service Project
 DESCRIPTION:Make stuffed snowpeople for children receiving care at Valley C
  hildren’s Hospital. Community volunteers can drop in.\n\nCost: No regist
@@ -2349,8 +2261,8 @@ DTEND:20270118T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-community-program-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:MLK Community Program
 DESCRIPTION:The program after the Unity March features performances\, speak
  ers\, vendors and community service awards.\n\nCost: No admission fee info
@@ -2367,8 +2279,8 @@ DTSTART:20270118T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-south-merced-cleanup-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:South Merced Clean-Up with Mayor Serratto
 DESCRIPTION:Help remove litter from South Merced alleys. Meet at the parkin
  g lot at 1:50 p.m. and sign up through the organizer.\n\nCost: No admissio
@@ -2385,8 +2297,8 @@ DTEND:20270119T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-park-merced-volunteer-bingo-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Park Merced volunteer bingo
 DESCRIPTION:Volunteer to help residents play bingo at Park Merced Assisted 
  Living. Arrive at 2:50 p.m. and sign up through the organizer.\n\nCost: No
@@ -2402,9 +2314,29 @@ DTSTART:20270118T230000Z
 DTEND:20270119T000000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-college-design-your-destiny-2027-01-19@community.gamechangersai.
+ org
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
+SUMMARY:Design Your Destiny — Session 3 of 3
+DESCRIPTION:Part of a three-Tuesday course on setting goals. Participants m
+ ake a vision board and plan practical steps toward their goals.\n\nCost: $
+ 125 for the three-session course. Register through Merced College.\n\nSour
+ ce: Merced College Community Education\nhttps://www.campusce.net/merced/co
+ urse/course.aspx?catId=16
+LOCATION:Merced College Business Resource Center\, 630 W 19th St\, Merced\,
+  CA (Room BRC-121)
+CATEGORIES:Library & learning
+URL:https://www.campusce.net/merced/course/course.aspx?catId=16
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270120T013000Z
+DTEND:20270120T033000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -2421,8 +2353,8 @@ DTEND:20270121T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nineteen-minutes-later-2026-10-30@community.gamechangersai.org
-DTSTAMP:20261219T161833Z
-LAST-MODIFIED:20261219T161833Z
+DTSTAMP:20261220T161203Z
+LAST-MODIFIED:20261220T161203Z
 SUMMARY:Nineteen Minutes Later
 DESCRIPTION:Ticketed performance. End time not published in the venue listi
  ng.\n\nDate updated from October 30\, 2026 to February 19\, 2027 to match 

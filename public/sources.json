@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:18:33.891748-08:00",
+  "updatedAt": "2026-12-20T08:12:03.767673-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -2289,7 +2289,7 @@
     {
       "name": "Merced College Community Education — community classes",
       "url": "https://www.campusce.net/merced/course/course.aspx?catId=16",
-      "lastChecked": "2026-11-14"
+      "lastChecked": "2026-12-20"
     },
     {
       "name": "Leo’s Legacy — Breakfast with the Grinch",
@@ -2804,7 +2804,7 @@
     {
       "name": "Harvest Time — public distribution calendar",
       "url": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html",
-      "lastChecked": "2026-11-19"
+      "lastChecked": "2026-12-20"
     },
     {
       "name": "NK Designs & Gifts — organizer announcement and flyer",
@@ -3269,12 +3269,12 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-2",
-      "lastChecked": "2026-12-19"
+      "lastChecked": "2026-12-20"
     },
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-3",
-      "lastChecked": "2026-12-19"
+      "lastChecked": "2026-12-20"
     },
     {
       "name": "EarthWorks ClaySpace",
@@ -3725,6 +3725,16 @@
       "name": "Bellevue Bowl — public event",
       "url": "https://www.facebook.com/events/1144554714862736/",
       "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "EarthWorks ClaySpace",
+      "url": "https://www.earthworksclayspace.com/event-details/sober-social-handbuilt-mugs",
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "EarthWorks ClaySpace",
+      "url": "https://www.earthworksclayspace.com/event-details/hoppy-pottery-beverage-mug-2",
+      "lastChecked": "2026-12-20"
     }
   ]
 }
