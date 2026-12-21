@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:12:03.767673-08:00",
+  "updatedAt": "2026-12-21T08:22:24.527411-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -2244,7 +2244,7 @@
     {
       "name": "Summit Church Merced",
       "url": "https://www.summitchurchmerced.org/",
-      "lastChecked": "2026-11-10"
+      "lastChecked": "2026-12-21"
     },
     {
       "name": "Summit Church Merced — public announcements",
@@ -2289,7 +2289,7 @@
     {
       "name": "Merced College Community Education — community classes",
       "url": "https://www.campusce.net/merced/course/course.aspx?catId=16",
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     {
       "name": "Leo’s Legacy — Breakfast with the Grinch",
@@ -2804,7 +2804,7 @@
     {
       "name": "Harvest Time — public distribution calendar",
       "url": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html",
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     {
       "name": "NK Designs & Gifts — organizer announcement and flyer",
@@ -3269,12 +3269,12 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-2",
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-3",
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     {
       "name": "EarthWorks ClaySpace",
@@ -3534,7 +3534,7 @@
     {
       "name": "Kids Discovery Station — Science and Engineering Academy — January Biology Series",
       "url": "https://www.kidsdiscoverystation.org/event-details/science-and-engineering-academy-7",
-      "lastChecked": "2026-12-14"
+      "lastChecked": "2026-12-21"
     },
     {
       "name": "City of Atwater — December 14 agenda — Atwater City Council Meeting",
@@ -3735,6 +3735,11 @@
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/hoppy-pottery-beverage-mug-2",
       "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "The Rink at Castle — Thunderbird Community Partner",
+      "url": "https://therinkatcastle.com/ice-skating-info",
+      "lastChecked": "2026-12-21"
     }
   ]
 }
