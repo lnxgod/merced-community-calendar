@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:18:30.987914-08:00",
+  "updatedAt": "2026-12-23T08:14:27.854279-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -1619,7 +1619,7 @@
     {
       "name": "Kids Discovery Station",
       "url": "https://www.kidsdiscoverystation.org/event-details/kids-winter-camp-2026",
-      "lastChecked": "2026-11-03"
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Merced County Library",
@@ -2804,7 +2804,7 @@
     {
       "name": "Harvest Time — public distribution calendar",
       "url": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "NK Designs & Gifts — organizer announcement and flyer",
@@ -3750,6 +3750,11 @@
       "name": "UC Merced Athletics ticket office",
       "url": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-stanislaus-state-axpadq",
       "lastChecked": "2026-12-22"
+    },
+    {
+      "name": "Mainzer Theatre box office",
+      "url": "https://holdmyticket.com/event/469842",
+      "lastChecked": "2026-12-23"
     }
   ]
 }
