@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:14:27.854279-08:00",
+  "updatedAt": "2026-12-23T08:16:55.105031-08:00",
   "events": [
     {
       "startTime": null,
@@ -362,6 +362,20 @@
       "timeNote": "The service starts at 6 p.m. The church has not published an end time.",
       "sourceName": "Summit Church Merced",
       "sourceUrl": "https://www.summitchurchmerced.org/"
+    },
+    {
+      "id": "christian-life-center-christmas-eve-candlelight-2026-12-24",
+      "title": "Christmas Eve Candlelight Service at Christian Life Center",
+      "date": "2026-12-24",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "city": "Merced",
+      "location": "Christian Life Center, 650 E Olive Ave, Merced, CA 95340",
+      "category": "Community",
+      "description": "Join the community for candle lighting, a Christmas photo booth, hot cocoa and cookies.",
+      "cost": "The organizer lists no admission fee or registration requirement.",
+      "sourceName": "Christian Life Center Merced",
+      "sourceUrl": "https://www.clcmerced.net/"
     },
     {
       "startTime": "19:00",

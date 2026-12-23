@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:14:27.854279-08:00",
+  "updatedAt": "2026-12-23T08:16:55.105031-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3754,6 +3754,11 @@
     {
       "name": "Mainzer Theatre box office",
       "url": "https://holdmyticket.com/event/469842",
+      "lastChecked": "2026-12-23"
+    },
+    {
+      "name": "Christian Life Center Merced",
+      "url": "https://www.clcmerced.net/",
       "lastChecked": "2026-12-23"
     }
   ]
