@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:16:55.105031-08:00",
+  "updatedAt": "2026-12-24T08:21:58.630238-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3289,17 +3289,17 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-4",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-24"
     },
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-5",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-24"
     },
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-6",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-24"
     },
     {
       "name": "Merced Card Show",
@@ -3760,6 +3760,31 @@
       "name": "Christian Life Center Merced",
       "url": "https://www.clcmerced.net/",
       "lastChecked": "2026-12-23"
+    },
+    {
+      "name": "Merced College Athletics — Women’s Basketball",
+      "url": "https://mercedcollegebluedevils.com/sports/wbkb/2026-27/schedule?eid=vrkeicchc2t1pb3a",
+      "lastChecked": "2026-12-24"
+    },
+    {
+      "name": "Merced College Athletics — Men’s Basketball",
+      "url": "https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=wsdgnxim2x8ya1bx",
+      "lastChecked": "2026-12-24"
+    },
+    {
+      "name": "UC Merced Athletics ticket office",
+      "url": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-san-francisco-stat-z2cimc",
+      "lastChecked": "2026-12-24"
+    },
+    {
+      "name": "CVC Show — Merced ticket office",
+      "url": "https://tickets.cvcshow.com/event/cvc-show---merced---january-23rd",
+      "lastChecked": "2026-12-24"
+    },
+    {
+      "name": "Livingston United Methodist Church",
+      "url": "https://www.umclivingston.org/news",
+      "lastChecked": "2026-12-24"
     }
   ]
 }
