@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:21:58.630238-08:00",
+  "updatedAt": "2026-12-25T07:59:34.138011-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3785,6 +3785,11 @@
       "name": "Livingston United Methodist Church",
       "url": "https://www.umclivingston.org/news",
       "lastChecked": "2026-12-24"
+    },
+    {
+      "name": "The Canine Stars",
+      "url": "https://www.thecaninestars.com/dog-show-merced-theatre-merced-ca-2027",
+      "lastChecked": "2026-12-25"
     }
   ]
 }
