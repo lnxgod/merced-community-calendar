@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:59:34.138011-08:00",
+  "updatedAt": "2026-12-26T08:04:23.912342-08:00",
   "events": [
     {
       "startTime": null,
@@ -105,20 +105,6 @@
       "sourceUrl": "https://www.mercedmuseum.org/"
     },
     {
-      "id": "afcn-christmas-morning-2026-12-25",
-      "title": "Christmas Morning at Atwater First Church of the Nazarene",
-      "date": "2026-12-25",
-      "startTime": "10:45",
-      "endTime": "11:30",
-      "city": "Atwater",
-      "location": "Atwater First Church of the Nazarene, 1374 Shaffer Rd, Atwater, CA",
-      "category": "Festivals & community",
-      "description": "The service includes scripture readings, carols and an opportunity to receive the Eucharist.",
-      "cost": "Admission price is not listed.",
-      "sourceName": "Atwater First Church of the Nazarene — public event",
-      "sourceUrl": "https://www.facebook.com/events/4850234711866333/"
-    },
-    {
       "id": "learn-to-play-hockey-castle-2026-12-26",
       "title": "Learn to Play Hockey at The Rink at Castle",
       "date": "2026-12-26",
@@ -173,7 +159,7 @@
       "location": "EarthWorks ClaySpace, 355 W Main St, Merced, CA 95340",
       "category": "Arts & performances",
       "description": "Paint a ceramic piece over coffee and mimosas. Ages 21 and up only. Bring identification for entry.",
-      "cost": "$40 per person. Advance registration.",
+      "cost": "Registration is closed. $40 per person.",
       "sourceName": "EarthWorks ClaySpace",
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/holiday-hangover-glaze-go-3"
     },
@@ -187,7 +173,7 @@
       "location": "EarthWorks ClaySpace, 355 W Main St, Merced, CA 95340",
       "category": "Arts & performances",
       "description": "Two people share a pottery wheel and make one piece apiece. Friends, siblings and couples can register together.",
-      "cost": "$130 per pair. One ticket covers both participants. Advance registration.",
+      "cost": "Registration is closed. $130 per pair. One ticket covers both participants.",
       "sourceName": "EarthWorks ClaySpace",
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/date-night-take-a-spin-21"
     },
@@ -810,7 +796,7 @@
       "location": "Bella Luna, 350 W Main St, Merced, CA",
       "category": "Library & learning",
       "description": "Meet a mentor over a shared meal. Participants complete a survey before the event so the college can match them by interests.",
-      "cost": "$45 listed. Advance registration required. Early-bird registration runs through December 25.",
+      "cost": "$45 listed. Advance registration required. Early-bird registration ended December 25.",
       "sourceName": "Merced College Community Education",
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
     },
@@ -901,6 +887,20 @@
       "id": "merced-flea-farmers-market-2027-01-16"
     },
     {
+      "id": "clc-ladies-lunch-2027-01-16",
+      "title": "Ladies Lunch at Christian Life Center",
+      "date": "2027-01-16",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "Christian Life Center, Corinthian Room, 650 E Olive Ave, Merced, CA 95340",
+      "category": "Community",
+      "description": "All women are welcome for lunch and conversation. Bringing a dessert is optional.",
+      "cost": "Free. RSVP ahead of time so the hosts can prepare a plate.",
+      "sourceName": "Christian Life Center",
+      "sourceUrl": "https://clcmerced.churchcenter.com/registrations/events/2685578"
+    },
+    {
       "id": "mac-theater-camp-wish-upon-a-song-early-2027-01-16",
       "title": "Wish Upon a Song — MAC Theater Camp",
       "date": "2027-01-16",
@@ -913,6 +913,20 @@
       "cost": "The box office lists tickets at $23.18.",
       "sourceName": "MAC Theater Camp — Eventbrite box office",
       "sourceUrl": "https://www.eventbrite.com/e/mac-theater-camp-presents-wish-upon-a-song-tickets-2005210955948"
+    },
+    {
+      "id": "clc-mens-night-2027-01-16",
+      "title": "Men’s Night at Christian Life Center",
+      "date": "2027-01-16",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "city": "Merced",
+      "location": "Christian Life Center, Corinthian Room, 650 E Olive Ave, Merced, CA 95340",
+      "category": "Community",
+      "description": "A faith-based evening for men with dinner and a guest speaker.",
+      "cost": "Free. RSVP required for dinner.",
+      "sourceName": "Christian Life Center",
+      "sourceUrl": "https://clcmerced.churchcenter.com/registrations/events/2685630"
     },
     {
       "id": "mac-theater-camp-wish-upon-a-song-late-2027-01-16",
@@ -1260,6 +1274,49 @@
       "cost": "Tickets are $23–$48. Advance tickets are available online.",
       "sourceName": "The Canine Stars",
       "sourceUrl": "https://www.thecaninestars.com/dog-show-merced-theatre-merced-ca-2027"
+    },
+    {
+      "id": "clc-discover-2027-01-24",
+      "title": "Discover CLC — Membership Information Class",
+      "date": "2027-01-24",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "Christian Life Center, Fellowship Hall, 650 E Olive Ave, Merced, CA 95340",
+      "category": "Community",
+      "description": "Newcomers and longtime attendees can learn about the church, ask questions and explore membership.",
+      "cost": "Free. Registration is required and space is limited.",
+      "sourceName": "Christian Life Center",
+      "sourceUrl": "https://clcmerced.churchcenter.com/registrations/events/3903846"
+    },
+    {
+      "id": "harvest-time-perishable-food-pickup-2027-01-25",
+      "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
+      "date": "2027-01-25",
+      "startTime": null,
+      "endTime": null,
+      "city": "Merced",
+      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
+      "category": "Community services",
+      "description": "Walk-up perishable food pickup. Bring two grocery bags and be in line by 9 a.m. to be served.",
+      "cost": "No charge is listed on the organizer’s distribution calendar.",
+      "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
+      "sourceName": "Harvest Time — public distribution calendar",
+      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "merced-college-clam-chowder-2027-01-25",
+      "title": "From Scratch: Clam Chowder",
+      "date": "2027-01-25",
+      "startTime": "17:30",
+      "endTime": "19:30",
+      "city": "Merced",
+      "location": "Merced College Business Resource Center, 630 W 19th St, Merced, CA (Room BRC-120)",
+      "category": "Library & learning",
+      "description": "Watch a clam chowder cooking demonstration, share dinner and take home the recipe.",
+      "cost": "$55. Register through Merced College Community Education.",
+      "sourceName": "Merced College Community Education",
+      "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
     },
     {
       "title": "Nineteen Minutes Later",

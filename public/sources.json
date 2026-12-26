@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:59:34.138011-08:00",
+  "updatedAt": "2026-12-26T08:04:23.912342-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -2289,7 +2289,7 @@
     {
       "name": "Merced College Community Education — community classes",
       "url": "https://www.campusce.net/merced/course/course.aspx?catId=16",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-26"
     },
     {
       "name": "Leo’s Legacy — Breakfast with the Grinch",
@@ -2804,7 +2804,7 @@
     {
       "name": "Harvest Time — public distribution calendar",
       "url": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html",
-      "lastChecked": "2026-12-23"
+      "lastChecked": "2026-12-26"
     },
     {
       "name": "NK Designs & Gifts — organizer announcement and flyer",
@@ -3279,12 +3279,12 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/holiday-hangover-glaze-go-3",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-26"
     },
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/date-night-take-a-spin-21",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-26"
     },
     {
       "name": "EarthWorks ClaySpace",
@@ -3790,6 +3790,21 @@
       "name": "The Canine Stars",
       "url": "https://www.thecaninestars.com/dog-show-merced-theatre-merced-ca-2027",
       "lastChecked": "2026-12-25"
+    },
+    {
+      "name": "Christian Life Center",
+      "url": "https://clcmerced.churchcenter.com/registrations/events/2685578",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Christian Life Center",
+      "url": "https://clcmerced.churchcenter.com/registrations/events/2685630",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Christian Life Center",
+      "url": "https://clcmerced.churchcenter.com/registrations/events/3903846",
+      "lastChecked": "2026-12-26"
     }
   ]
 }
