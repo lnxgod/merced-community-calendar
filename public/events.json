@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:04:23.912342-08:00",
+  "updatedAt": "2026-12-27T08:01:19.633231-08:00",
   "events": [
     {
       "startTime": null,
@@ -71,23 +71,6 @@
       "sourceUrl": "https://www.mercedthebus.com/287/Free-Fares"
     },
     {
-      "id": "livingston-court-of-trees-display-2026-12-04",
-      "title": "Court of Trees Holiday Display",
-      "date": "2026-12-04",
-      "startTime": null,
-      "endTime": null,
-      "city": "Livingston",
-      "location": "Courtyard Plaza on Main Street, Livingston, CA",
-      "category": "Festivals & community",
-      "description": "Decorated Christmas trees fill Courtyard Plaza. The 2026 event flyer, reported by The Merced FOCUS, lists the display through December 26.",
-      "sourceUrl": "https://www.cityoflivingston.org/media/15956#page=2",
-      "sourceName": "City of Livingston Recreation",
-      "timeNote": "Display dates only. Regular viewing hours are not published. The grand lighting is December 4 at 6:30 p.m.",
-      "allDay": true,
-      "endDate": "2026-12-26",
-      "lightShow": true
-    },
-    {
       "startTime": null,
       "endTime": null,
       "city": "Merced",
@@ -103,79 +86,6 @@
       "timeNote": "Regular museum hours are Wednesday–Sunday, 1–4 p.m. The museum is closed Mondays, Tuesdays and major holidays.",
       "sourceName": "Merced County Courthouse Museum",
       "sourceUrl": "https://www.mercedmuseum.org/"
-    },
-    {
-      "id": "learn-to-play-hockey-castle-2026-12-26",
-      "title": "Learn to Play Hockey at The Rink at Castle",
-      "date": "2026-12-26",
-      "startTime": "07:30",
-      "endTime": "09:30",
-      "city": "Atwater",
-      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
-      "category": "Sports",
-      "description": "Beginner ice hockey lesson with a chance to play a scrimmage. Space is limited. Sign up for the specific session with the rink.",
-      "cost": "Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 off each session when signing up for five or more.",
-      "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
-      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
-      "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
-    },
-    {
-      "title": "Merced Flea & Farmers Market",
-      "city": "Merced",
-      "location": "900 G Street, Merced, CA 95348",
-      "category": "Markets",
-      "description": "Weekly market, rain or shine. Entry $1; children 10 and under free. Free parking.",
-      "date": "2026-12-26",
-      "startTime": "08:00",
-      "endTime": "15:00",
-      "sourceUrl": "https://mercedatwaterflea.com/merced-market",
-      "sourceName": "Merced/Atwater Flea & Farmers Market",
-      "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
-      "cost": "$1 admission; ages 10 and under free; free parking",
-      "id": "merced-flea-farmers-market-2026-12-26"
-    },
-    {
-      "id": "livingston-mochitsuki-new-year-celebration-2026-12-26",
-      "title": "50th Anniversary Mochitsuki — New Year’s Celebration",
-      "date": "2026-12-26",
-      "startTime": "09:00",
-      "endTime": null,
-      "city": "Livingston",
-      "location": "Livingston United Methodist Church, 11695 Olive Ave, Livingston, CA 95334",
-      "category": "Community",
-      "description": "Watch traditional Japanese mochi pounding with the Yamato Colony community. Author and illustrator Sharon Fujimoto-Johnson holds story time at 11 a.m. Families are welcome.",
-      "cost": "The host lists no admission charge. Mochi preorders closed December 19.",
-      "timeNote": "The celebration begins at 9 a.m. and continues until the mochi pounding is finished.",
-      "sourceName": "Livingston United Methodist Church",
-      "sourceUrl": "https://www.umclivingston.org/news"
-    },
-    {
-      "id": "earthworks-holiday-hangover-glaze-go-3-2026-12-26",
-      "title": "Holiday Hangover: Glaze+Go — EarthWorks ClaySpace",
-      "date": "2026-12-26",
-      "startTime": "10:30",
-      "endTime": "12:00",
-      "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main St, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Paint a ceramic piece over coffee and mimosas. Ages 21 and up only. Bring identification for entry.",
-      "cost": "Registration is closed. $40 per person.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/holiday-hangover-glaze-go-3"
-    },
-    {
-      "id": "earthworks-date-night-take-a-spin-21-2026-12-26",
-      "title": "Date Night: Take a Spin — EarthWorks ClaySpace",
-      "date": "2026-12-26",
-      "startTime": "18:00",
-      "endTime": "20:00",
-      "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main St, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Two people share a pottery wheel and make one piece apiece. Friends, siblings and couples can register together.",
-      "cost": "Registration is closed. $130 per pair. One ticket covers both participants.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/date-night-take-a-spin-21"
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -996,7 +906,7 @@
       "city": "Merced",
       "category": "Arts & performances",
       "description": "Children ages 5–11 can try handbuilding with clay and mixed-media art in this half-day workshop.",
-      "cost": "$60 per child. Register by December 26 at 9 p.m.",
+      "cost": "Registration is closed. The half-day session was $60 per child.",
       "sourceName": "EarthWorks ClaySpace — January ClayCamp",
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/claycamp-presidents-day"
     },
@@ -1189,6 +1099,20 @@
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
     },
     {
+      "id": "merced-college-baseball-shasta-2027-01-22",
+      "title": "Merced College Baseball vs. Shasta",
+      "date": "2027-01-22",
+      "startTime": "17:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College Baseball Field, 3600 M St, Merced, CA 95348",
+      "category": "Sports",
+      "description": "The Blue Devils host Shasta for a regional college baseball game.",
+      "cost": "Merced College Athletics does not list a spectator admission price for this game.",
+      "sourceName": "Merced College Athletics — Baseball",
+      "sourceUrl": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=4s2xjdmh1qbftin2"
+    },
+    {
       "id": "mainzer-roses-n-guns-tribute-2027-01-22",
       "title": "Roses N’ Guns — Guns N’ Roses Tribute Show",
       "date": "2027-01-22",
@@ -1215,6 +1139,20 @@
       "cost": "Children 10 and under get in free. General admission is $10 in advance. A $15 Fast Pass allows entry at 9:20 a.m.",
       "sourceName": "CVC Show — Merced ticket office",
       "sourceUrl": "https://tickets.cvcshow.com/event/cvc-show---merced---january-23rd"
+    },
+    {
+      "id": "merced-college-baseball-shasta-2027-01-23",
+      "title": "Merced College Baseball vs. Shasta",
+      "date": "2027-01-23",
+      "startTime": "12:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College Baseball Field, 3600 M St, Merced, CA 95348",
+      "category": "Sports",
+      "description": "The Blue Devils host Shasta for a regional college baseball game.",
+      "cost": "Merced College Athletics does not list a spectator admission price for this game.",
+      "sourceName": "Merced College Athletics — Baseball",
+      "sourceUrl": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=ooig618w2wy5irj3"
     },
     {
       "id": "uc-merced-basketball-doubleheader-2027-01-23",
@@ -1317,6 +1255,20 @@
       "cost": "$55. Register through Merced College Community Education.",
       "sourceName": "Merced College Community Education",
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
+    },
+    {
+      "id": "merced-college-baseball-west-valley-2027-01-26",
+      "title": "Merced College Baseball vs. West Valley",
+      "date": "2027-01-26",
+      "startTime": "14:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College Baseball Field, 3600 M St, Merced, CA 95348",
+      "category": "Sports",
+      "description": "The Blue Devils host West Valley for a regional college baseball game.",
+      "cost": "Merced College Athletics does not list a spectator admission price for this game.",
+      "sourceName": "Merced College Athletics — Baseball",
+      "sourceUrl": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=okq9t1wylvyh0x8o"
     },
     {
       "title": "Nineteen Minutes Later",
