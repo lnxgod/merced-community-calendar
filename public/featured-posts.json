@@ -1,4 +1,78 @@
 {
+  "discover": {
+    "version": 1,
+    "subtitle": "Merced · Atwater · McSwain",
+    "featuredEnabled": true,
+    "halloweenThemeEnabled": false,
+    "shortcuts": [
+      {
+        "id": "light-shows",
+        "label": "Light shows",
+        "icon": "sparkles",
+        "enabled": true,
+        "target": {
+          "type": "section",
+          "id": "light-shows"
+        }
+      },
+      {
+        "id": "markets",
+        "label": "Markets",
+        "icon": "store",
+        "enabled": true,
+        "target": {
+          "type": "collection",
+          "categories": [
+            "Markets",
+            "Markets & fairs"
+          ]
+        }
+      },
+      {
+        "id": "toy-drop-offs",
+        "label": "Toy drop-offs",
+        "icon": "gift",
+        "enabled": false,
+        "target": {
+          "type": "section",
+          "id": "toy-drop-offs"
+        }
+      },
+      {
+        "id": "toy-drive-events",
+        "label": "Toy-drive events",
+        "icon": "calendar",
+        "enabled": false,
+        "target": {
+          "type": "section",
+          "id": "toy-drive-events"
+        }
+      },
+      {
+        "id": "halloween-events",
+        "label": "Trunk-or-Treats",
+        "icon": "ghost",
+        "enabled": false,
+        "target": {
+          "type": "section",
+          "id": "halloween-events"
+        }
+      },
+      {
+        "id": "mcswain-visit",
+        "label": "Visit the McSwain light show",
+        "icon": "map",
+        "enabled": true,
+        "surface": "web",
+        "startsAt": "2026-11-27T00:00:00-08:00",
+        "endsAt": "2027-01-02T00:00:00-08:00",
+        "target": {
+          "type": "url",
+          "href": "/toydrive/#visit"
+        }
+      }
+    ]
+  },
   "posts": [
     {
       "id": "moes-wonderland-gamechangers-demo-2026-12-12",

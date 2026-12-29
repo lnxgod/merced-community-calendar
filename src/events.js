@@ -75,8 +75,9 @@ export function selectVisibleEvents(events, { now = new Date(), month = null, se
 }
 
 export function selectFeaturedEvent(feed, upcomingEvents, { now = new Date(), placement = 'events' } = {}) {
-  if (!Array.isArray(feed?.posts)) return null;
+  if (!Array.isArray(feed?.posts) || feed.discover?.featuredEnabled === false) return null;
   for (const post of feed.posts) {
+    if (post?.enabled !== undefined && post.enabled !== true) continue;
     if (post?.target?.type !== 'event' || typeof post.title !== 'string' || !post.title.trim()
       || !Array.isArray(post.placements) || !post.placements.includes(placement)) continue;
     const starts = post.startsAt == null ? -Infinity : Date.parse(post.startsAt);

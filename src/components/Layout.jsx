@@ -4,14 +4,14 @@ import '../holiday-links.css';
 const organizationLogo = `${import.meta.env.BASE_URL}assets/gamechangers-ai-logo.png`;
 const googlePlayUrl = 'https://play.google.com/store/apps/details?id=org.gamechangersai.aroundtown';
 const appStoreUrl = 'https://apps.apple.com/us/app/around-town-central-valley/id6832053925';
-export function Header({ onAbout, onSubscribe }) {
+export function Header({ onAbout, onSubscribe, subtitle }) {
   return <header className="site-header">
     <div className="brand-lockup">
       <a className="organization-logo" href="https://gamechangersai.org/" aria-label="GameChangers AI home"><img src={organizationLogo} alt="GameChangers AI logo" width="88" height="88" /></a>
       <div className="brand-copy">
         <a href="#" className="brand" aria-label="Around Town home"><strong>Around Town</strong></a>
         <a className="brand-credit" href="https://gamechangersai.org/"><span>by</span> <strong>GameChangers AI</strong></a>
-        <p className="brand-communities">Merced · Atwater · McSwain</p>
+        <p className="brand-communities">{subtitle}</p>
       </div>
     </div>
     <nav aria-label="Main navigation"><a href="#events">Events</a><button onClick={onAbout}>About</button><ThemeToggle /><button className="nav-subscribe" onClick={onSubscribe}>Subscribe</button></nav>
@@ -32,9 +32,11 @@ export function Hero() {
     <img src={`${import.meta.env.BASE_URL}assets/valley-dark.png`} alt="" className="valley-illustration valley-dark" />
   </section>;
 }
-export function HouseVisitLink() {
-  return <nav className="holiday-links" aria-label="McSwain holiday light show">
-    <a href="/toydrive/#visit">Visit the McSwain light show<Icon name="right" size={18} /></a>
+export function FeaturedLinks({ shortcuts }) {
+  const links = shortcuts.filter(item => item.target.type === 'url');
+  if (!links.length) return null;
+  return <nav className="holiday-links" aria-label="Featured links">
+    {links.map(item => <a key={item.id} href={item.target.href}>{item.label}<Icon name="right" size={18} /></a>)}
   </nav>;
 }
 export function SubscribeBand({ onSubscribe }) {

@@ -1,12 +1,12 @@
 # Toy drives: events and a separate drop-off directory
 
-The website and both Around Town mobile apps use the same public `events.json` catalog. The website now has **Toy drop-offs** and **Toy-drive events** buttons. A first app release is needed for this feature; after that, publishing changes to the catalog updates the website and the apps without another app release.
+The website and Around Town 1.1.0 use the [Discover switches](featured-posts.md) in `public/featured-posts.json` and verified public records in `events.json`. Reuse the existing buttons next season. Confirm a new collection and publish current records before enabling each switch. Turn them off independently when the season ends.
 
 ## Drop-off locations are not calendar events
 
 Maintain the optional top-level `dropOffLocations` array in `public/events.json`. It is a directory, not a set of daily occurrences. Locations appear only after choosing **Toy drop-offs**. They are excluded from the ordinary event list, calendar grid, ICS subscription feed and Google event reconciliation. Do not generate daily events, all-day spans or recurrence rules for a collection box.
 
-The GameChangers AI Christmas Light Show drop-off (`game-changers-ai-holiday-show-toy-drop-off`) lists the owner-approved McSwain street address and November 27 through Sunday evening, December 13, 2026. Cash and PayPal donations run through December 18. The lights run through January 1, 2027. The [combined toy drive and lights page](https://community.gamechangersai.org/toydrive/) gives directions and the 103.5 FM frequency.
+The 2026 collection has ended. Keep the directory empty until new, verified locations are available. The [McSwain lights page](https://community.gamechangersai.org/toydrive/) retains the separate show information through January 1, 2027.
 
 Each directory record supports:
 
@@ -22,15 +22,13 @@ Each directory record supports:
 
 The directory uses community and search filters only. Event categories, month/day controls and the calendar grid are hidden while it is selected. The website links accepting locations to Google Maps. It also links upcoming locations when the feed includes a numbered street address. The feed remains the source for address corrections. [Open the toy drop-off directory](https://community.gamechangersai.org/?view=toy-drop-offs#events).
 
-The holiday show's **Organizer details** action in the app opens the record's `sourceUrl`. Use the combined page at `https://community.gamechangersai.org/toydrive/` with a `vote` query value and the `#request=<visitor invitation>` fragment. The query value lets the page recover the invitation from the matching public record if the browser drops the fragment. The public web directory links to the plain combined page and shows instructions for opening the picker from the app. The catalog and its visitor link are shareable. Use only the show’s visitor invitation here.
+During the 2026 show, retain the featured post with ID `gamechangers-ai-christmas-light-show-2026` and its full URL. The song picker recovers the visitor invitation from that post if the browser drops the fragment. The website's visit link and the app's vote action each expire at midnight Pacific on January 2, 2027. Neither requires a collection location.
 
-The 2026 **Vote for a light show song** featured post opens the same organizer link from **Toy drop-offs** in the app through January 1, including after the collection listing disappears on December 14. Retain the directory record in the catalog through January 1 so the picker can recover a dropped fragment. If the visitor invitation changes during the season, update both the directory link and the featured post together.
-
-The 2026 Cops & Fire for Kids locations use the title prefix “Cops, Fire, and Kids” and share the organizer's public flyer through `sourceUrl`. The website labels the link **View flyer** and the app exposes it under **Organizer details**. Those locations stay visible through November 30 in Pacific time and then expire from the directory.
+For reference, the 2026 Cops & Fire for Kids locations used the title prefix “Cops, Fire, and Kids” and shared the organizer's public flyer through `sourceUrl`. These locations expired after November 30. Reconfirm the organizer's list and dates before a future campaign.
 
 ## Scheduled events
 
-Shows, toy-drive fundraisers and toy distributions stay in the normal `events` array with their actual date/time, source links and restrictions. They also appear under **Toy-drive events**. The optional event field `toyDriveType: "event"` gives an explicit classification. Existing clear toy-drive/Toys for Tots wording works without retagging records; plain toy workshops or conventions do not match.
+Shows, toy-drive fundraisers and toy distributions stay in the normal `events` array with their actual date/time, source links and restrictions. They also appear under **Toy-drive events** when its button is available. The optional event field `toyDriveType: "event"` gives an explicit classification. Existing clear toy-drive/Toys for Tots wording works without retagging records; plain toy workshops or conventions do not match.
 
 The legacy `toyDriveType: "drop-off"` event classification remains accepted for compatibility, but those records are hidden from ordinary website/app event views. New collection locations belong in `dropOffLocations`, not `events`. No existing live collection-site event records required migration in this change.
 
@@ -40,7 +38,7 @@ Every editor/updater must preserve `dropOffLocations` while updating `events`; n
 
 The Android/iPhone apps refresh the feed on launch, manual refresh and foreground/reconnection after five minutes. They retain a validated offline copy; the bundled snapshot is a fallback. When testing an unpublished candidate, use the local candidate feed/cache or bundled snapshot. The live feed includes only published directory entries.
 
-The owner authorized merging both repositories into `main`. Pushing this website's `main` branch triggers GitHub Pages; verify that deployment and the live feed before releasing the app feature. The paired mobile source release is 1.0.1 (Android build 5, iOS build 4); the owner will build, sign and submit it to the stores from the other laptop. Subsequent address, hour, status and event changes require only a catalog publication.
+Pushing this website's `main` branch triggers GitHub Pages. Verify the deployment and live settings before releasing the app feature. The mobile store release is separate. Address, hour, status and event changes use the catalog workflow. Seasonal button changes use the Discover settings workflow.
 
 ## Local validation — November 17, 2026
 

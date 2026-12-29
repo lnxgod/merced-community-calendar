@@ -1,14 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Header, Hero, HouseVisitLink, Footer, SubscribeBand } from './components/Layout.jsx';
+import { Header, Hero, FeaturedLinks, Footer, SubscribeBand } from './components/Layout.jsx';
 import Filters from './components/Filters.jsx';
 import Icon from './components/Icon.jsx';
 import EventList from './components/EventList.jsx';
 import DropOffLocations from './components/DropOffLocations.jsx';
 import { selectDropOffLocations, validDropOffLocation } from './drop-offs.js';
 import MiniCalendar from './components/MiniCalendar.jsx';
-import { AboutDialog, EventDialog, SubscribeDialog } from './components/Dialogs.jsx';
+import { AboutDialog, Dialog, EventDialog, SubscribeDialog } from './components/Dialogs.jsx';
 import { localToday, stepMonth } from './dates.js';
 import { communityOptions, eventMonths, filterEvents, selectFeaturedEvent, selectVisibleEvents, validEvent } from './events.js';
+import { calendarHome, initialSelection } from './discover.js';
 import { withEventImages } from './images.js';
 
 const DEFAULT_CONFIG = { published: false, icsUrl: 'https://community.gamechangersai.org/community.ics' };
@@ -29,16 +30,13 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [city, setCity] = useState('all');
   const [category, setCategory] = useState('all');
-  const [halloweenOnly, setHalloweenOnly] = useState(false);
-  const [lightShowsOnly, setLightShowsOnly] = useState(false);
-  const [toyDrive, setToyDrive] = useState(() =>
-    new URLSearchParams(window.location.search).get('view') === 'toy-drop-offs' ? 'drop-offs' : 'all'
-  );
+  const [initial] = useState(() => initialSelection(window.location.search));
+  const [shortcutId, setShortcutId] = useState(initial.shortcutId);
   const [now, setNow] = useState(() => new Date());
   const [browsingMonth, setBrowsingMonth] = useState(null);
   const [chosenDate, setSelectedDate] = useState(null);
   const [sort, setSort] = useState('asc');
-  const [dialog, setDialog] = useState(null);
+  const [dialog, setDialog] = useState(initial.dialog);
   const today = localToday(now);
   const currentMonth = today.slice(0, 7);
   const activeMonth = browsingMonth && browsingMonth >= currentMonth ? browsingMonth : null;
@@ -84,7 +82,7 @@ export default function App() {
       }), read('event-images.json').then(manifest => {
         if (!abort.signal.aborted) setImageManifest(manifest);
       }), read('featured-posts.json').then(feed => {
-        if (!abort.signal.aborted) setFeaturedFeed(feed);
+        if (!abort.signal.aborted && Array.isArray(feed?.posts)) setFeaturedFeed(feed);
       })]);
       refreshing = false;
     }
@@ -118,13 +116,23 @@ export default function App() {
     return [...values].sort();
   }, [data.events, month, currentMonth]);
   const illustratedEvents = useMemo(() => withEventImages(data.events, imageManifest), [data.events, imageManifest]);
-  const matchingEvents = useMemo(() => filterEvents(illustratedEvents, { city, category, query, halloweenOnly, lightShowsOnly, toyDrive }), [illustratedEvents, city, category, query, halloweenOnly, lightShowsOnly, toyDrive]);
+  const home = useMemo(() => calendarHome(featuredFeed, illustratedEvents, data.dropOffLocations, now),
+    [featuredFeed, illustratedEvents, data.dropOffLocations, now]);
+  const active = home.shortcuts.find(item => item.id === shortcutId && !['url', 'event'].includes(item.target.type));
+  const section = active?.target.type === 'section' ? active.target.id : 'events';
+  const toyDrive = section === 'toy-drop-offs' || active?.target.type === 'drop-off' ? 'drop-offs'
+    : section === 'toy-drive-events' ? 'events' : 'all';
+  useEffect(() => {
+    if (status === 'ready' && featuredFeed && shortcutId && !active) setShortcutId('');
+  }, [status, featuredFeed, shortcutId, active]);
+  const matchingEvents = useMemo(() => filterEvents(active?.matches || home.current, { city, category, query }),
+    [active, home.current, city, category, query]);
   const upcomingMatches = useMemo(() => selectVisibleEvents(matchingEvents, { now }), [matchingEvents, now]);
   const visibleEvents = useMemo(() => selectVisibleEvents(upcomingMatches, { now, month: activeMonth, selectedDate, sort }), [upcomingMatches, now, activeMonth, selectedDate, sort]);
-  const selectedEvent = dialog?.type === 'event' ? visibleEvents.find(event => event.id === dialog.id) : null;
-  const featuredPlacement = toyDrive === 'events' ? 'toy-drive-events' : halloweenOnly ? 'halloween-events' : 'events';
-  const featured = status === 'ready' && upcoming && toyDrive !== 'drop-offs'
-    ? selectFeaturedEvent(featuredFeed, visibleEvents, { now, placement: featuredPlacement })
+  const selectedEvent = dialog?.type === 'event' ? home.current.find(event => event.id === dialog.id) : null;
+  const missingSharedEvent = dialog?.shared && status === 'ready' && !selectedEvent;
+  const featured = status === 'ready' && upcoming && toyDrive !== 'drop-offs' && home.config.featuredEnabled
+    ? selectFeaturedEvent(featuredFeed, visibleEvents, { now, placement: section })
     : null;
   function showUpcoming() { setBrowsingMonth(null); setSelectedDate(null); setSort('asc'); }
   function setMonth(value) {
@@ -132,16 +140,34 @@ export default function App() {
     else if (value >= currentMonth) { setBrowsingMonth(value); setSelectedDate(null); }
   }
   function selectDate(value) { if (value && value < today) return; setBrowsingMonth(month); setSelectedDate(value); }
-  function resetFilters() { setQuery(''); setCity('all'); setCategory('all'); setHalloweenOnly(false); setLightShowsOnly(false); setToyDrive('all'); showUpcoming(); }
-  function toggleToyDrive(value) { setToyDrive(old => old === value ? 'all' : value); setHalloweenOnly(false); setLightShowsOnly(false); }
-  function toggleHalloween() { setHalloweenOnly(old => !old); setLightShowsOnly(false); setToyDrive('all'); }
-  function toggleLightShows() { setLightShowsOnly(old => !old); setHalloweenOnly(false); setToyDrive('all'); }
-  const dropOffLocations = useMemo(() => selectDropOffLocations(data.dropOffLocations, { query, city, now }), [data.dropOffLocations, query, city, now]);
+  function resetFilters() { setQuery(''); setCity('all'); setCategory('all'); setShortcutId(''); showUpcoming(); }
+  function onShortcut(item) {
+    if (item.target.type === 'event') return onSelectEvent(item.record);
+    if (item.target.type === 'drop-off') { setQuery(''); setCity('all'); }
+    setShortcutId(old => old === item.id ? '' : item.id);
+  }
+  const dropOffLocations = useMemo(() => selectDropOffLocations(
+    active?.target.type === 'drop-off' ? [active.record] : data.dropOffLocations, { query, city, now }),
+  [active, data.dropOffLocations, query, city, now]);
   const onAbout = () => setDialog({ type: 'about' });
   const onSubscribe = () => setDialog({ type: 'subscribe' });
   const onSelectEvent = event => setDialog({ type: 'event', id: event.id });
-  const onClose = () => setDialog(null);
-  return <><a href="#events" className="skip-link">Skip to events</a><div className="site-shell"><Header onAbout={onAbout} onSubscribe={onSubscribe} /><main><Hero /><div className="calendar-content" id="events">
+  const onClose = () => {
+    setDialog(null);
+    if (dialog?.shared) {
+      const url = new URL(window.location.href);
+      url.searchParams.delete('event');
+      window.history.replaceState(window.history.state, '', url);
+    }
+  };
+  return <><a href="#events" className="skip-link">Skip to events</a><div className="site-shell"><Header onAbout={onAbout} onSubscribe={onSubscribe} subtitle={home.config.subtitle} /><main><Hero /><div className="calendar-content" id="events">
+    {missingSharedEvent && <Dialog title="Event no longer listed" onClose={onClose}>
+      <p>This event has ended or is no longer on the public calendar.</p>
+      <button className="button" onClick={() => {
+        onClose(); resetFilters();
+        document.getElementById('events')?.scrollIntoView({ block: 'start' });
+      }}>Browse current events</button>
+    </Dialog>}
     {featured ? <section className="featured-event" aria-labelledby="featured-event-title">
       <div>
         <p className="featured-event-label">Featured event</p>
@@ -153,6 +179,6 @@ export default function App() {
         <Icon name="right" size={18} />
       </button>
     </section> : null}
-    <HouseVisitLink />
-    <Filters query={query} setQuery={setQuery} city={city} setCity={setCity} cities={cities} category={category} setCategory={setCategory} month={upcoming ? 'upcoming' : month} setMonth={setMonth} months={months} categories={categories} halloweenOnly={halloweenOnly} setHalloweenOnly={setHalloweenOnly} toggleHalloween={toggleHalloween} lightShowsOnly={lightShowsOnly} toggleLightShows={toggleLightShows} toyDrive={toyDrive} toggleToyDrive={toggleToyDrive} onReset={resetFilters} /><div className="calendar-layout">{toyDrive === 'drop-offs' ? <DropOffLocations locations={dropOffLocations} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /> : <><details className="mobile-date-picker"><summary><Icon name="calendar" size={18} />Choose a date<Icon name="down" size={16} /></summary><MiniCalendar month={month} setMonth={setMonth} events={upcomingMatches} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /></details><EventList toyDrive={toyDrive} events={visibleEvents} month={month} today={today} upcoming={upcoming} showUpcoming={showUpcoming} selectedDate={selectedDate} clearDate={() => setSelectedDate(null)} sort={sort} setSort={setSort} onSelect={onSelectEvent} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /><aside className="calendar-rail"><MiniCalendar month={month} setMonth={setMonth} events={upcomingMatches} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /><SubscribeBand onSubscribe={onSubscribe} /></aside></>}</div></div></main><Footer onAbout={onAbout} onSubscribe={onSubscribe} /></div>{selectedEvent ? <EventDialog event={selectedEvent} onClose={onClose} /> : dialog?.type === 'about' ? <AboutDialog onClose={onClose} updatedAt={data.updatedAt} count={data.events.length} /> : dialog?.type === 'subscribe' ? <SubscribeDialog onClose={onClose} config={config} configStatus={configStatus} /> : null}</>;
+    <FeaturedLinks shortcuts={home.shortcuts} />
+    <Filters query={query} setQuery={setQuery} city={city} setCity={setCity} cities={cities} category={category} setCategory={setCategory} month={upcoming ? 'upcoming' : month} setMonth={setMonth} months={months} categories={categories} shortcuts={home.shortcuts} active={active} onShortcut={onShortcut} toyDrive={toyDrive} onReset={resetFilters} /><div className="calendar-layout">{toyDrive === 'drop-offs' ? <DropOffLocations locations={dropOffLocations} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /> : <><details className="mobile-date-picker"><summary><Icon name="calendar" size={18} />Choose a date<Icon name="down" size={16} /></summary><MiniCalendar month={month} setMonth={setMonth} events={upcomingMatches} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /></details><EventList toyDrive={toyDrive} events={visibleEvents} month={month} today={today} upcoming={upcoming} showUpcoming={showUpcoming} selectedDate={selectedDate} clearDate={() => setSelectedDate(null)} sort={sort} setSort={setSort} onSelect={onSelectEvent} status={status} onRetry={() => setRetry(value => value + 1)} onReset={resetFilters} /><aside className="calendar-rail"><MiniCalendar month={month} setMonth={setMonth} events={upcomingMatches} selectedDate={selectedDate} setSelectedDate={selectDate} today={today} /><SubscribeBand onSubscribe={onSubscribe} /></aside></>}</div></div></main><Footer onAbout={onAbout} onSubscribe={onSubscribe} /></div>{selectedEvent ? <EventDialog event={selectedEvent} onClose={onClose} /> : dialog?.type === 'about' ? <AboutDialog onClose={onClose} updatedAt={data.updatedAt} count={data.events.length} /> : dialog?.type === 'subscribe' ? <SubscribeDialog onClose={onClose} config={config} configStatus={configStatus} /> : null}</>;
 }

@@ -13,6 +13,7 @@ This guide records the process, not a frozen snapshot of what is currently publi
 | `public/sources.json` | Organizer URLs and research scope |
 | `public/calendar-config.json` | Exact authorized Google calendar, subscription and embed links |
 | `public/community.ics` | Generated subscription feed with stable UIDs |
+| `public/featured-posts.json` | [Discover settings, scheduled highlights and seasonal buttons](featured-posts.md). Preserve when updating the catalog. |
 | `public/event-images.json` | Optional public artwork manifest; preserve during text edits |
 | `scripts/build_calendar.py` | Catalog validation and feed generation |
 | `.github/workflows/pages.yml` | Test, build and publish `dist` after a push to `main` |
@@ -44,6 +45,8 @@ The existing daily maintenance task performs research and Google reconciliation.
 - The schema supports date-only events with `allDay: true`, null `startTime`/`endTime`, and optional inclusive `endDate` (the last included date). Use only verified spans; date-only calendar blocks do not imply 24-hour access, so state published or unknown visitor hours in `timeNote`. Preserve existing null-start time-TBD placeholders unless the organizer confirms a date-only event. The website covers every included date; ICS and Google must use a date-valued exclusive end one day after `endDate` (or `date` for one-day events). Timed overnight spans and recurrence rules remain unsupported; hold events that cannot be represented accurately. Read the current code before changing these assumptions.
 - Preserve branding, dark default/light option, source links and public subscription/download access during maintenance.
 - Preserve the catalog's optional `dropOffLocations` directory when updating or pruning `events`. Follow [toy-drive guidance](toy-drives.md): locations have their own stable IDs and optional collection-window metadata, but are not calendar occurrences. Do not create recurring/daily events, ICS entries or Google events for them. The owner's Holiday Show listing can show the confirmed neighborhood until the owner authorizes a street address. Scheduled shows/fundraisers/distributions remain ordinary `events`.
+
+For a change limited to Discover settings, leave event records, timestamps, IDs and Google mappings alone. Test the controls with the current catalog, verify the Pages build, and check the live settings and calendar separately. A hidden button leaves verified events in the general calendar. At a season boundary check the time window, switch, target and actual listings before reusing a button. Never restore a closed collection to make its button appear.
 
 ## Reconcile Google and the public catalog
 

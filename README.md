@@ -6,9 +6,9 @@ Website: https://community.gamechangersai.org
 
 Daily upkeep and recovery: [maintenance guide](docs/maintenance.md). New maintainers and automated tasks should read [AGENTS.md](AGENTS.md) before updating or synchronizing the calendar.
 
-For website and app highlights, see [Featured posts](docs/featured-posts.md).
+Use [Discover settings and featured posts](docs/featured-posts.md) to schedule, edit or hide website and app shortcuts without a store release on compatible apps. Event links use `?event=` and the URL-encoded public event ID.
 
-Toy drives: [shared feed and drop-off directory](docs/toy-drives.md). The **Toy drop-offs** button opens a separate location directory, including the McSwain GameChangers AI Holiday Lights Show drop-off. Locations do not repeat as calendar events; **Toy-drive events** filters scheduled shows, fundraisers and distributions.
+[Toy drive maintenance](docs/toy-drives.md) covers the two independent switches. **Toy drop-offs** opens a directory of verified collection locations. **Toy-drive events** filters scheduled shows, fundraisers and distributions. Both controls require current listings and an enabled switch.
 
 ## Run locally
 
