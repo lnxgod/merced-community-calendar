@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { publishedSettings } from '../scripts/publish-discover.mjs';
 import { validatePresentation } from '../src/discover-config.js';
 import { calendarHome, initialSelection } from '../src/discover.js';
 import { selectFeaturedEvent } from '../src/events.js';
@@ -69,4 +70,26 @@ test('bad publishing data fails validation before deployment', () => {
     [{ ...item, endsAt: '2027-10-31' }], [button('x', { type: 'url', href: 'javascript:bad()' })]]) {
     assert.throws(() => validatePresentation(feed(shortcuts)), /Invalid Discover/);
   }
+});
+
+test('the built feed hides disabled cards from earlier apps without changing the source', () => {
+  const post = { id: 'new', title: 'Festival', placements: ['events'], target: { type: 'url', href: '/festival/' } };
+  const disabled = { ...post, id: 'off', enabled: false };
+  const scheduled = { ...post, id: 'later', startsAt: '2027-10-31T11:30:00-07:00' };
+  const source = { ...feed([]), posts: [disabled, post, scheduled] };
+  const before = structuredClone(source);
+  assert.deepEqual(publishedSettings(source).posts, [post, scheduled]);
+  assert.deepEqual(source, before);
+  source.discover.featuredEnabled = false;
+  assert.deepEqual(publishedSettings(source).posts, []);
+  assert.deepEqual(publishedSettings({ posts: [post] }), { posts: [post] });
+});
+
+test('switching off the show removes every card placement while preserving the song picker lookup', () => {
+  const id = 'gamechangers-ai-christmas-light-show-2026';
+  const target = { type: 'url', href: '/roadtree/?vote=example#example' };
+  const source = { ...feed([]), posts: [{ id, title: 'Lights', target, placements: ['events'], enabled: false }] };
+  const result = publishedSettings(source);
+  assert.deepEqual(result.posts, [{ id, target, enabled: false, placements: [] }]);
+  assert.equal(selectFeaturedEvent(result, events, { now }), null);
 });

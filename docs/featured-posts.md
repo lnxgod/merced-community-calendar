@@ -27,6 +27,8 @@ Only eligible records count. Lists with zero current matches and buttons pointin
 
 ## Featured posts
 
+Always edit the repository copy of `public/featured-posts.json`. The production build omits disabled cards from `dist/featured-posts.json` so earlier apps that ignore switches cannot show them. A disabled 2026 song vote keeps only the ID and destination with no placements for the visitor link recovery. Source settings stay intact for reuse. Treat all source content as public, including disabled entries.
+
 Edit [public/featured-posts.json](../public/featured-posts.json) and publish it through the existing website workflow. Apps with featured-post support check this file when they refresh. An empty `posts` array keeps every slot empty. The first active, valid post in each placement gets the slot.
 
 The website shows the first active event-target post above the calendar filters for the selected upcoming events view. The featured event must match the current filters and still be available in the catalog. The card opens the existing event details.
