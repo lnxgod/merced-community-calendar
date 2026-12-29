@@ -3,7 +3,7 @@ const requestAccessHelp = document.getElementById('request-access-help');
 const invitePattern = /^[A-Za-z0-9_-]{43}$/;
 const entryPattern = /^[a-f0-9]{32}$/;
 const appInvitePrefix = '#request=';
-const holidayDropOffId = 'game-changers-ai-holiday-show-toy-drop-off';
+const featuredShowId = 'gamechangers-ai-christmas-light-show-2026';
 const visitorPattern = /^[a-f0-9]{32}$/;
 const visitorKey = 'around-town-roadtree-visitor';
 const cooldownKey = 'around-town-roadtree-cooldown-v3';
@@ -47,13 +47,13 @@ function saveInvite(invite) {
   }
 }
 
-async function inviteFromDropOff(entry) {
-  const response = await fetch('/events.json', {
+async function inviteFromFeaturedShow(entry) {
+  const response = await fetch('/featured-posts.json', {
     cache: 'no-cache', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout?.(6000),
   });
-  if (!response.ok) throw new Error('Toy drop-off details are unavailable');
+  if (!response.ok) throw new Error('Featured show details are unavailable');
   const feed = await response.json();
-  const source = feed.dropOffLocations?.find(location => location.id === holidayDropOffId)?.sourceUrl;
+  const source = feed.posts?.find(post => post.id === featuredShowId && post.target?.type === 'url')?.target.href;
   if (!source) return '';
   const link = new URL(source);
   if (link.origin !== location.origin || link.pathname !== location.pathname ||
@@ -228,7 +228,7 @@ async function openPicker() {
   if (fromApp) document.getElementById('main').prepend(requestSection);
   if (!invitePattern.test(invite) && entryPattern.test(entry ?? '')) {
     status.textContent = 'Opening song voting…';
-    try { invite = await inviteFromDropOff(entry); } catch {
+    try { invite = await inviteFromFeaturedShow(entry); } catch {
       status.textContent = 'Couldn’t load songs for voting. Refresh to try again.';
       return;
     }

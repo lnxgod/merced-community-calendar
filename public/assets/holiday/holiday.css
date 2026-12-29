@@ -121,19 +121,9 @@ h3 { font-size: clamp(1.22rem, 2.4vw, 1.6rem); letter-spacing: -.025em; line-hei
 .two-up .button, .two-up .text-link { margin-top: .75rem; }
 .text-link { display: inline-block; color: var(--accent); font-weight: 600; }
 .text-link:hover { color: var(--ink); }
-.section .dropoff { font-weight: 600; color: var(--ink); }
 #show-address { margin-top: .6rem; font-size: 1.2rem; font-style: normal; line-height: 1.4; }
-#visit, #show-address, #request, #donate { scroll-margin-top: 1rem; }
+#visit, #show-address, #request { scroll-margin-top: 1rem; }
 .two-up .text-link + h3, #visit p + h3 { margin-top: 1.5rem; }
-.donation-tracker { margin-top: 1rem; padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: .65rem; }
-.donation-tracker h4 { margin: 0; font-size: 1rem; }
-.donation-counts { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin: 0; }
-.donation-counts dt { font-weight: 700; }
-.section .donation-tracker .donation-total { margin: .25rem 0; color: var(--gold); font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 700; line-height: 1.2; }
-.donation-tracker p { font-size: .94rem; }
-.donor-gifts { margin: .8rem 0 0; }
-.donor-gifts div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .4rem; border-top: 1px solid var(--line); }
-.donor-gifts dd { margin: 0; color: var(--gold); font-weight: 700; font-variant-numeric: tabular-nums; }
 .collection-flyer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 17rem); align-items: start; gap: 1rem 2.6rem; margin-top: 1.65rem; padding-top: 1.5rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
 .collection-flyer figure { max-width: 17rem; }
 .collection-flyer img { width: 100%; height: auto; border-radius: .55rem; }
@@ -153,8 +143,6 @@ h3 { font-size: clamp(1.22rem, 2.4vw, 1.6rem); letter-spacing: -.025em; line-hei
 .collection-grid article { border-top: 1px solid var(--line); padding-top: 1.15rem; }
 .collection-grid figure { margin-top: .85rem; }
 .collection-grid img { width: 100%; height: clamp(12rem, 21vw, 17rem); object-fit: contain; border-radius: .65rem; background: #0e1e18; }
-.collection-grid .collection-value { margin-top: 1rem; font-size: 1.1rem; }
-.collection-value strong { display: block; font-size: clamp(1.5rem, 2.45vw, 2rem); letter-spacing: -.035em; line-height: 1.2; }
 .drive-memories { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .drive-memories img { width: 100%; height: auto; border-radius: .65rem; }
 .drive-memories figcaption { margin-top: .5rem; color: var(--muted); }

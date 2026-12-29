@@ -1442,56 +1442,5 @@
       "id": "nineteen-minutes-later-2026-10-30"
     }
   ],
-  "dropOffLocations": [
-    {
-      "id": "game-changers-ai-holiday-show-toy-drop-off",
-      "title": "GameChangers AI Christmas Light Show",
-      "location": "4874 W State Highway 140, Atwater, CA 95301",
-      "status": "closed",
-      "city": "McSwain",
-      "description": "The Hatzer family is collecting toys for Cops & Fire for Kids. Cash and PayPal donations are welcome through December 18. Free lights nightly from dusk to midnight through January 1. Tune to 103.5 FM. / La familia Hatzer reúne juguetes para Cops & Fire for Kids. Aceptamos donaciones en efectivo y por PayPal hasta el 18 de diciembre. Disfruta gratis de las luces desde el anochecer hasta la medianoche, hasta el 1 de enero. Sintoniza 103.5 FM.",
-      "sourceName": "GameChangers AI",
-      "sourceUrl": "https://community.gamechangersai.org/toydrive/?vote=f486c212bb86c1adb98ee9c7cead53b9#request=V29NbtfcsYDTTqK-rBvWdyKprAdXiNKuRmWtydoGVGY",
-      "timeNote": "Bring a new, unwrapped toy by Sunday evening, December 13. Look for the chest just to the right of the big lighted tree. / Trae un juguete nuevo y sin envolver hasta la noche del domingo 13 de diciembre. Busca el baúl a la derecha del árbol grande iluminado.",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-13"
-    },
-    {
-      "id": "salvation-army-angel-tree-merced-2026-11-17",
-      "location": "Marketplace at Merced, 851 W. Olive Avenue, Merced, CA 95348",
-      "city": "Merced",
-      "description": "Choose an Angel tag near the food court by At the Pier Arcade, then return new, unwrapped gifts with the original tag by December 12. Use the mall collection container or give gifts to an on-site security officer. The Salvation Army also accepts gifts at 1440 W. 12th Street, Merced.",
-      "sourceName": "Marketplace at Merced / Salvation Army",
-      "sourceUrl": "https://www.marketplaceatmerced.com/events/salvation-army-angel-tree-program/",
-      "title": "Salvation Army Angel Tree — Marketplace Toy Drop-Off",
-      "status": "closed",
-      "startDate": "2026-11-17",
-      "endDate": "2026-12-12",
-      "timeNote": "Collection during mall opening hours, not around the clock. Regular hours: Monday–Saturday 10 a.m.–8 p.m.; Sunday 11 a.m.–6 p.m. Confirm holiday hours before visiting."
-    },
-    {
-      "id": "merced-chevrolet-toy-drive-deadline-2026-12-12",
-      "location": "Merced Chevrolet, 1485 W. 15th Street, Merced, CA 95340",
-      "city": "Merced",
-      "description": "Merced Chevrolet is collecting unwrapped toys now through December 12 for Operation Christmas Star, supporting children in Merced County. Bring toy donations to the dealership.",
-      "sourceName": "Merced Chevrolet",
-      "sourceUrl": "https://www.chevroletofmerced.com/offerdetails-New-Merced-California-Christmas-Star-Annual-Toy-Drive-1984356",
-      "title": "Christmas Star Toy Drive — Merced Chevrolet Toy Drop-Off",
-      "status": "closed",
-      "endDate": "2026-12-12",
-      "timeNote": "This date marks the collection deadline. Donate during dealership opening hours; confirm donation-desk and holiday availability before visiting."
-    },
-    {
-      "id": "moes-sidekicks-atwater-cops-fire-toy-drop-off-2026",
-      "title": "Moe’s Sidekicks Atwater Toy Drop-off",
-      "location": "Moe’s Sidekicks, 1279 Broadway Avenue, Atwater, CA 95301",
-      "status": "closed",
-      "city": "Atwater",
-      "description": "Drop off new, unwrapped toys for Merced Police and Merced Fire Rescue’s Cops & Fire for Kids.",
-      "timeNote": "Early drop-offs are welcome when the studio is open. The official drop-off is during Christmas Wonderland on Saturday, December 12, from 1 to 4 p.m.",
-      "sourceName": "Moe’s Sidekicks Taekwondo",
-      "sourceUrl": "https://moessidekickstkd.com/#christmas-wonderland",
-      "endDate": "2026-12-12"
-    }
-  ]
+  "dropOffLocations": []
 }
