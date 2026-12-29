@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T07:59:55.520232-08:00",
+  "updatedAt": "2026-12-29T08:02:54.173825-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
       "url": "https://mercedatwaterflea.com/atwater-market",
-      "lastChecked": "2026-10-12"
+      "lastChecked": "2026-12-29"
     },
     {
       "name": "Merced County Library",
@@ -2289,7 +2289,7 @@
     {
       "name": "Merced College Community Education — community classes",
       "url": "https://www.campusce.net/merced/course/course.aspx?catId=16",
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-29"
     },
     {
       "name": "Leo’s Legacy — Breakfast with the Grinch",
@@ -2804,7 +2804,7 @@
     {
       "name": "Harvest Time — public distribution calendar",
       "url": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html",
-      "lastChecked": "2026-12-28"
+      "lastChecked": "2026-12-29"
     },
     {
       "name": "NK Designs & Gifts — organizer announcement and flyer",
@@ -3294,7 +3294,7 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-5",
-      "lastChecked": "2026-12-28"
+      "lastChecked": "2026-12-29"
     },
     {
       "name": "EarthWorks ClaySpace",
@@ -3855,6 +3855,36 @@
       "name": "Summit Church Merced",
       "url": "https://summitchurchmerced.churchcenter.com/registrations/events/4019807",
       "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Merced College",
+      "url": "https://www.mccd.edu/event/agtec-information-session/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Merced College",
+      "url": "https://www.mccd.edu/event/application-workshop/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Merced College",
+      "url": "https://www.mccd.edu/event/noncredit-offerings-workshop/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Merced College",
+      "url": "https://www.mccd.edu/event/financial-aid-workshop/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Merced College",
+      "url": "https://www.mccd.edu/event/career-technical-education-cte-workshop/",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Merced College",
+      "url": "https://www.mccd.edu/event/rising-scholars-information-session/",
+      "lastChecked": "2026-12-29"
     }
   ]
 }

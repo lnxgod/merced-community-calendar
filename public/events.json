@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:59:55.520232-08:00",
+  "updatedAt": "2026-12-29T08:02:54.173825-08:00",
   "events": [
     {
       "startTime": null,
@@ -88,49 +88,6 @@
       "sourceUrl": "https://www.mercedmuseum.org/"
     },
     {
-      "id": "harvest-time-perishable-food-pickup-2026-12-28",
-      "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
-      "date": "2026-12-28",
-      "startTime": null,
-      "endTime": null,
-      "city": "Merced",
-      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
-      "category": "Community services",
-      "description": "Walk-up perishable food pickup. Bring two grocery bags and be in line by 9 a.m. to be served.",
-      "cost": "No charge is listed on the organizer’s distribution calendar.",
-      "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
-      "sourceName": "Harvest Time — public distribution calendar",
-      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
-    },
-    {
-      "id": "winter-steam-camp-kids-discovery-station-2026-12-28",
-      "title": "Winter STEAM Camp — Kids Discovery Station (Session B)",
-      "date": "2026-12-28",
-      "startTime": "08:30",
-      "endTime": "15:30",
-      "city": "Merced",
-      "location": "Kids Discovery Station, 350 W Yosemite Avenue, Merced, CA 95348",
-      "category": "Library & learning",
-      "description": "Registration required for children in grades TK–5. Session B runs December 28–30, 2026, with drop-off at 8:30 a.m. and pickup at 3:30 p.m. each day. STEAM experiments, creative projects, games and educational activities. Water, snacks and lunch are provided.",
-      "cost": "The museum lists registration as closed and ticket sales have ended for both sessions. The published three-day rate was $125 for members and $150 for non-members, with a separate free registration option for MCSD students.",
-      "sourceName": "Kids Discovery Station",
-      "sourceUrl": "https://www.kidsdiscoverystation.org/event-details/kids-winter-camp-2026"
-    },
-    {
-      "id": "earthworks-claycamp-holiday-break-day-4-2026-12-28",
-      "title": "Holiday Break ClayCamp — Day 4 — EarthWorks ClaySpace",
-      "date": "2026-12-28",
-      "startTime": "09:00",
-      "endTime": "15:00",
-      "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main St, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Campers ages 5–11 make ceramics and mixed-media art. The half-day session ends at noon. Bring nut-free snacks and a water bottle, plus lunch for the full day. Closed-toe shoes are required and long hair must be tied back.",
-      "cost": "Registration is closed. Published prices were $60 for a half day and $85 for the full day.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-4"
-    },
-    {
       "id": "winter-steam-camp-kids-discovery-station-2026-12-29",
       "title": "Winter STEAM Camp — Kids Discovery Station (Session B)",
       "date": "2026-12-29",
@@ -154,7 +111,7 @@
       "location": "EarthWorks ClaySpace, 355 W Main St, Merced, CA 95340",
       "category": "Arts & performances",
       "description": "Campers ages 5–11 make ceramics and mixed-media art. The half-day session ends at noon. Bring nut-free snacks and a water bottle, plus lunch for the full day. Closed-toe shoes are required and long hair must be tied back.",
-      "cost": "Only half-day tickets are still on sale ($60, 9 a.m.–noon). The full-day ticket sale has ended. The studio lists December 28 at 9 p.m. as the half-day sales deadline.",
+      "cost": "Registration is closed for both sessions. Published prices were $60 for the half day and $85 for the full day.",
       "sourceName": "EarthWorks ClaySpace",
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/claycamp-holiday-break-day-5"
     },
@@ -434,6 +391,20 @@
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
     },
     {
+      "id": "south-merced-center-agtec-2027-01-05",
+      "title": "AgTEC Information Session",
+      "date": "2027-01-05",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "location": "Merced College South Merced Center, 640 T St, Merced, CA 95341",
+      "city": "Merced",
+      "category": "Library & learning",
+      "description": "Explore training in agricultural technology, including precision farming and food safety.",
+      "cost": "Free. No registration required.",
+      "sourceName": "Merced College",
+      "sourceUrl": "https://www.mccd.edu/event/agtec-information-session/"
+    },
+    {
       "id": "merced-college-design-your-destiny-2027-01-05",
       "title": "Design Your Destiny — Session 1 of 3",
       "date": "2027-01-05",
@@ -461,6 +432,20 @@
       "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
       "sourceName": "Harvest Time — public distribution calendar",
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "south-merced-center-application-2027-01-06",
+      "title": "College Application Workshop",
+      "date": "2027-01-06",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "location": "Merced College South Merced Center, 640 T St, Merced, CA 95341",
+      "city": "Merced",
+      "category": "Library & learning",
+      "description": "Get help completing the California Community Colleges application. First-time and returning applicants are welcome.",
+      "cost": "Free. Registration is available on the college event page.",
+      "sourceName": "Merced College",
+      "sourceUrl": "https://www.mccd.edu/event/application-workshop/"
     },
     {
       "id": "kids-discovery-science-engineering-biology-2027-01-06",
@@ -679,6 +664,20 @@
       "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
       "sourceName": "Harvest Time — public distribution calendar",
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "south-merced-center-noncredit-2027-01-13",
+      "title": "Noncredit Programs Workshop",
+      "date": "2027-01-13",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "location": "Merced College South Merced Center, 640 T St, Merced, CA 95341",
+      "city": "Merced",
+      "category": "Library & learning",
+      "description": "Learn about GED preparation, English as a second language and citizenship classes.",
+      "cost": "Free. Registration is available on the college event page.",
+      "sourceName": "Merced College",
+      "sourceUrl": "https://www.mccd.edu/event/noncredit-offerings-workshop/"
     },
     {
       "id": "kids-discovery-science-engineering-biology-2027-01-13",
@@ -1010,6 +1009,20 @@
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
     },
     {
+      "id": "south-merced-center-rising-scholars-2027-01-20",
+      "title": "Rising Scholars Information Session",
+      "date": "2027-01-20",
+      "startTime": "14:30",
+      "endTime": "15:30",
+      "location": "Merced College South Merced Center, 640 T St, Merced, CA 95341",
+      "city": "Merced",
+      "category": "Library & learning",
+      "description": "Learn about academic and career support for people impacted by the justice system. Community members are welcome.",
+      "cost": "Free. Registration is available on the college event page.",
+      "sourceName": "Merced College",
+      "sourceUrl": "https://www.mccd.edu/event/rising-scholars-information-session/"
+    },
+    {
       "id": "kids-discovery-science-engineering-biology-2027-01-20",
       "title": "Science and Engineering Academy — January Biology Series, Session 3",
       "date": "2027-01-20",
@@ -1065,6 +1078,20 @@
       "cost": "$45, including materials. Register through Merced College.",
       "sourceName": "Merced College Community Education",
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
+    },
+    {
+      "id": "south-merced-center-financial-aid-2027-01-21",
+      "title": "Financial Aid Workshop",
+      "date": "2027-01-21",
+      "startTime": "14:30",
+      "endTime": "15:30",
+      "location": "Merced College South Merced Center, 640 T St, Merced, CA 95341",
+      "city": "Merced",
+      "category": "Library & learning",
+      "description": "Learn about grants, scholarships, tuition assistance and California residency provisions. Families helping a prospective student are welcome.",
+      "cost": "Free. Registration is available on the college event page.",
+      "sourceName": "Merced College",
+      "sourceUrl": "https://www.mccd.edu/event/financial-aid-workshop/"
     },
     {
       "id": "uc-merced-basketball-doubleheader-2027-01-21",
@@ -1269,6 +1296,21 @@
       "sourceUrl": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=okq9t1wylvyh0x8o"
     },
     {
+      "id": "south-merced-center-cte-2027-01-26",
+      "title": "Career and Technical Education Workshop",
+      "date": "2027-01-26",
+      "startTime": "14:30",
+      "endTime": null,
+      "location": "Merced College South Merced Center, 640 T St, Merced, CA 95341",
+      "city": "Merced",
+      "category": "Library & learning",
+      "description": "Explore Merced College training in automotive technology, HVAC and welding.",
+      "cost": "Free. Registration is available on the college event page.",
+      "sourceName": "Merced College",
+      "sourceUrl": "https://www.mccd.edu/event/career-technical-education-cte-workshop/",
+      "timeNote": "Starts at 2:30 p.m. The event page lists a 4 p.m. finish and the center workshop schedule lists 5 p.m. Confirm the finish with the center."
+    },
+    {
       "id": "kids-discovery-young-artist-drop-in-2027-01-26",
       "title": "Young Artist Academy — Drop-In Art Class",
       "date": "2027-01-26",
@@ -1341,6 +1383,49 @@
       "timeNote": "Tip-off is the posted local time. The home schedule does not give a finish time.",
       "sourceName": "Merced College Athletics — Men’s Basketball",
       "sourceUrl": "https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=70q06lk9xoi88lz8"
+    },
+    {
+      "title": "Atwater Flea & Farmers Market",
+      "city": "Atwater",
+      "location": "2877 Atwater Boulevard, Atwater, CA",
+      "category": "Markets",
+      "description": "Weekly outdoor market, rain or shine. Free entry; Thursday parking free, Sunday parking $2 per car.",
+      "date": "2027-01-28",
+      "startTime": "07:00",
+      "endTime": "15:00",
+      "sourceUrl": "https://mercedatwaterflea.com/atwater-market",
+      "sourceName": "Merced/Atwater Flea & Farmers Market",
+      "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
+      "cost": "Free admission and parking",
+      "id": "atwater-flea-farmers-market-2027-01-28"
+    },
+    {
+      "id": "harvest-time-food-box-distribution-2027-01-28",
+      "title": "Harvest Time Drive-Through Food Box Distribution",
+      "date": "2027-01-28",
+      "startTime": "07:30",
+      "endTime": "10:00",
+      "city": "Merced",
+      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
+      "category": "Community services",
+      "description": "Drive through for a food box while supplies last. Bring ID showing your address.",
+      "cost": "No charge is listed on the organizer’s distribution calendar.",
+      "sourceName": "Harvest Time — public distribution calendar",
+      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "merced-college-valentine-banner-2027-01-28",
+      "title": "Be Mine: Valentine Banner Workshop",
+      "date": "2027-01-28",
+      "startTime": "17:30",
+      "endTime": "20:30",
+      "city": "Merced",
+      "location": "Merced College Business Resource Center, 630 W 19th St, Merced, CA (Room BRC-120)",
+      "category": "Library & learning",
+      "description": "Make a vintage-style Valentine banner with decorative paper, lace and ribbon. Beginners are welcome.",
+      "cost": "$45. Register through Merced College Community Education.",
+      "sourceName": "Merced College Community Education",
+      "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
     },
     {
       "title": "Nineteen Minutes Later",
