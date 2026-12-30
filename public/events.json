@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:14:23.304521-08:00",
+  "updatedAt": "2026-12-30T09:31:44.698394-08:00",
   "events": [
     {
       "startTime": null,
@@ -199,8 +199,8 @@
       "description": "Free drive-through groceries from Merced Lao Family and the local food bank. Queue in the parking lot behind the building. First come, first served while supplies last; available items vary.",
       "cost": "Free; while supplies last",
       "sourceName": "Merced Lao Family Community, Inc.",
-      "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2026-10-22-08-30-1",
-      "timeNote": "Published event window is 8:30–11:30 a.m. Organizer says pickup may begin around 8:30–9 a.m. and finish around 11–11:30 a.m. Only the six explicitly published dates are listed. Service details: https://www.mercedlaofamily.org/food-drive"
+      "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2026-12-31-08-30-1",
+      "timeNote": "The dated notice lists 8:30–11:30 a.m. Pickup may start between 8:30 and 9 a.m. and end between 11 and 11:30 a.m. Check with the organizer before leaving for this holiday pickup."
     },
     {
       "id": "bellevue-bowl-new-years-eve-2026-12-31",
@@ -303,6 +303,20 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "$1 admission; ages 10 and under free; free parking",
       "id": "merced-flea-farmers-market-2027-01-02"
+    },
+    {
+      "id": "home-depot-merced-claw-machine-bank-2027-01-02",
+      "title": "Kids Workshop — Build a Claw Machine Bank",
+      "date": "2027-01-02",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "The Home Depot, 1735 Highway 140, Merced, CA 95341",
+      "category": "Library & learning",
+      "description": "Build a wooden bank with a moving claw. The workshop is designed for ages 5–12. A parent or guardian should come along to help.",
+      "cost": "Free while supplies last. Register ahead and arrive early. Kits are first come, first served.",
+      "sourceName": "The Home Depot — Merced",
+      "sourceUrl": "https://www.homedepot.com/l/Merced/CA/Merced/95341/6618"
     },
     {
       "id": "coloring-corner-atwater-library-2027-01-02",
@@ -460,6 +474,21 @@
       "timeNote": "9 a.m. is the line cutoff. Pickup start and end times are unpublished.",
       "sourceName": "Harvest Time — public distribution calendar",
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "atwater-aerobic-dancerzise-january-2027-01-04",
+      "title": "Aerobic Dancerzise — January Session Begins",
+      "date": "2027-01-04",
+      "startTime": "08:30",
+      "endTime": "09:30",
+      "city": "Atwater",
+      "location": "Atwater Community Center, Andy Longinotti Room, 760 E Bellevue Road, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Join an all-ages, low-impact dance fitness class. The city opens registration January 1 for up to 35 participants. Use a computer for initial account setup and registration.",
+      "cost": "$35 for the January session. City recreation account required.",
+      "sourceName": "City of Atwater Recreation & Community Events",
+      "sourceUrl": "https://secure.rec1.com/CA/atwater-ca/catalog",
+      "timeNote": "The first class is January 4. Classes meet weekdays from 8:30 to 9:30 a.m. through January 29, except January 18."
     },
     {
       "id": "big-blue-blocks-merced-library-2027-01-04",
@@ -872,6 +901,20 @@
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/family-movie-night-super-mario-galaxy"
     },
     {
+      "id": "playhouse-merced-misery-2027-01-08",
+      "title": "Misery at Playhouse Merced",
+      "date": "2027-01-08",
+      "startTime": "19:30",
+      "endTime": null,
+      "city": "Merced",
+      "location": "452 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A novelist wakes up in the home of an obsessive fan in this stage adaptation of Stephen King’s thriller. Playhouse Merced rates the production M for mature audiences.",
+      "cost": "Tickets required. The theatre previously listed $22–$25 for this production. Confirm current prices, fees and availability with the box office.",
+      "sourceName": "Playhouse Merced",
+      "sourceUrl": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840"
+    },
+    {
       "title": "Merced Flea & Farmers Market",
       "city": "Merced",
       "location": "900 G Street, Merced, CA 95348",
@@ -955,6 +998,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=21725&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "speed-of-light-merced-2027-01-09",
+      "title": "Speed of Light 5K & 10K",
+      "date": "2027-01-09",
+      "startTime": "10:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Fahrens Park Disc Golf Course, Merced, CA 95348",
+      "category": "Sports",
+      "description": "Run, jog or walk in this community fundraiser at Fahrens Park. Both distances start at 10 a.m. A timed bib and finisher medal are included.",
+      "cost": "5K $43.40 and 10K $54, including listed fees. Shirts cost extra. Register by 11:59 p.m. on January 6, subject to availability.",
+      "sourceName": "ZEUS Independent — Speed of Light",
+      "sourceUrl": "https://runsignup.com/Race/CA/Merced/SpeedOfLight5k10k"
     },
     {
       "id": "teen-d-and-d-merced-library-2027-01-09",
@@ -1042,6 +1099,20 @@
       "sourceUrl": "https://holdmyticket.com/event/469442"
     },
     {
+      "id": "playhouse-merced-misery-2027-01-09",
+      "title": "Misery at Playhouse Merced",
+      "date": "2027-01-09",
+      "startTime": "19:30",
+      "endTime": null,
+      "city": "Merced",
+      "location": "452 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A novelist wakes up in the home of an obsessive fan in this stage adaptation of Stephen King’s thriller. Playhouse Merced rates the production M for mature audiences.",
+      "cost": "Tickets required. The theatre previously listed $22–$25 for this production. Confirm current prices, fees and availability with the box office.",
+      "sourceName": "Playhouse Merced",
+      "sourceUrl": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840"
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -1055,6 +1126,20 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "Free admission; parking $2 per car",
       "id": "atwater-flea-farmers-market-2027-01-10"
+    },
+    {
+      "id": "playhouse-merced-misery-2027-01-10",
+      "title": "Misery at Playhouse Merced",
+      "date": "2027-01-10",
+      "startTime": "14:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "452 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A novelist wakes up in the home of an obsessive fan in this stage adaptation of Stephen King’s thriller. Playhouse Merced rates the production M for mature audiences.",
+      "cost": "Tickets required. The theatre previously listed $22–$25 for this production. Confirm current prices, fees and availability with the box office.",
+      "sourceName": "Playhouse Merced",
+      "sourceUrl": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840"
     },
     {
       "id": "clc-art-of-marriage-opening-2027-01-10",
@@ -1213,6 +1298,20 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20729&month=1&year=2027&day=30&calType=0"
     },
     {
+      "id": "merced-city-council-town-hall-rivera-2027-01-12",
+      "title": "Merced City Council Town Hall — Rivera Middle School",
+      "date": "2027-01-12",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Rivera Middle School Library, 945 Buena Vista Drive, Merced, CA",
+      "category": "Community",
+      "description": "Meet City Council members and staff, ask questions about city services and share priorities for the coming budget year. All residents are invited.",
+      "cost": "The city lists no admission fee or registration requirement.",
+      "sourceName": "City of Merced — Engage Merced",
+      "sourceUrl": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43399"
+    },
+    {
       "id": "harvest-time-perishable-food-pickup-2027-01-13",
       "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
       "date": "2027-01-13",
@@ -1268,6 +1367,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=21262&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "central-valley-pace-lunch-learn-2027-01-13",
+      "title": "Central Valley PACE Lunch & Learn",
+      "date": "2027-01-13",
+      "startTime": "11:30",
+      "endTime": "13:00",
+      "city": "Merced",
+      "location": "Central Valley PACE, 727 W Childs Avenue, Merced, CA 95341",
+      "category": "Community services",
+      "description": "Learn about services for older adults, meet the team and tour the center. The information session includes lunch.",
+      "cost": "Free with registration through the organizer. Register by 10:30 a.m. on January 13, subject to availability.",
+      "sourceName": "Golden Valley Health Centers",
+      "sourceUrl": "https://www.eventbrite.com/e/central-valley-pace-lunch-learn-tickets-2003836303325"
     },
     {
       "id": "kids-discovery-science-engineering-biology-2027-01-13",
@@ -1353,6 +1466,21 @@
       "cost": "No charge is listed on the organizer’s distribution calendar.",
       "sourceName": "Harvest Time — public distribution calendar",
       "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "merced-lao-family-food-drive-2027-01-14",
+      "title": "Free Food Drive — Merced Lao Family",
+      "date": "2027-01-14",
+      "startTime": "08:30",
+      "endTime": "11:30",
+      "city": "Merced",
+      "location": "Merced Lao Family Community, Inc., 1748 Miles Court, Suite B, Merced, CA 95348",
+      "category": "Community services",
+      "description": "Pick up groceries from Merced Lao Family and the Merced County Food Bank. Join the drive-through line behind the building. Food selection varies.",
+      "cost": "Free and open to the community. First come, first served while supplies last.",
+      "sourceName": "Merced Lao Family Community, Inc.",
+      "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2027-01-14-08-30",
+      "timeNote": "The dated notice lists 8:30–11:30 a.m. Pickup may start between 8:30 and 9 a.m. and end between 11 and 11:30 a.m."
     },
     {
       "id": "spanish-bilingual-story-time-merced-library-2027-01-14",
@@ -1495,6 +1623,20 @@
       "sourceUrl": "https://www.nkdesignsgifts.com/events/bookish-craft-night"
     },
     {
+      "id": "merced-city-council-town-hall-civic-center-2027-01-14",
+      "title": "Merced City Council Town Hall — Civic Center",
+      "date": "2027-01-14",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced Civic Center, Council Chambers, 678 W 18th Street, Merced, CA",
+      "category": "Community",
+      "description": "Meet City Council members and staff, ask questions about city services and share priorities for the coming budget year. All residents are invited.",
+      "cost": "The city lists no admission fee or registration requirement.",
+      "sourceName": "City of Merced — Engage Merced",
+      "sourceUrl": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43400"
+    },
+    {
       "id": "conversation-circles-merced-library-2027-01-15",
       "title": "Conversation Circles — English Practice — Merced Main Library",
       "date": "2027-01-15",
@@ -1591,6 +1733,20 @@
       "cost": "The box office lists reserved balcony tables at $10.83 for up to two guests or $21.65 for up to four. Food and drinks are sold separately.",
       "sourceName": "Mainzer Theatre — HoldMyTicket box office",
       "sourceUrl": "https://tickets.holdmyticket.com/tickets/469007"
+    },
+    {
+      "id": "playhouse-merced-misery-2027-01-15",
+      "title": "Misery at Playhouse Merced",
+      "date": "2027-01-15",
+      "startTime": "19:30",
+      "endTime": null,
+      "city": "Merced",
+      "location": "452 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A novelist wakes up in the home of an obsessive fan in this stage adaptation of Stephen King’s thriller. Playhouse Merced rates the production M for mature audiences.",
+      "cost": "Tickets required. The theatre previously listed $22–$25 for this production. Confirm current prices, fees and availability with the box office.",
+      "sourceName": "Playhouse Merced",
+      "sourceUrl": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840"
     },
     {
       "title": "Merced Flea & Farmers Market",
@@ -1720,6 +1876,20 @@
       "sourceUrl": "https://www.eventbrite.com/e/mac-theater-camp-presents-wish-upon-a-song-tickets-2005210955948"
     },
     {
+      "id": "playhouse-merced-misery-2027-01-16",
+      "title": "Misery at Playhouse Merced",
+      "date": "2027-01-16",
+      "startTime": "19:30",
+      "endTime": null,
+      "city": "Merced",
+      "location": "452 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A novelist wakes up in the home of an obsessive fan in this stage adaptation of Stephen King’s thriller. Playhouse Merced rates the production M for mature audiences.",
+      "cost": "Tickets required. The theatre previously listed $22–$25 for this production. Confirm current prices, fees and availability with the box office.",
+      "sourceName": "Playhouse Merced",
+      "sourceUrl": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840"
+    },
+    {
       "title": "Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
@@ -1761,6 +1931,20 @@
       "cost": "$80 plus a $2 service fee. Optional finishing service costs extra. Advance registration and prepayment required. Fees are nonrefundable.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/chunky-handknit-throw-28"
+    },
+    {
+      "id": "playhouse-merced-misery-2027-01-17",
+      "title": "Misery at Playhouse Merced",
+      "date": "2027-01-17",
+      "startTime": "14:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "452 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A novelist wakes up in the home of an obsessive fan in this stage adaptation of Stephen King’s thriller. Playhouse Merced rates the production M for mature audiences.",
+      "cost": "Tickets required. The theatre previously listed $22–$25 for this production. Confirm current prices, fees and availability with the box office.",
+      "sourceName": "Playhouse Merced",
+      "sourceUrl": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840"
     },
     {
       "id": "petvet-merced-community-clinic-2027-01-17",
@@ -2088,6 +2272,21 @@
       "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
       "cost": "Free admission and parking",
       "id": "atwater-flea-farmers-market-2027-01-21"
+    },
+    {
+      "id": "merced-lao-family-food-drive-2027-01-21",
+      "title": "Free Food Drive — Merced Lao Family",
+      "date": "2027-01-21",
+      "startTime": "08:30",
+      "endTime": "11:30",
+      "city": "Merced",
+      "location": "Merced Lao Family Community, Inc., 1748 Miles Court, Suite B, Merced, CA 95348",
+      "category": "Community services",
+      "description": "Pick up groceries from Merced Lao Family and the Merced County Food Bank. Join the drive-through line behind the building. Food selection varies.",
+      "cost": "Free and open to the community. First come, first served while supplies last.",
+      "sourceName": "Merced Lao Family Community, Inc.",
+      "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2027-01-21-08-30",
+      "timeNote": "The dated notice lists 8:30–11:30 a.m. Pickup may start between 8:30 and 9 a.m. and end between 11 and 11:30 a.m."
     },
     {
       "id": "merced-college-yosemite-falls-watercolor-2027-01-21",
@@ -2815,6 +3014,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20728&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "merced-city-council-town-hall-farmdale-2027-01-27",
+      "title": "Merced City Council Town Hall — Farmdale Elementary School",
+      "date": "2027-01-27",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Farmdale Elementary School, 100 Winder Avenue, Merced, CA",
+      "category": "Community",
+      "description": "Meet City Council members and staff, ask questions about city services and share priorities for the coming budget year. All residents are invited.",
+      "cost": "The city lists no admission fee or registration requirement.",
+      "sourceName": "City of Merced — Engage Merced",
+      "sourceUrl": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43401"
     },
     {
       "id": "merced-college-m-basketball-columbia-2027-01-27",

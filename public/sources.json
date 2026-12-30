@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:14:23.304521-08:00",
+  "updatedAt": "2026-12-30T09:31:44.698394-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -669,7 +669,7 @@
     {
       "name": "City of Atwater Recreation & Community Events",
       "url": "https://secure.rec1.com/CA/atwater-ca/catalog",
-      "lastChecked": "2026-12-12"
+      "lastChecked": "2026-12-30"
     },
     {
       "name": "The City of Atwater — public Facebook page",
@@ -999,7 +999,7 @@
     {
       "name": "Merced Lao Family — free food-drive service",
       "url": "https://www.mercedlaofamily.org/food-drive",
-      "lastChecked": "2026-10-16"
+      "lastChecked": "2026-12-30"
     },
     {
       "name": "Lucky Babe’s Market / VintageSoul — public organizer",
@@ -1229,12 +1229,12 @@
     {
       "name": "The Home Depot Merced — local Kids Workshop",
       "url": "https://www.homedepot.com/l/Merced/CA/Merced/95341/6618",
-      "lastChecked": "2026-11-16"
+      "lastChecked": "2026-12-30"
     },
     {
       "name": "The Home Depot — Kids Workshop schedule and participation details",
       "url": "https://www.homedepot.com/c/kids-workshop",
-      "lastChecked": "2026-10-25"
+      "lastChecked": "2026-12-30"
     },
     {
       "name": "Lego Time — Merced Main Library — 2026-11-02",
@@ -4554,6 +4554,71 @@
     {
       "name": "Merced County Library",
       "url": "https://www.countyofmerced.com/Calendar.aspx?EID=21675&month=1&year=2027&day=30&calType=0",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Golden Valley Health Centers — education events",
+      "url": "https://www.eventbrite.com/o/golden-valley-health-centers-39265819083",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Speed of Light — Merced",
+      "url": "https://runsignup.com/Race/CA/Merced/SpeedOfLight5k10k",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Playhouse Merced — season",
+      "url": "https://www.playhousemerced.com/2627season",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Playhouse Merced — Misery",
+      "url": "https://playhousemerced.ludus.com/show_page.php?show_id=200535840",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "City of Merced — community town halls",
+      "url": "https://engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Merced Lao Family — upcoming food drives",
+      "url": "https://www.mercedlaofamily.org/",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Merced Lao Family Community, Inc.",
+      "url": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2026-12-31-08-30-1",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Golden Valley Health Centers",
+      "url": "https://www.eventbrite.com/e/central-valley-pace-lunch-learn-tickets-2003836303325",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "City of Merced — Engage Merced",
+      "url": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43399",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "City of Merced — Engage Merced",
+      "url": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43400",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "City of Merced — Engage Merced",
+      "url": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43401",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Merced Lao Family Community, Inc.",
+      "url": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2027-01-14-08-30",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Merced Lao Family Community, Inc.",
+      "url": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2027-01-21-08-30",
       "lastChecked": "2026-12-30"
     }
   ]
