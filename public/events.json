@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:31:44.698394-08:00",
+  "updatedAt": "2026-12-31T08:51:03.344200-08:00",
   "events": [
     {
       "startTime": null,
@@ -189,18 +189,17 @@
     },
     {
       "id": "merced-lao-family-food-drive-2026-12-31",
-      "title": "Free Food Drive — Merced Lao Family",
+      "title": "Canceled — Merced Lao Family Food Drive",
       "date": "2026-12-31",
       "startTime": "08:30",
       "endTime": "11:30",
       "city": "Merced",
       "location": "Merced Lao Family Community, Inc., 1748 Miles Court, Suite B, Merced, CA 95348",
       "category": "Community services",
-      "description": "Free drive-through groceries from Merced Lao Family and the local food bank. Queue in the parking lot behind the building. First come, first served while supplies last; available items vary.",
-      "cost": "Free; while supplies last",
+      "description": "There is no food pickup on December 31. Merced Lao Family has paused distribution for the holidays and says it will resume on Thursday, January 14, 2027.",
       "sourceName": "Merced Lao Family Community, Inc.",
-      "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2026-12-31-08-30-1",
-      "timeNote": "The dated notice lists 8:30–11:30 a.m. Pickup may start between 8:30 and 9 a.m. and end between 11 and 11:30 a.m. Check with the organizer before leaving for this holiday pickup."
+      "sourceUrl": "https://www.facebook.com/merced.laofamily.3/posts/pfbid0QyVBXd4j8GBuiBTBjmBd2qJ35mRXeDu4kpGNoVsfBZcdWtiUsj62wdTnVALJPTihl",
+      "timeNote": "The hours shown were the original pickup window. Please do not line up today."
     },
     {
       "id": "bellevue-bowl-new-years-eve-2026-12-31",
