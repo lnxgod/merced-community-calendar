@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:51:03.344200-08:00",
+  "updatedAt": "2026-12-31T09:18:09.844945-08:00",
   "events": [
     {
       "startTime": null,
@@ -173,18 +173,17 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=16093&month=11&year=2026&day=7&calType=0"
     },
     {
-      "title": "Atwater Flea & Farmers Market",
+      "title": "Canceled — Atwater Flea & Farmers Market",
       "city": "Atwater",
       "location": "2877 Atwater Boulevard, Atwater, CA",
       "category": "Markets",
-      "description": "Weekly outdoor market, rain or shine. Free entry; Thursday parking free, Sunday parking $2 per car.",
+      "description": "The Atwater market is closed for New Year’s Eve on December 31. It reopens here on Sunday, January 3, from 7 a.m. to 3 p.m.",
       "date": "2026-12-31",
       "startTime": "07:00",
       "endTime": "15:00",
-      "sourceUrl": "https://mercedatwaterflea.com/atwater-market",
+      "sourceUrl": "https://www.facebook.com/MercedFleaMarket/posts/pfbid0Fd3JaCwFkjY6DECP65UFmgTZB9Yj1MpjJRtMirhahQMY1qYv2AzpZ7cw6xfM6EzAl",
       "sourceName": "Merced/Atwater Flea & Farmers Market",
-      "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
-      "cost": "Free admission and parking",
+      "timeNote": "The hours shown are the original market hours. There is no market today.",
       "id": "atwater-flea-farmers-market-2026-12-31"
     },
     {
@@ -274,6 +273,21 @@
       "timeNote": "The beginner lesson starts at 6:30 p.m. The hosts list separate social dancing from 8 p.m. to midnight."
     },
     {
+      "title": "Merced Flea & Farmers Market",
+      "city": "Merced",
+      "location": "900 G Street, Merced, CA 95348",
+      "category": "Markets",
+      "description": "Shop the Saturday flea and farmers market on G Street in Merced.",
+      "date": "2027-01-02",
+      "startTime": "07:00",
+      "endTime": "15:00",
+      "sourceUrl": "https://www.facebook.com/MercedFleaMarket/posts/pfbid0Fd3JaCwFkjY6DECP65UFmgTZB9Yj1MpjJRtMirhahQMY1qYv2AzpZ7cw6xfM6EzAl",
+      "sourceName": "Merced/Atwater Flea & Farmers Market",
+      "timeNote": "The organizer’s January 2 holiday notice lists 7 a.m. to 3 p.m. The usual Saturday opening time is 8 a.m.",
+      "cost": "$1 admission. Children 10 and under enter free. Free parking.",
+      "id": "merced-flea-farmers-market-2027-01-02"
+    },
+    {
       "id": "learn-to-play-hockey-castle-2027-01-02",
       "title": "Learn to Play Hockey at The Rink at Castle",
       "date": "2027-01-02",
@@ -287,21 +301,6 @@
       "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
       "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
       "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
-    },
-    {
-      "title": "Merced Flea & Farmers Market",
-      "city": "Merced",
-      "location": "900 G Street, Merced, CA 95348",
-      "category": "Markets",
-      "description": "Weekly market, rain or shine. Entry $1; children 10 and under free. Free parking.",
-      "date": "2027-01-02",
-      "startTime": "08:00",
-      "endTime": "15:00",
-      "sourceUrl": "https://mercedatwaterflea.com/merced-market",
-      "sourceName": "Merced/Atwater Flea & Farmers Market",
-      "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
-      "cost": "$1 admission; ages 10 and under free; free parking",
-      "id": "merced-flea-farmers-market-2027-01-02"
     },
     {
       "id": "home-depot-merced-claw-machine-bank-2027-01-02",
