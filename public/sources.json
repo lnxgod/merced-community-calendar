@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:22:12.332202-08:00",
+  "updatedAt": "2026-12-31T09:37:23.501095-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -4739,6 +4739,46 @@
     {
       "name": "Mainzer Theatre",
       "url": "https://holdmyticket.com/event/470351",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "City of Atwater — public notices",
+      "url": "https://www.atwater.org/public-notices/",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Merced National Wildlife Refuge — visitor information",
+      "url": "https://www.fws.gov/locations/merced-national-wildlife-refuge",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Christian Life Center Merced — public events and signups",
+      "url": "https://clcmerced.churchcenter.com/registrations",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Merced Marching 100 — public announcements",
+      "url": "https://www.facebook.com/MercedMarching100",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "For Local Communities — giveaway announcements",
+      "url": "https://www.facebook.com/forlocalcommunities",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "For Local Communities — assistance programs",
+      "url": "https://forlocalcommunities.org/",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Merced & Atwater Flea & Farmers Markets — schedule updates",
+      "url": "https://www.facebook.com/MercedFleaMarket",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "GameChangers AI — McSwain holiday light show",
+      "url": "https://community.gamechangersai.org/toydrive/#show",
       "lastChecked": "2026-12-31"
     }
   ]
