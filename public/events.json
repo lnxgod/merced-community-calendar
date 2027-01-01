@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:35:01.608193-08:00",
+  "updatedAt": "2027-01-01T09:46:22.819837-08:00",
   "events": [
     {
       "startTime": null,
@@ -92,8 +92,8 @@
       "city": "Merced",
       "location": "The Home Depot, 1735 Highway 140, Merced, CA 95341",
       "category": "Library & learning",
-      "description": "Build a wooden bank with a moving claw. The workshop is designed for ages 5–12. A parent or guardian should come along to help.",
-      "cost": "Free while supplies last. Register ahead and arrive early. Kits are first come, first served.",
+      "description": "Build a wooden bank with a moving claw. The workshop is designed for ages 5–12. A parent or guardian should come along to help. Kits are first come, first served.",
+      "cost": "Free — while supplies last. Register ahead and arrive early.",
       "sourceName": "The Home Depot — Merced",
       "sourceUrl": "https://www.homedepot.com/l/Merced/CA/Merced/95341/6618"
     },
@@ -135,7 +135,7 @@
       "location": "House of Prayer, 590 S Henry Street, Merced, CA 95341",
       "category": "Community services",
       "description": "Bring valid ID and a Medi-Cal card for diapers. The separate food distribution starts here at 2 p.m. and does not require either document.",
-      "cost": "Free while supplies last.",
+      "cost": "Free — while supplies last.",
       "sourceName": "For Local Communities",
       "sourceUrl": "https://www.facebook.com/forlocalcommunities/posts/pfbid02XbU7zyp9qsog5azJZTo7WxqYfTBcm84H3Q4VESDQn196QMET6Ny4ACancBgFtSyhl"
     },
@@ -164,7 +164,7 @@
       "location": "House of Prayer, 590 S Henry Street, Merced, CA 95341",
       "category": "Community services",
       "description": "Everyone is welcome to pick up food. No ID or Medi-Cal card is needed for food. The organizer also offers phone assistance with separate eligibility requirements. Check the flyer for documents.",
-      "cost": "Free while supplies last.",
+      "cost": "Free — while supplies last.",
       "sourceName": "For Local Communities",
       "sourceUrl": "https://www.facebook.com/forlocalcommunities/posts/pfbid02XbU7zyp9qsog5azJZTo7WxqYfTBcm84H3Q4VESDQn196QMET6Ny4ACancBgFtSyhl",
       "timeNote": "Food distribution starts at 2 p.m. The organizer has not listed a closing time."
@@ -847,8 +847,8 @@
       "location": "Summit Church, 500 Buena Vista Dr, Merced, CA 95348",
       "city": "Merced",
       "category": "Community",
-      "description": "Help clean, organize, paint or decorate the children’s ministry rooms at Summit Church. Volunteers of all skill levels can join for part or all of the morning.",
-      "cost": "Free. Check with the church about volunteer assignments.",
+      "description": "Help clean, organize, paint or decorate the children’s ministry rooms at Summit Church. Volunteers of all skill levels can join for part or all of the morning. Check with the church about volunteer assignments.",
+      "cost": "Free.",
       "sourceName": "Summit Church Merced",
       "sourceUrl": "https://summitchurchmerced.churchcenter.com/calendar/event/242781973"
     },
@@ -1303,8 +1303,8 @@
       "city": "Atwater",
       "location": "Atwater Baptist Church, 2124 First Street, Atwater, CA",
       "category": "Community services",
-      "description": "Monthly food packages for income-eligible households. Call Merced County Food Bank at (209) 726-3663 to confirm eligibility and the site assigned to your ZIP code.",
-      "cost": "Free. Register on site with your name, address and household size and self-certify your income eligibility. No documents are required for TEFAP registration.",
+      "description": "Monthly food packages for income-eligible households. Call Merced County Food Bank at (209) 726-3663 to confirm eligibility and the site assigned to your ZIP code. Give your name, address and household size at registration. No documents are required for TEFAP registration.",
+      "cost": "Free. Register on site and self-certify income eligibility.",
       "sourceName": "Merced County Food Bank — USDA distribution sites",
       "sourceUrl": "https://mmcfb.org/usda-commodities-site-list/",
       "timeNote": "The food bank lists this pickup on the second Wednesday of each month. Check for schedule changes before traveling."
@@ -1346,8 +1346,8 @@
       "city": "Merced",
       "location": "Central Valley PACE, 727 W Childs Avenue, Merced, CA 95341",
       "category": "Community services",
-      "description": "Learn about services for older adults, meet the team and tour the center. The information session includes lunch.",
-      "cost": "Free with registration through the organizer. Register by 10:30 a.m. on January 13, subject to availability.",
+      "description": "Learn about services for older adults, meet the team and tour the center. The information session includes lunch. Register with the organizer by 10:30 a.m. on January 13, subject to availability.",
+      "cost": "Free. Registration required.",
       "sourceName": "Golden Valley Health Centers",
       "sourceUrl": "https://www.eventbrite.com/e/central-valley-pace-lunch-learn-tickets-2003836303325"
     },
@@ -1445,8 +1445,8 @@
       "city": "Merced",
       "location": "Merced Lao Family Community, Inc., 1748 Miles Court, Suite B, Merced, CA 95348",
       "category": "Community services",
-      "description": "Pick up groceries from Merced Lao Family and the Merced County Food Bank. Join the drive-through line behind the building. Food selection varies.",
-      "cost": "Free and open to the community. First come, first served while supplies last.",
+      "description": "Pick up groceries from Merced Lao Family and the Merced County Food Bank. Join the drive-through line behind the building. Food selection varies. Groceries are first come, first served.",
+      "cost": "Free to the public — while supplies last.",
       "sourceName": "Merced Lao Family Community, Inc.",
       "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2027-01-14-08-30",
       "timeNote": "The dated notice lists 8:30–11:30 a.m. Pickup may start between 8:30 and 9 a.m. and end between 11 and 11:30 a.m."
@@ -1670,8 +1670,8 @@
       "city": "Merced",
       "location": "St. Patrick’s Parish, 671 E Yosemite Avenue, Merced, CA",
       "category": "Community services",
-      "description": "Monthly food packages for income-eligible households. Call Merced County Food Bank at (209) 726-3663 to confirm eligibility and the site assigned to your ZIP code.",
-      "cost": "Free. Register on site with your name, address and household size and self-certify your income eligibility. No documents are required for TEFAP registration.",
+      "description": "Monthly food packages for income-eligible households. Call Merced County Food Bank at (209) 726-3663 to confirm eligibility and the site assigned to your ZIP code. Give your name, address and household size at registration. No documents are required for TEFAP registration.",
+      "cost": "Free. Register on site and self-certify income eligibility.",
       "sourceName": "Merced County Food Bank — USDA distribution sites",
       "sourceUrl": "https://mmcfb.org/usda-commodities-site-list/",
       "timeNote": "Pickup may end early if supplies run out."
@@ -1799,7 +1799,7 @@
       "location": "Joystiq, 325 W Main Street, Merced, CA",
       "category": "Markets & fairs",
       "description": "Meet local trading card vendors and browse collectibles in downtown Merced. Check with the venue about youth entry.",
-      "cost": "Free admission. Purchases are optional.",
+      "cost": "Free admission. Vendor purchases are optional.",
       "sourceName": "Merced Card Show",
       "sourceUrl": "https://www.instagram.com/mercedcardshow/p/DhTCdkVTxcK/"
     },
@@ -2324,8 +2324,8 @@
       "city": "Merced",
       "location": "Merced Lao Family Community, Inc., 1748 Miles Court, Suite B, Merced, CA 95348",
       "category": "Community services",
-      "description": "Pick up groceries from Merced Lao Family and the Merced County Food Bank. Join the drive-through line behind the building. Food selection varies.",
-      "cost": "Free and open to the community. First come, first served while supplies last.",
+      "description": "Pick up groceries from Merced Lao Family and the Merced County Food Bank. Join the drive-through line behind the building. Food selection varies. Groceries are first come, first served.",
+      "cost": "Free to the public — while supplies last.",
       "sourceName": "Merced Lao Family Community, Inc.",
       "sourceUrl": "https://www.mercedlaofamily.org/events/merced-lao-family-food-drive-2027-01-21-08-30",
       "timeNote": "The dated notice lists 8:30–11:30 a.m. Pickup may start between 8:30 and 9 a.m. and end between 11 and 11:30 a.m."
@@ -3410,8 +3410,8 @@
       "city": "Merced",
       "location": "Merced National Wildlife Refuge, 7430 W Sandy Mush Road, Merced, CA 95341",
       "category": "Library & learning",
-      "description": "Join Horn Photo to photograph migrating birds. Look for the canopy near the entrance. Follow posted refuge signs and use only designated trails and viewing areas.",
-      "cost": "Free. Registration required. Loaner lenses are limited and subject to the organizer’s borrowing requirements.",
+      "description": "Join Horn Photo to photograph migrating birds. Look for the canopy near the entrance. Follow posted refuge signs and use only designated trails and viewing areas. Loaner lenses are limited and subject to the organizer’s borrowing requirements.",
+      "cost": "Free. Registration required.",
       "sourceName": "Horn Photo Classes and Events",
       "sourceUrl": "https://www.eventbrite.com/e/nature-photography-event-merced-wildlife-refuge-tickets-2006467235514",
       "timeNote": "Arrive any time from 1 p.m. The listing ends at 5:30 p.m. and the host describes the session as lasting until sundown, even in rain or fog."
