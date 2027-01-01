@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:14:34.317037-08:00",
+  "updatedAt": "2027-01-01T09:28:09.245042-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -4929,6 +4929,46 @@
     {
       "name": "EarthWorks ClaySpace — ClayClub — Gecko & Glaze",
       "url": "https://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-sunday-afternoon",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Luna Luna 209 — Merced makers and vendors",
+      "url": "https://lunaluna209.square.site/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Luna Luna 209 — public market announcements",
+      "url": "https://www.instagram.com/Lunaluna.209",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Fools Faire — artisan markets",
+      "url": "https://www.instagram.com/fools_faire/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced Medieval Market",
+      "url": "https://www.instagram.com/mercedmedieval.market/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Office of Education — community announcements",
+      "url": "https://www.facebook.com/mercedcoe",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "UC Merced Community Engagement Center — food distribution",
+      "url": "https://cec.ucmerced.edu/node/2181",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The Tarmac — Atwater venue and events",
+      "url": "https://www.blakerbrewing.com/tarmac",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The Tarmac — Atwater event calendar",
+      "url": "https://www.blakerbrewing.com/event-calendar?tag=The+Tarmac",
       "lastChecked": "2027-01-01"
     }
   ]
