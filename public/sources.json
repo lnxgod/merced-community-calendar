@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T09:37:23.501095-08:00",
+  "updatedAt": "2027-01-01T09:14:34.317037-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
       "url": "https://mercedatwaterflea.com/atwater-market",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "Merced County Library",
@@ -474,7 +474,7 @@
     {
       "name": "LGBTQ Merced",
       "url": "https://www.lgbtqmerced.org/events/queer-craft-meetup/",
-      "lastChecked": "2026-10-04"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "United Methodist Church of Merced / LGBTQ Merced calendar",
@@ -2539,7 +2539,7 @@
     {
       "name": "City of Merced — council and commission meeting calendar",
       "url": "https://cityofmerced.legistar.com/Calendar.aspx",
-      "lastChecked": "2026-11-12"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "City of Merced — council legislation and event permits",
@@ -3324,7 +3324,7 @@
     {
       "name": "PetVet — Merced community clinic",
       "url": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "City of Merced — public meeting calendar",
@@ -4019,7 +4019,7 @@
     {
       "name": "NK Designs & Gifts",
       "url": "https://www.nkdesignsgifts.com/events/meditative-art-experience",
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "Merced County Library",
@@ -4314,7 +4314,7 @@
     {
       "name": "EarthWorks ClaySpace",
       "url": "https://www.earthworksclayspace.com/event-details/storystudio-a-color-of-his-own",
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "NK Designs & Gifts",
@@ -4780,6 +4780,156 @@
       "name": "GameChangers AI — McSwain holiday light show",
       "url": "https://community.gamechangersai.org/toydrive/#show",
       "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Merced County Food Bank — TEFAP pickup locations",
+      "url": "https://mmcfb.org/usda-commodities-site-list/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Food Bank — TEFAP eligibility and registration",
+      "url": "https://mmcfb.org/emergency-food-assistance-program/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "California Department of Social Services — food distribution programs",
+      "url": "https://www.cdss.ca.gov/inforesources/fdu",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Food Bank — supplemental food distribution locations",
+      "url": "https://mmcfb.org/the-commodities-supplemental-food-list/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Food Bank — supplemental food program information",
+      "url": "https://mmcfb.org/commodity-supplemental-food-program/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Catholic Charities — food pantry and distribution information",
+      "url": "https://ccdof.org/our-services/food-pantry/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Catholic Charities — public events",
+      "url": "https://ccdof.org/special-events/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced Youth Softball Association",
+      "url": "https://www.mercedyouthsoftball.com/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced Youth Softball Association — calendar",
+      "url": "https://www.mercedyouthsoftball.com/page/show/3843771-calendar",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Bellevue Bowl",
+      "url": "https://www.bellevuebowl.com/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Bellevue Bowl — public specials",
+      "url": "https://www.bellevuebowl.com/specials",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Board of Supervisors — 2027 meeting archive",
+      "url": "https://www.countyofmerced.com/4516/Board-Archive-2027",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Office of Education — public arts programs",
+      "url": "https://www.mcoe.org/departments-programs/educational-services/continuous-improvement/arts",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Joystiq Merced",
+      "url": "https://www.joystiqmerced.com/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Takedown the New Year — race registration details",
+      "url": "https://runsignup.com/Race/Events/CA/Atwater/StAnthonysResolutionRun",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Buhach Colony Wrestling — Takedown the New Year",
+      "url": "https://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "PetVet — Atwater community clinic",
+      "url": "https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Engage Merced — 2027 community town halls and strategic planning",
+      "url": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43490",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Catholic Charities Merced — January 2027 food distribution calendar",
+      "url": "https://www.facebook.com/photo/?fbid=1689307096571835&set=a.480660467436510",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced Theatre — January 2027 program",
+      "url": "https://www.facebook.com/photo/?fbid=1838075751657573",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "EarthWorks ClaySpace — StoryStudio — Dragons Love Tacos",
+      "url": "https://www.earthworksclayspace.com/event-details/storystudio-dragons-love-tacos",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "EarthWorks ClaySpace — T(w)een Glaze+Go",
+      "url": "https://www.earthworksclayspace.com/event-details/t-w-een-glaze-go",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced Card Show at Joystiq — January 2027",
+      "url": "https://www.instagram.com/mercedcardshow/p/DhTCdkVTxcK/",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced County Board of Supervisors — January 12, 2027",
+      "url": "https://www.countyofmerced.com/Calendar.aspx?EID=23785",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced College Women’s Basketball vs. Fresno — January 2027",
+      "url": "https://mercedcollegebluedevils.com/sports/wbkb/2026-27/schedule?eid=lkwj6tkq6aiyibgj",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced College Men’s Basketball vs. Fresno — January 2027",
+      "url": "https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=d57xc8ak3j9e7gj0",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Merced College Baseball vs. Feather River — January 2027",
+      "url": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=ponr30n6lj98mqa8",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "EarthWorks ClaySpace — ClayClub — UFOs",
+      "url": "https://www.earthworksclayspace.com/event-details/clayclub-ufos-sunday-afternoon",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "EarthWorks ClaySpace — ClayClub — PopTart Pal",
+      "url": "https://www.earthworksclayspace.com/event-details/clayclub-poptart-pal-sunday-afternoon",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "EarthWorks ClaySpace — ClayClub — Gecko & Glaze",
+      "url": "https://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-sunday-afternoon",
+      "lastChecked": "2027-01-01"
     }
   ]
 }

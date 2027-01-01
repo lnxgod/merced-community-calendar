@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:22:12.332202-08:00",
+  "updatedAt": "2027-01-01T09:14:34.317037-08:00",
   "events": [
     {
       "startTime": null,
@@ -52,138 +52,6 @@
       "sourceName": "GameChangers AI — official show page",
       "cost": "Free to watch.",
       "timeNote": "The organizer recommends visiting nightly from dusk to midnight, through January 1, 2027."
-    },
-    {
-      "id": "merced-transit-december-free-fares-2026-12-01",
-      "title": "Free December Fares — The Bus",
-      "date": "2026-12-01",
-      "endDate": "2026-12-31",
-      "allDay": true,
-      "startTime": null,
-      "endTime": null,
-      "city": "Merced",
-      "location": "Participating Merced County Transit routes, including Merced and Atwater",
-      "category": "Community services",
-      "description": "Ride The Bus fixed routes and The Micro Bus fare-free during December. Riders already covered by an existing free-fare program should continue showing the ID required by that program.",
-      "cost": "Free on The Bus fixed routes and The Micro Bus.",
-      "timeNote": "Check the route schedule for service hours. Sunday schedules apply December 24 and 31. There is no service on December 25.",
-      "sourceName": "Merced County Transit — The Bus",
-      "sourceUrl": "https://www.mercedthebus.com/287/Free-Fares"
-    },
-    {
-      "title": "Canceled — Atwater Flea & Farmers Market",
-      "city": "Atwater",
-      "location": "2877 Atwater Boulevard, Atwater, CA",
-      "category": "Markets",
-      "description": "The Atwater market is closed for New Year’s Eve on December 31. It reopens here on Sunday, January 3, from 7 a.m. to 3 p.m.",
-      "date": "2026-12-31",
-      "startTime": "07:00",
-      "endTime": "15:00",
-      "sourceUrl": "https://www.facebook.com/MercedFleaMarket/posts/pfbid0Fd3JaCwFkjY6DECP65UFmgTZB9Yj1MpjJRtMirhahQMY1qYv2AzpZ7cw6xfM6EzAl",
-      "sourceName": "Merced/Atwater Flea & Farmers Market",
-      "timeNote": "The hours shown are the original market hours. There is no market today.",
-      "id": "atwater-flea-farmers-market-2026-12-31"
-    },
-    {
-      "id": "merced-lao-family-food-drive-2026-12-31",
-      "title": "Canceled — Merced Lao Family Food Drive",
-      "date": "2026-12-31",
-      "startTime": "08:30",
-      "endTime": "11:30",
-      "city": "Merced",
-      "location": "Merced Lao Family Community, Inc., 1748 Miles Court, Suite B, Merced, CA 95348",
-      "category": "Community services",
-      "description": "There is no food pickup on December 31. Merced Lao Family has paused distribution for the holidays and says it will resume on Thursday, January 14, 2027.",
-      "sourceName": "Merced Lao Family Community, Inc.",
-      "sourceUrl": "https://www.facebook.com/merced.laofamily.3/posts/pfbid0QyVBXd4j8GBuiBTBjmBd2qJ35mRXeDu4kpGNoVsfBZcdWtiUsj62wdTnVALJPTihl",
-      "timeNote": "The hours shown were the original pickup window. Please do not line up today."
-    },
-    {
-      "id": "bellevue-bowl-new-years-eve-2026-12-31",
-      "title": "New Year’s Eve Bowling Tournament at Bellevue Bowl",
-      "date": "2026-12-31",
-      "startTime": "11:00",
-      "endTime": null,
-      "city": "Atwater",
-      "location": "Bellevue Bowl, 785 Bellevue Rd, Atwater, CA",
-      "category": "Sports",
-      "description": "Adults 18 and older can bowl three no-tap games. All skill levels are welcome. Check-in starts at 10 a.m.",
-      "cost": "$25 early registration or $30 on tournament day.",
-      "sourceName": "Bellevue Bowl — public event",
-      "sourceUrl": "https://www.facebook.com/events/1144554714862736/",
-      "timeNote": "The organizer has not announced an end time."
-    },
-    {
-      "id": "bookmobile-stephen-leonard-park-2026-12-31",
-      "title": "Bookmobile — Stephen Leonard Park",
-      "date": "2026-12-31",
-      "startTime": "14:00",
-      "endTime": "16:30",
-      "city": "Merced",
-      "location": "Stephen Leonard Park, W. 6th Street & T Street, Merced, CA 95341",
-      "category": "Library & learning",
-      "description": "The county library bookmobile brings books, internet-accessible computers, Wi-Fi and programming to South Merced. Materials are available in Spanish and English.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=18663&month=11&year=2026&day=7&calType=0"
-    },
-    {
-      "id": "new-years-craft-merced-library-2026-12-31",
-      "title": "Children’s New Year’s Craft — Merced Main Library",
-      "date": "2026-12-31",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "city": "Merced",
-      "location": "Merced Main Library, Children’s Department, 2100 O Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "Children ages 0–12 can make a New Year’s craft in the Children’s Department.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20644&month=12&year=2026&day=30&calType=0"
-    },
-    {
-      "id": "teens-nintendo-switch-merced-library-2026-12-31",
-      "title": "Teens’ Nintendo Switch — Merced Main Library",
-      "date": "2026-12-31",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "city": "Merced",
-      "location": "Merced Main Library, Teens Department, 2100 O Street, Merced, CA 95340",
-      "category": "Library & learning",
-      "description": "Nintendo Switch gaming in the Teens Department for ages 12–18.",
-      "cost": "Free",
-      "sourceName": "Merced County Library",
-      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20574&month=12&year=2026&day=30&calType=0"
-    },
-    {
-      "id": "merced-marching-100-new-years-eve-bingo-2026-12-31",
-      "title": "New Year’s Eve Bingo — Merced Marching 100",
-      "date": "2026-12-31",
-      "startTime": "16:00",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Merced High School Cafeteria, 205 W Olive Avenue, Merced, CA 95348",
-      "category": "Community",
-      "description": "The Marching 100 Band Boosters host a public bingo fundraiser for the band. Players must be 18 or older.",
-      "cost": "$20 per bingo pack.",
-      "sourceName": "Merced Marching 100 Band Boosters",
-      "sourceUrl": "https://www.facebook.com/events/1470041001425966/",
-      "timeNote": "The special New Year’s Eve event starts at 4 p.m. No end time is listed."
-    },
-    {
-      "id": "west-coast-swing-beginner-lesson-2026-12-31",
-      "title": "New Year’s Eve West Coast Swing Lesson",
-      "date": "2026-12-31",
-      "startTime": "18:30",
-      "endTime": null,
-      "city": "Merced",
-      "location": "Hoffmeister Center Gym, 1920 Canal Street, Merced, CA",
-      "category": "Festivals & community",
-      "description": "Learn the basics of West Coast Swing. The hosts suggest ages 12 and up. No childcare is provided.",
-      "cost": "Free",
-      "sourceName": "Creekside Church of Merced and Central Presbyterian Church",
-      "sourceUrl": "https://www.facebook.com/events/1142143052136656/",
-      "timeNote": "The beginner lesson starts at 6:30 p.m. The hosts list separate social dancing from 8 p.m. to midnight."
     },
     {
       "title": "Merced Flea & Farmers Market",
@@ -252,8 +120,8 @@
       "city": "Merced",
       "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "Explore meditative art in a relaxed, open studio session. Check availability before visiting.",
-      "cost": "$25 plus a $0.63 service fee. Advance registration and prepayment required. Fees are nonrefundable.",
+      "description": "Explore meditative art in a relaxed studio session. The organizer’s ticket page says tickets are not on sale. Confirm availability with the studio before traveling.",
+      "cost": "Previously advertised at $25 plus a $0.63 service fee, with advance registration and nonrefundable prepayment required.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/meditative-art-experience"
     },
@@ -374,6 +242,20 @@
       "timeNote": "Check the rink’s weather updates before leaving."
     },
     {
+      "id": "petvet-atwater-community-clinic-2027-01-03",
+      "title": "Walk-In Pet Vaccination Clinic — Atwater",
+      "date": "2027-01-03",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "city": "Atwater",
+      "location": "Tractor Supply Company, 1700 Bell Lane, Atwater, CA 95301",
+      "category": "Community services",
+      "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "sourceName": "PetVet — Atwater community clinic",
+      "sourceUrl": "https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/"
+    },
+    {
       "id": "petvet-merced-community-clinic-2027-01-03",
       "title": "Walk-In Pet Vaccination Clinic — Merced",
       "date": "2027-01-03",
@@ -383,7 +265,7 @@
       "location": "Tractor Supply Company, 882 South Coffee Street, Merced, CA 95341",
       "category": "Community services",
       "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
-      "cost": "Prices vary by service. The standard rabies vaccine is $40 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
       "sourceName": "PetVet — Merced community clinic",
       "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
     },
@@ -671,6 +553,21 @@
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20633&month=1&year=2027&day=30&calType=0"
     },
     {
+      "id": "merced-college-w-basketball-fresno-2027-01-06",
+      "title": "Merced College Women’s Basketball vs. Fresno",
+      "date": "2027-01-06",
+      "startTime": "17:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College gym, 3600 M Street, Merced, CA 95348",
+      "category": "Sports",
+      "description": "The Blue Devils host Fresno in a women’s conference basketball game.",
+      "cost": "The home schedule does not list spectator admission prices. Check with Merced College Athletics for ticket details.",
+      "timeNote": "Tip-off is the posted local time. The home schedule does not give a finish time.",
+      "sourceName": "Merced College Athletics — Women’s Basketball",
+      "sourceUrl": "https://mercedcollegebluedevils.com/sports/wbkb/2026-27/schedule?eid=lkwj6tkq6aiyibgj"
+    },
+    {
       "id": "beads-banter-merced-library-2027-01-06",
       "title": "Adults’ Beads & Banter — Merced Main Library",
       "date": "2027-01-06",
@@ -697,6 +594,21 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20700&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "merced-college-m-basketball-fresno-2027-01-06",
+      "title": "Merced College Men’s Basketball vs. Fresno",
+      "date": "2027-01-06",
+      "startTime": "19:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College gym, 3600 M Street, Merced, CA 95348",
+      "category": "Sports",
+      "description": "The Blue Devils host Fresno in a men’s conference basketball game.",
+      "cost": "The home schedule does not list spectator admission prices. Check with Merced College Athletics for ticket details.",
+      "timeNote": "Tip-off is the posted local time. The home schedule does not give a finish time.",
+      "sourceName": "Merced College Athletics — Men’s Basketball",
+      "sourceUrl": "https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=d57xc8ak3j9e7gj0"
     },
     {
       "title": "Atwater Flea & Farmers Market",
@@ -1012,6 +924,20 @@
       "sourceUrl": "https://runsignup.com/Race/CA/Merced/SpeedOfLight5k10k"
     },
     {
+      "id": "earthworks-storystudio-dragons-love-tacos-2027-01-09",
+      "title": "StoryStudio — Dragons Love Tacos",
+      "date": "2027-01-09",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Make a book-inspired art project with a parent or caregiver. Best suited to ages 4–8. The studio typically uses art materials other than clay.",
+      "cost": "$20 for one child and one grown-up. Ticket sales close January 8 at 6 p.m.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/storystudio-dragons-love-tacos"
+    },
+    {
       "id": "teen-d-and-d-merced-library-2027-01-09",
       "title": "Teens’ Dungeons & Dragons — Merced Main Library",
       "date": "2027-01-09",
@@ -1126,6 +1052,21 @@
       "id": "atwater-flea-farmers-market-2027-01-10"
     },
     {
+      "id": "earthworks-clayclub-ufos-tuesday-morning-2027-01-12",
+      "title": "ClayClub — UFOs",
+      "date": "2027-01-10",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A drop-off-only clay workshop best suited to ages 4–12. Pick up the fired artwork in about four weeks.",
+      "cost": "$35 per child. Ticket sales close at 10 a.m. on January 10.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-ufos-sunday-afternoon",
+      "timeNote": "Moved from Tuesday, January 12, to Sunday, January 10, at 1 p.m."
+    },
+    {
       "id": "playhouse-merced-misery-2027-01-10",
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-10",
@@ -1198,18 +1139,18 @@
       "timeNote": "The city lists this date on its annual schedule. Check the meeting agenda before going."
     },
     {
-      "id": "earthworks-clayclub-ufos-tuesday-morning-2027-01-12",
-      "title": "ClayClub — UFOs",
+      "id": "merced-county-board-of-supervisors-2027-01-12",
+      "title": "Merced County Board of Supervisors Meeting",
       "date": "2027-01-12",
-      "startTime": "10:30",
-      "endTime": "12:00",
+      "startTime": "10:00",
+      "endTime": null,
       "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "A drop-off-only clay workshop best suited to ages 4–12. Pick up the fired artwork in about four weeks.",
-      "cost": "$35 per child. Ticket sales close at 10 p.m. on January 11.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-ufos-tuesday-morning"
+      "location": "Board Room, 3rd floor, Merced County Administration Building, 2222 M Street, Merced, CA 95340",
+      "category": "Community",
+      "description": "Attend the regular public session at 10 a.m. The earlier 9 a.m. session is closed. Check the board agenda for changes and public comment instructions.",
+      "cost": "No fee or advance registration is listed for observers.",
+      "sourceName": "Merced County Board of Supervisors",
+      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=23785"
     },
     {
       "id": "adult-coloring-atwater-library-2027-01-12",
@@ -1352,6 +1293,21 @@
       "cost": "Free. Registration is available on the college event page.",
       "sourceName": "Merced College",
       "sourceUrl": "https://www.mccd.edu/event/noncredit-offerings-workshop/"
+    },
+    {
+      "id": "usda-food-pickup-atwater-2027-01-13",
+      "title": "Free USDA Food Pickup — Atwater Baptist Church",
+      "date": "2027-01-13",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "city": "Atwater",
+      "location": "Atwater Baptist Church, 2124 First Street, Atwater, CA",
+      "category": "Community services",
+      "description": "Monthly food packages for income-eligible households. Call Merced County Food Bank at (209) 726-3663 to confirm eligibility and the site assigned to your ZIP code.",
+      "cost": "Free. Register on site with your name, address and household size and self-certify your income eligibility. No documents are required for TEFAP registration.",
+      "sourceName": "Merced County Food Bank — USDA distribution sites",
+      "sourceUrl": "https://mmcfb.org/usda-commodities-site-list/",
+      "timeNote": "The food bank lists this pickup on the second Wednesday of each month. Check for schedule changes before traveling."
     },
     {
       "id": "tiny-tales-atwater-library-2027-01-13",
@@ -1692,6 +1648,21 @@
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
     },
     {
+      "id": "usda-food-pickup-merced-2027-01-15",
+      "title": "Free USDA Food Pickup — St. Patrick’s Parish",
+      "date": "2027-01-15",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "city": "Merced",
+      "location": "St. Patrick’s Parish, 671 E Yosemite Avenue, Merced, CA",
+      "category": "Community services",
+      "description": "Monthly food packages for income-eligible households. Call Merced County Food Bank at (209) 726-3663 to confirm eligibility and the site assigned to your ZIP code.",
+      "cost": "Free. Register on site with your name, address and household size and self-certify your income eligibility. No documents are required for TEFAP registration.",
+      "sourceName": "Merced County Food Bank — USDA distribution sites",
+      "sourceUrl": "https://mmcfb.org/usda-commodities-site-list/",
+      "timeNote": "Pickup may end early if supplies run out."
+    },
+    {
       "id": "bad-art-club-merced-library-2027-01-15",
       "title": "Bad Art Club — Merced Main Library",
       "date": "2027-01-15",
@@ -1803,6 +1774,20 @@
       "cost": "Social only $10 plus a $0.25 fee. The optional earlier workshop is $15 plus a $0.38 fee. Advance registration and prepayment required. Fees are nonrefundable.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/scrap-yap-social"
+    },
+    {
+      "id": "merced-card-show-joystiq-2027-01-16",
+      "title": "Merced Card Show at Joystiq",
+      "date": "2027-01-16",
+      "startTime": "11:00",
+      "endTime": "19:00",
+      "city": "Merced",
+      "location": "Joystiq, 325 W Main Street, Merced, CA",
+      "category": "Markets & fairs",
+      "description": "Meet local trading card vendors and browse collectibles in downtown Merced. Check with the venue about youth entry.",
+      "cost": "Free admission. Purchases are optional.",
+      "sourceName": "Merced Card Show",
+      "sourceUrl": "https://www.instagram.com/mercedcardshow/p/DhTCdkVTxcK/"
     },
     {
       "id": "clc-ladies-lunch-2027-01-16",
@@ -1918,20 +1903,6 @@
       "id": "atwater-flea-farmers-market-2027-01-17"
     },
     {
-      "id": "earthworks-storystudio-a-color-of-his-own-2027-01-17",
-      "title": "StoryStudio — A Color of His Own",
-      "date": "2027-01-17",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "Make a book-inspired art project with a grown-up. Best suited to ages 4–8. Drop-off requires an emergency contact form. This session typically uses art materials other than clay.",
-      "cost": "$20 for one child and one grown-up. Ticket sales close at 6 p.m. on January 16.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/storystudio-a-color-of-his-own"
-    },
-    {
       "id": "nk-designs-handknit-throw-2027-01-17",
       "title": "Chunky Handknit Throw",
       "date": "2027-01-17",
@@ -1944,6 +1915,35 @@
       "cost": "$80 plus a $2 service fee. Optional finishing service costs extra. Advance registration and prepayment required. Fees are nonrefundable.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/chunky-handknit-throw-28"
+    },
+    {
+      "id": "earthworks-clayclub-poptart-pal-tuesday-morning-2027-01-19",
+      "title": "ClayClub — PopTart Pal",
+      "date": "2027-01-17",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A drop-off-only clay workshop best suited to ages 4–12. Pick up the fired artwork in about four weeks.",
+      "cost": "$35 per child. Ticket sales close at 10 a.m. on January 17.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-poptart-pal-sunday-afternoon",
+      "timeNote": "Moved from Tuesday, January 19, to Sunday, January 17, at 1 p.m."
+    },
+    {
+      "id": "petvet-atwater-community-clinic-2027-01-17",
+      "title": "Walk-In Pet Vaccination Clinic — Atwater",
+      "date": "2027-01-17",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "city": "Atwater",
+      "location": "Tractor Supply Company, 1700 Bell Lane, Atwater, CA 95301",
+      "category": "Community services",
+      "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "sourceName": "PetVet — Atwater community clinic",
+      "sourceUrl": "https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/"
     },
     {
       "id": "playhouse-merced-misery-2027-01-17",
@@ -1969,7 +1969,7 @@
       "location": "Tractor Supply Company, 882 South Coffee Street, Merced, CA 95341",
       "category": "Community services",
       "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
-      "cost": "Prices vary by service. The standard rabies vaccine is $40 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
       "sourceName": "PetVet — Merced community clinic",
       "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
     },
@@ -2075,20 +2075,6 @@
       "sourceUrl": "https://cec.ucmerced.edu/mlk-day-of-service-2027"
     },
     {
-      "id": "earthworks-clayclub-poptart-pal-tuesday-morning-2027-01-19",
-      "title": "ClayClub — PopTart Pal",
-      "date": "2027-01-19",
-      "startTime": "10:30",
-      "endTime": "12:00",
-      "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "A drop-off-only clay workshop best suited to ages 4–12. Pick up the fired artwork in about four weeks.",
-      "cost": "$35 per child. Ticket sales close at 10 p.m. on January 18.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-poptart-pal-tuesday-morning"
-    },
-    {
       "id": "adult-coloring-atwater-library-2027-01-19",
       "title": "Adult Coloring — Atwater Library",
       "date": "2027-01-19",
@@ -2143,6 +2129,20 @@
       "cost": "$125 for the three-session course. Register through Merced College.",
       "sourceName": "Merced College Community Education",
       "sourceUrl": "https://www.campusce.net/merced/course/course.aspx?catId=16"
+    },
+    {
+      "id": "merced-city-council-regular-meeting-2027-01-19",
+      "title": "Merced City Council Meeting",
+      "date": "2027-01-19",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "City Council Chamber, 2nd floor, Merced Civic Center, 678 W 18th Street, Merced, CA 95340",
+      "category": "Community",
+      "description": "Attend the regular Merced City Council meeting. Check the city calendar for the agenda, any changes and public comment instructions.",
+      "cost": "No fee or advance registration is listed for observers.",
+      "sourceName": "City of Merced — meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "harvest-time-perishable-food-pickup-2027-01-20",
@@ -2543,6 +2543,20 @@
       "sourceUrl": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=4s2xjdmh1qbftin2"
     },
     {
+      "id": "earthworks-t-w-een-glaze-go-2027-01-22",
+      "title": "T(w)een Glaze+Go",
+      "date": "2027-01-22",
+      "startTime": "18:00",
+      "endTime": "19:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Artists ages 10–17 choose and glaze a ceramic piece in this drop-off workshop. Pick up the fired piece about two weeks later.",
+      "cost": "$25 per participant. Ticket sales close January 22 at 5:30 p.m.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/t-w-een-glaze-go"
+    },
+    {
       "id": "mainzer-roses-n-guns-tribute-2027-01-22",
       "title": "Roses N’ Guns — Guns N’ Roses Tribute Show",
       "date": "2027-01-22",
@@ -2715,6 +2729,21 @@
       "sourceUrl": "https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=wsdgnxim2x8ya1bx"
     },
     {
+      "id": "earthworks-clayclub-gecko-glaze-tuesday-morning-2027-01-26",
+      "title": "ClayClub — Gecko & Glaze",
+      "date": "2027-01-24",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A drop-off-only clay workshop best suited to ages 4–12. Pick up the fired artwork in about four weeks.",
+      "cost": "$35 per child. Ticket sales close at 10 a.m. on January 24.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-sunday-afternoon",
+      "timeNote": "Moved from Tuesday, January 26, to Sunday, January 24, at 1 p.m."
+    },
+    {
       "id": "canine-stars-stunt-dog-show-2027-01-24",
       "title": "The Canine Stars Stunt Dog Show",
       "date": "2027-01-24",
@@ -2828,20 +2857,6 @@
       "sourceName": "City of Atwater — 2027 meeting schedule",
       "sourceUrl": "https://www.atwater.org/wp-content/uploads/2026/12/2027-Regular-Meeting-Schedule-Calendar.pdf",
       "timeNote": "The city lists this date on its annual schedule. Check the meeting agenda before going."
-    },
-    {
-      "id": "earthworks-clayclub-gecko-glaze-tuesday-morning-2027-01-26",
-      "title": "ClayClub — Gecko & Glaze",
-      "date": "2027-01-26",
-      "startTime": "10:30",
-      "endTime": "12:00",
-      "city": "Merced",
-      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
-      "category": "Arts & performances",
-      "description": "A drop-off-only clay workshop best suited to ages 4–12. Pick up the fired artwork in about four weeks.",
-      "cost": "$35 per child. Ticket sales close at 10 p.m. on January 25.",
-      "sourceName": "EarthWorks ClaySpace",
-      "sourceUrl": "https://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-tuesday-morning"
     },
     {
       "id": "adult-coloring-atwater-library-2027-01-26",
@@ -3301,6 +3316,20 @@
       "sourceUrl": "https://tickets.mercedtheatre.org/eventperformances.asp?evt=446"
     },
     {
+      "id": "merced-city-council-strategic-planning-2027-01-30",
+      "title": "Merced City Council Strategic Planning Session",
+      "date": "2027-01-30",
+      "startTime": "09:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "City Council Chamber, 2nd floor, Merced Civic Center, 678 W 18th Street, Merced, CA 95340",
+      "category": "Community",
+      "description": "The council will review town hall feedback and set priorities for city projects and services. The public may attend and observe the council discussion.",
+      "cost": "No fee or advance registration is listed for observers.",
+      "sourceName": "City of Merced — meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
+    },
+    {
       "id": "adult-makerspace-new-year-journal-atwater-library-2027-01-30",
       "title": "Adult Makerspace — New Year, New Hobby Journal — Atwater Library",
       "date": "2027-01-30",
@@ -3327,6 +3356,36 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=21728&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "atwater-takedown-the-new-year-kids-race-2027-01-30",
+      "title": "Takedown the New Year — Kids Race",
+      "date": "2027-01-30",
+      "startTime": "11:30",
+      "endTime": "11:45",
+      "city": "Atwater",
+      "location": "Buhach Colony High School, 1800 Buhach Road, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Children 10 and younger run one lap on the school track. All kids who finish receive a medal.",
+      "cost": "$16.90 online, including the listed $1.90 fee. Online registration closes January 28 at 6 p.m.",
+      "sourceName": "Buhach Colony Wrestling — RunSignup",
+      "sourceUrl": "https://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun",
+      "timeNote": "Postponed from January 2 because of weather. Packet pickup and race-day registration run from 10 to 11:30 a.m. on January 30."
+    },
+    {
+      "id": "atwater-takedown-the-new-year-5k-2027-01-30",
+      "title": "Takedown the New Year — 5K Run or Walk",
+      "date": "2027-01-30",
+      "startTime": "12:00",
+      "endTime": "13:30",
+      "city": "Atwater",
+      "location": "Buhach Colony High School, 1800 Buhach Road, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Run or walk a chip-timed 5K in support of the Buhach Colony wrestling program.",
+      "cost": "$27.50 online, including the listed $2.50 fee. Online registration closes January 28 at 6 p.m.",
+      "sourceName": "Buhach Colony Wrestling — RunSignup",
+      "sourceUrl": "https://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun",
+      "timeNote": "Postponed from January 2 because of weather. Packet pickup and race-day registration run from 10 to 11:30 a.m. on January 30."
     },
     {
       "id": "horn-photo-merced-wildlife-refuge-2027-01-30",
@@ -3413,6 +3472,92 @@
       "cost": "Everyone needs a ticket, including children. Check seat prices with the theatre. Online prices include a $3 processing fee that can be avoided at the box office.",
       "sourceName": "Merced Theatre",
       "sourceUrl": "https://tickets.mercedtheatre.org/eventperformances.asp?evt=446"
+    },
+    {
+      "title": "Atwater Flea & Farmers Market",
+      "city": "Atwater",
+      "location": "2877 Atwater Boulevard, Atwater, CA",
+      "category": "Markets",
+      "description": "Browse the outdoor market on Atwater Boulevard, rain or shine.",
+      "date": "2027-01-31",
+      "startTime": "07:00",
+      "endTime": "15:00",
+      "sourceUrl": "https://mercedatwaterflea.com/atwater-market",
+      "sourceName": "Merced/Atwater Flea & Farmers Market",
+      "timeNote": "Based on the organizer’s published weekly schedule. Check for holiday or weather changes.",
+      "cost": "Free admission. Parking is $2 per car.",
+      "id": "atwater-flea-farmers-market-2027-01-31"
+    },
+    {
+      "id": "queer-craft-meetup-merced-2027-01-31",
+      "title": "Queer Craft Meetup",
+      "date": "2027-01-31",
+      "startTime": "12:00",
+      "endTime": "14:00",
+      "city": "Merced",
+      "location": "Coffee Bandits, 309 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Bring a craft project to work on with others at this open social hosted by LGBTQ Merced. Everyone is welcome. Some supplies are provided.",
+      "cost": "The organizer lists no admission price or advance registration.",
+      "sourceName": "LGBTQ Merced",
+      "sourceUrl": "https://www.lgbtqmerced.org/events/queer-craft-meetup/"
+    },
+    {
+      "id": "merced-college-baseball-feather-river-2027-01-31",
+      "title": "Merced College Baseball vs. Feather River",
+      "date": "2027-01-31",
+      "startTime": "12:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "Merced College Baseball Field, 3600 M St, Merced, CA 95348",
+      "category": "Sports",
+      "description": "The Blue Devils host Feather River in a college baseball game.",
+      "cost": "Merced College Athletics does not list a spectator admission price for this game.",
+      "sourceName": "Merced College Athletics — Baseball",
+      "sourceUrl": "https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=ponr30n6lj98mqa8"
+    },
+    {
+      "id": "petvet-atwater-community-clinic-2027-01-31",
+      "title": "Walk-In Pet Vaccination Clinic — Atwater",
+      "date": "2027-01-31",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "city": "Atwater",
+      "location": "Tractor Supply Company, 1700 Bell Lane, Atwater, CA 95301",
+      "category": "Community services",
+      "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "sourceName": "PetVet — Atwater community clinic",
+      "sourceUrl": "https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/"
+    },
+    {
+      "id": "petvet-merced-community-clinic-2027-01-31",
+      "title": "Walk-In Pet Vaccination Clinic — Merced",
+      "date": "2027-01-31",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "city": "Merced",
+      "location": "Tractor Supply Company, 882 South Coffee Street, Merced, CA 95341",
+      "category": "Community services",
+      "description": "PetVet offers preventive care for dogs and cats. Walk-ins are seen in arrival order. Optional preregistration does not reserve a place in line. Bring vaccination records, leash dogs and bring cats in carriers.",
+      "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
+      "sourceName": "PetVet — Merced community clinic",
+      "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
+    },
+    {
+      "id": "earthworks-storystudio-a-color-of-his-own-2027-01-17",
+      "title": "StoryStudio — A Color of His Own",
+      "date": "2027-02-06",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Children and their grown-ups make a project inspired by A Color of His Own. Best suited to ages 4–8. The studio typically uses art materials other than clay.",
+      "cost": "$20 for one child and one grown-up. Ticket sales close at 6 p.m. on January 16.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/storystudio-a-color-of-his-own",
+      "timeNote": "Moved from January 17 to Saturday, February 6. The ticket page still lists a January 16 sales deadline. Confirm with the studio before booking."
     },
     {
       "title": "Nineteen Minutes Later",

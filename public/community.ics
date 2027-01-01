@@ -7,8 +7,8 @@ X-WR-CALNAME:Merced · Atwater · McSwain Community Calendar
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
 UID:courthouse-mac-at-30-exhibit-2026-10-08@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:The MAC at 30 — A Canvas of Community
 DESCRIPTION:Explore the first 30 years of the Merced Multicultural Arts Cen
  ter\, from the renovation of the former Montgomery Ward building to the ar
@@ -28,8 +28,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rink-at-castle-ice-skating-season-2026-11-22@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:The Rink at Castle — Outdoor Ice Skating Season
 DESCRIPTION:Skate outdoors at Castle Commerce Center. All skaters need a wa
  iver. Minors need a parent or guardian to complete the waiver and an adult
@@ -52,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mcswain-hatzer-family-holiday-lights-show-2026@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:McSwain Holiday Lights Show
 DESCRIPTION:See the Hatzer family’s lights synchronized to music. Tune yo
  ur car radio to 103.5 FM. The show page has directions\, videos\, and info
@@ -70,187 +70,9 @@ DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270102
 END:VEVENT
 BEGIN:VEVENT
-UID:merced-transit-december-free-fares-2026-12-01@community.gamechangersai.
- org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:Free December Fares — The Bus
-DESCRIPTION:Ride The Bus fixed routes and The Micro Bus fare-free during De
- cember. Riders already covered by an existing free-fare program should con
- tinue showing the ID required by that program.\n\nCost: Free on The Bus fi
- xed routes and The Micro Bus.\n\nCheck the route schedule for service hour
- s. Sunday schedules apply December 24 and 31. There is no service on Decem
- ber 25.\n\nSource: Merced County Transit — The Bus\nhttps://www.mercedth
- ebus.com/287/Free-Fares
-LOCATION:Participating Merced County Transit routes\, including Merced and 
- Atwater
-CATEGORIES:Community services
-URL:https://www.mercedthebus.com/287/Free-Fares
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-END:VEVENT
-BEGIN:VEVENT
-UID:atwater-flea-farmers-market-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:Canceled — Atwater Flea & Farmers Market
-DESCRIPTION:The Atwater market is closed for New Year’s Eve on December 3
- 1. It reopens here on Sunday\, January 3\, from 7 a.m. to 3 p.m.\n\nThe ho
- urs shown are the original market hours. There is no market today.\n\nSour
- ce: Merced/Atwater Flea & Farmers Market\nhttps://www.facebook.com/MercedF
- leaMarket/posts/pfbid0Fd3JaCwFkjY6DECP65UFmgTZB9Yj1MpjJRtMirhahQMY1qYv2Azp
- Z7cw6xfM6EzAl
-LOCATION:2877 Atwater Boulevard\, Atwater\, CA
-CATEGORIES:Markets
-URL:https://www.facebook.com/MercedFleaMarket/posts/pfbid0Fd3JaCwFkjY6DECP6
- 5UFmgTZB9Yj1MpjJRtMirhahQMY1qYv2AzpZ7cw6xfM6EzAl
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261231T150000Z
-DTEND:20261231T230000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:merced-lao-family-food-drive-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:Canceled — Merced Lao Family Food Drive
-DESCRIPTION:There is no food pickup on December 31. Merced Lao Family has p
- aused distribution for the holidays and says it will resume on Thursday\, 
- January 14\, 2027.\n\nThe hours shown were the original pickup window. Ple
- ase do not line up today.\n\nSource: Merced Lao Family Community\, Inc.\nh
- ttps://www.facebook.com/merced.laofamily.3/posts/pfbid0QyVBXd4j8GBuiBTBjmB
- d2qJ35mRXeDu4kpGNoVsfBZcdWtiUsj62wdTnVALJPTihl
-LOCATION:Merced Lao Family Community\, Inc.\, 1748 Miles Court\, Suite B\, 
- Merced\, CA 95348
-CATEGORIES:Community services
-URL:https://www.facebook.com/merced.laofamily.3/posts/pfbid0QyVBXd4j8GBuiBT
- BjmBd2qJ35mRXeDu4kpGNoVsfBZcdWtiUsj62wdTnVALJPTihl
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261231T163000Z
-DTEND:20261231T193000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:bellevue-bowl-new-years-eve-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:New Year’s Eve Bowling Tournament at Bellevue Bowl
-DESCRIPTION:Adults 18 and older can bowl three no-tap games. All skill leve
- ls are welcome. Check-in starts at 10 a.m.\n\nCost: $25 early registration
-  or $30 on tournament day.\n\nThe organizer has not announced an end time.
- \n\nEnd time not published\; confirm with the organizer.\n\nSource: Bellev
- ue Bowl — public event\nhttps://www.facebook.com/events/1144554714862736
- /
-LOCATION:Bellevue Bowl\, 785 Bellevue Rd\, Atwater\, CA
-CATEGORIES:Sports
-URL:https://www.facebook.com/events/1144554714862736/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261231T190000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:bookmobile-stephen-leonard-park-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:Bookmobile — Stephen Leonard Park
-DESCRIPTION:The county library bookmobile brings books\, internet-accessibl
- e computers\, Wi-Fi and programming to South Merced. Materials are availab
- le in Spanish and English.\n\nCost: Free\n\nSource: Merced County Library\
- nhttps://www.countyofmerced.com/Calendar.aspx?EID=18663&month=11&year=2026
- &day=7&calType=0
-LOCATION:Stephen Leonard Park\, W. 6th Street & T Street\, Merced\, CA 9534
- 1
-CATEGORIES:Library & learning
-URL:https://www.countyofmerced.com/Calendar.aspx?EID=18663&month=11&year=20
- 26&day=7&calType=0
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261231T220000Z
-DTEND:20270101T003000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:new-years-craft-merced-library-2026-12-31@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:Children’s New Year’s Craft — Merced Main Library
-DESCRIPTION:Children ages 0–12 can make a New Year’s craft in the Child
- ren’s Department.\n\nCost: Free\n\nSource: Merced County Library\nhttps:
- //www.countyofmerced.com/Calendar.aspx?EID=20644&month=12&year=2026&day=30
- &calType=0
-LOCATION:Merced Main Library\, Children’s Department\, 2100 O Street\, Me
- rced\, CA 95340
-CATEGORIES:Library & learning
-URL:https://www.countyofmerced.com/Calendar.aspx?EID=20644&month=12&year=20
- 26&day=30&calType=0
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20261231T220000Z
-DTEND:20270101T000000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:merced-marching-100-new-years-eve-bingo-2026-12-31@community.gamechange
- rsai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:New Year’s Eve Bingo — Merced Marching 100
-DESCRIPTION:The Marching 100 Band Boosters host a public bingo fundraiser f
- or the band. Players must be 18 or older.\n\nCost: $20 per bingo pack.\n\n
- The special New Year’s Eve event starts at 4 p.m. No end time is listed.
- \n\nEnd time not published\; confirm with the organizer.\n\nSource: Merced
-  Marching 100 Band Boosters\nhttps://www.facebook.com/events/1470041001425
- 966/
-LOCATION:Merced High School Cafeteria\, 205 W Olive Avenue\, Merced\, CA 95
- 348
-CATEGORIES:Community
-URL:https://www.facebook.com/events/1470041001425966/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20270101T000000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:teens-nintendo-switch-merced-library-2026-12-31@community.gamechangersa
- i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:Teens’ Nintendo Switch — Merced Main Library
-DESCRIPTION:Nintendo Switch gaming in the Teens Department for ages 12–18
- .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
- ed.com/Calendar.aspx?EID=20574&month=12&year=2026&day=30&calType=0
-LOCATION:Merced Main Library\, Teens Department\, 2100 O Street\, Merced\, 
- CA 95340
-CATEGORIES:Library & learning
-URL:https://www.countyofmerced.com/Calendar.aspx?EID=20574&month=12&year=20
- 26&day=30&calType=0
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20270101T000000Z
-DTEND:20270101T010000Z
-END:VEVENT
-BEGIN:VEVENT
-UID:west-coast-swing-beginner-lesson-2026-12-31@community.gamechangersai.or
- g
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:New Year’s Eve West Coast Swing Lesson
-DESCRIPTION:Learn the basics of West Coast Swing. The hosts suggest ages 12
-  and up. No childcare is provided.\n\nCost: Free\n\nThe beginner lesson st
- arts at 6:30 p.m. The hosts list separate social dancing from 8 p.m. to mi
- dnight.\n\nEnd time not published\; confirm with the organizer.\n\nSource:
-  Creekside Church of Merced and Central Presbyterian Church\nhttps://www.f
- acebook.com/events/1142143052136656/
-LOCATION:Hoffmeister Center Gym\, 1920 Canal Street\, Merced\, CA
-CATEGORIES:Festivals & community
-URL:https://www.facebook.com/events/1142143052136656/
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20270101T023000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:merced-flea-farmers-market-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Shop the Saturday flea and farmers market on G Street in Merced
  .\n\nCost: $1 admission. Children 10 and under enter free. Free parking.\n
@@ -269,8 +91,8 @@ DTEND:20270102T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:learn-to-play-hockey-castle-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Learn to Play Hockey at The Rink at Castle
 DESCRIPTION:Beginner ice hockey lesson with a chance to play a scrimmage. S
  pace is limited. Sign up for the specific session with the rink.\n\nCost: 
@@ -292,8 +114,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:home-depot-merced-claw-machine-bank-2027-01-02@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Kids Workshop — Build a Claw Machine Bank
 DESCRIPTION:Build a wooden bank with a moving claw. The workshop is designe
  d for ages 5–12. A parent or guardian should come along to help.\n\nCost
@@ -310,8 +132,8 @@ DTEND:20270102T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:coloring-corner-atwater-library-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Coloring Corner — Atwater Library
 DESCRIPTION:The library’s all-day coloring activity is for children ages 
  6–11.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.county
@@ -327,14 +149,16 @@ DTEND:20270103T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nk-designs-meditative-art-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Meditative Art Experience
-DESCRIPTION:Explore meditative art in a relaxed\, open studio session. Chec
- k availability before visiting.\n\nCost: $25 plus a $0.63 service fee. Adv
- ance registration and prepayment required. Fees are nonrefundable.\n\nEnd 
- time not published\; confirm with the organizer.\n\nSource: NK Designs & G
- ifts\nhttps://www.nkdesignsgifts.com/events/meditative-art-experience
+DESCRIPTION:Explore meditative art in a relaxed studio session. The organiz
+ er’s ticket page says tickets are not on sale. Confirm availability with
+  the studio before traveling.\n\nCost: Previously advertised at $25 plus a
+  $0.63 service fee\, with advance registration and nonrefundable prepaymen
+ t required.\n\nEnd time not published\; confirm with the organizer.\n\nSou
+ rce: NK Designs & Gifts\nhttps://www.nkdesignsgifts.com/events/meditative-
+ art-experience
 LOCATION:NK Designs & Gifts\, 2836 G Street\, Merced\, CA 95340
 CATEGORIES:Arts & performances
 URL:https://www.nkdesignsgifts.com/events/meditative-art-experience
@@ -344,8 +168,8 @@ DTSTART:20270102T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:for-local-communities-diapers-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Free Diaper Pickup — House of Prayer
 DESCRIPTION:Bring valid ID and a Medi-Cal card for diapers. The separate fo
  od distribution starts here at 2 p.m. and does not require either document
@@ -364,8 +188,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uc-merced-basketball-doubleheader-2027-01-02@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:UC Merced Basketball Doubleheader vs. Cal State Dominguez Hills
 DESCRIPTION:The women tip off at 1 p.m. and the men at 3 p.m. Spectator par
  king is in the Bellevue Lot.\n\nCost: Children 12 and under are free. The 
@@ -387,8 +211,8 @@ DTEND:20270103T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:for-local-communities-food-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Free Food Pickup — House of Prayer
 DESCRIPTION:Everyone is welcome to pick up food. No ID or Medi-Cal card is 
  needed for food. The organizer also offers phone assistance with separate 
@@ -408,8 +232,8 @@ DTSTART:20270102T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:needleful-things-merced-library-2027-01-02@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Needleful Things — Merced Main Library
 DESCRIPTION:Join the library’s Needleful Things group in the Gracey Meeti
  ng Room. Ages 18+.\n\nCost: Free\n\nSource: Merced County Library\nhttps:/
@@ -428,8 +252,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-sober-social-handbuilt-mugs-2027-01-02@community.gamechanger
  sai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Sober Social — Handbuilt Mugs
 DESCRIPTION:Handbuild a clay mug at an alcohol-free workshop with nonalcoho
  lic drinks and light snacks. The studio fires the mugs for later pickup.\n
@@ -447,8 +271,8 @@ DTEND:20270103T043000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -466,8 +290,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:atwater-first-baptist-youth-bake-sale-2027-01-03@community.gamechangers
  ai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Youth Bake Sale at First Baptist Church of Atwater
 DESCRIPTION:Buy cookies\, brownies or cupcakes to support youth winter camp
  .\n\nCost: Baked goods for sale. The organizer has not listed individual p
@@ -484,8 +308,8 @@ DTSTART:20270103T191500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-at-the-rink-at-castle-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Free Chess at The Rink at Castle
 DESCRIPTION:Play chess with the Chess Club of Merced. Players of all ages a
  nd skill levels are welcome. Boards are provided.\n\nCost: Chess is free. 
@@ -503,14 +327,35 @@ DTSTART:20270103T210000Z
 DTEND:20270104T000000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:petvet-atwater-community-clinic-2027-01-03@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Walk-In Pet Vaccination Clinic — Atwater
+DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
+ een in arrival order. Optional preregistration does not reserve a place in
+  line. Bring vaccination records\, leash dogs and bring cats in carriers.\
+ n\nCost: Prices vary by service. The standard rabies vaccine is $41 à la 
+ carte. A $6 medical disposal fee applies per pet and tests have a $1 labor
+ atory fee. Boosters cost extra.\n\nSource: PetVet — Atwater community cl
+ inic\nhttps://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/17
+ 89/
+LOCATION:Tractor Supply Company\, 1700 Bell Lane\, Atwater\, CA 95301
+CATEGORIES:Community services
+URL:https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270103T213000Z
+DTEND:20270103T230000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:petvet-merced-community-clinic-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Walk-In Pet Vaccination Clinic — Merced
 DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
  een in arrival order. Optional preregistration does not reserve a place in
   line. Bring vaccination records\, leash dogs and bring cats in carriers.\
- n\nCost: Prices vary by service. The standard rabies vaccine is $40 à la 
+ n\nCost: Prices vary by service. The standard rabies vaccine is $41 à la 
  carte. A $6 medical disposal fee applies per pet and tests have a $1 labor
  atory fee. Boosters cost extra.\n\nSource: PetVet — Merced community cli
  nic\nhttps://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/587
@@ -526,8 +371,8 @@ DTEND:20270104T013000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-paint-party-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Summit Kids Paint Party
 DESCRIPTION:Children of all ages can paint together while the adult bowl-pa
  inting event takes place on campus. The kids program has a separate signup
@@ -545,8 +390,8 @@ DTEND:20270104T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:paint-for-a-purpose-2027-01-03@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Paint for a Purpose
 DESCRIPTION:Paint bowls for an upcoming Merced Community Action Agency soup
   fundraiser. Snacks are provided. A separately registered kids painting ac
@@ -565,8 +410,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-04@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -588,8 +433,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:atwater-aerobic-dancerzise-january-2027-01-04@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Aerobic Dancerzise — January Session Begins
 DESCRIPTION:Join an all-ages\, low-impact dance fitness class. The city ope
  ns registration January 1 for up to 35 participants. Use a computer for in
@@ -609,8 +454,8 @@ DTEND:20270104T173000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:big-blue-blocks-merced-library-2027-01-04@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Big Blue Blocks Building Fun — Merced Main Library
 DESCRIPTION:Children ages 0–12 can build with the library’s big blue bl
  ocks.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyof
@@ -627,8 +472,8 @@ DTEND:20270105T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:teens-movie-merced-library-2027-01-04@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Movie — Merced Main Library
 DESCRIPTION:A movie program in the Teens Department for ages 12–18.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -646,8 +491,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-city-council-regular-meeting-2027-01-04@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced City Council Meeting
 DESCRIPTION:The regular public meeting starts at 6 p.m. Spanish and Hmong i
  nterpretation is available. To speak\, obtain a speaker card or submit an 
@@ -667,8 +512,8 @@ DTSTART:20270105T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nk-designs-business-social-2027-01-04@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Small Business Social
 DESCRIPTION:Meet other local business owners\, discuss ideas and bring busi
  ness cards for networking.\n\nCost: $15 plus a $0.38 service fee. Advance 
@@ -686,8 +531,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-county-board-of-supervisors-2027-01-05@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced County Board of Supervisors Meeting
 DESCRIPTION:Attend the regular public session. The earlier 8:30 a.m. sessio
  n is closed. Check the board agenda for changes and public comment instruc
@@ -705,8 +550,8 @@ DTSTART:20270105T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-05@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:A coloring session for adults ages 18 and up.\n\nCost: Free\n\n
  Source: Merced County Library\nhttps://www.countyofmerced.com/Calendar.asp
@@ -723,8 +568,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sensory-playgroup-atwater-library-2027-01-05@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Sensory Playgroup — Atwater Library
 DESCRIPTION:Sensory play for babies and toddlers ages 0–2.\n\nCost: Free\
  n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calendar.
@@ -740,8 +585,8 @@ DTEND:20270105T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:south-merced-center-agtec-2027-01-05@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:AgTEC Information Session
 DESCRIPTION:Explore training in agricultural technology\, including precisi
  on farming and food safety.\n\nCost: Free. No registration required.\n\nSo
@@ -758,8 +603,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teen-3d-bookmark-painting-merced-library-2027-01-05@community.gamechang
  ersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ 3D Bookmark Painting — Merced Main Library
 DESCRIPTION:Paint a three-dimensional bookmark in the Teens Department. Age
  s 12–18.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.cou
@@ -777,8 +622,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-design-your-destiny-2027-01-05@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Design Your Destiny — Session 1 of 3
 DESCRIPTION:Part of a three-Tuesday course on setting goals. Participants m
  ake a vision board and plan practical steps toward their goals.\n\nCost: $
@@ -797,8 +642,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-06@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -819,8 +664,8 @@ DTEND;VALUE=DATE:20270107
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-atwater-library-2027-01-06@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Atwater Library
 DESCRIPTION:Stories\, music and fingerplays for ages 3–6 with an adult ca
  regiver\, followed by Stay & Play at 11 a.m.\n\nCost: Free\n\nSource: Merc
@@ -837,8 +682,8 @@ DTEND:20270106T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-merced-library-2027-01-06@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read Story Time — Merced Main Library
 DESCRIPTION:Stories\, songs and lap bounces for ages 0–2 with an adult ca
  regiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSource: Merced Cou
@@ -856,8 +701,8 @@ DTEND:20270106T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:south-merced-center-application-2027-01-06@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:College Application Workshop
 DESCRIPTION:Get help completing the California Community Colleges applicati
  on. First-time and returning applicants are welcome.\n\nCost: Free. Regist
@@ -874,8 +719,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-science-engineering-biology-2027-01-06@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Science and Engineering Academy — January Biology Series
 DESCRIPTION:Children ages 8–13 explore biology through hands-on experimen
  ts. One ticket covers the four Wednesday classes on January 6\, 13\, 20 an
@@ -894,8 +739,8 @@ DTEND:20270107T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:makerspace-merced-library-2027-01-06@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Makerspace — Merced Main Library
 DESCRIPTION:A makerspace session for teens ages 12–18.\n\nCost: Free\n\nS
  ource: Merced County Library\nhttps://www.countyofmerced.com/Calendar.aspx
@@ -911,9 +756,30 @@ DTSTART:20270107T010000Z
 DTEND:20270107T030000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-college-w-basketball-fresno-2027-01-06@community.gamechangersai.
+ org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced College Women’s Basketball vs. Fresno
+DESCRIPTION:The Blue Devils host Fresno in a women’s conference basketbal
+ l game.\n\nCost: The home schedule does not list spectator admission price
+ s. Check with Merced College Athletics for ticket details.\n\nTip-off is t
+ he posted local time. The home schedule does not give a finish time.\n\nEn
+ d time not published\; confirm with the organizer.\n\nSource: Merced Colle
+ ge Athletics — Women’s Basketball\nhttps://mercedcollegebluedevils.com
+ /sports/wbkb/2026-27/schedule?eid=lkwj6tkq6aiyibgj
+LOCATION:Merced College gym\, 3600 M Street\, Merced\, CA 95348
+CATEGORIES:Sports
+URL:https://mercedcollegebluedevils.com/sports/wbkb/2026-27/schedule?eid=lk
+ wj6tkq6aiyibgj
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270107T010000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:beads-banter-merced-library-2027-01-06@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults’ Beads & Banter — Merced Main Library
 DESCRIPTION:Meet other adults for beading and conversation. Ages 18+.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -930,8 +796,8 @@ DTEND:20270107T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-club-merced-library-2027-01-06@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Chess Club — Merced Main Library
 DESCRIPTION:Meet other chess players for casual games in the Gracey Meeting
   Room.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyo
@@ -947,9 +813,30 @@ DTSTART:20270107T013000Z
 DTEND:20270107T033000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-college-m-basketball-fresno-2027-01-06@community.gamechangersai.
+ org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced College Men’s Basketball vs. Fresno
+DESCRIPTION:The Blue Devils host Fresno in a men’s conference basketball 
+ game.\n\nCost: The home schedule does not list spectator admission prices.
+  Check with Merced College Athletics for ticket details.\n\nTip-off is the
+  posted local time. The home schedule does not give a finish time.\n\nEnd 
+ time not published\; confirm with the organizer.\n\nSource: Merced College
+  Athletics — Men’s Basketball\nhttps://mercedcollegebluedevils.com/spo
+ rts/mbkb/2026-27/schedule?eid=d57xc8ak3j9e7gj0
+LOCATION:Merced College gym\, 3600 M Street\, Merced\, CA 95348
+CATEGORIES:Sports
+URL:https://mercedcollegebluedevils.com/sports/mbkb/2026-27/schedule?eid=d5
+ 7xc8ak3j9e7gj0
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270107T030000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -966,8 +853,8 @@ DTEND:20270107T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:free-food-umc-merced-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Free Food Distribution — United Methodist Church of Merced
 DESCRIPTION:Pick up free food behind the United Methodist Church of Merced.
   The pantry starts at 9:30 a.m.\, rain or shine.\n\nCost: Free\n\nThere is
@@ -988,8 +875,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spanish-bilingual-story-time-merced-library-2027-01-07@community.gamech
  angersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Spanish Bilingual Story Time — Merced Main Library
 DESCRIPTION:Stories in Spanish and English\, music and fingerplays for ages
   3–6 with an adult caregiver. Crafts start at 11 a.m. Cuentos en españo
@@ -1008,8 +895,8 @@ DTEND:20270107T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-atwater-library-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read — Atwater Library
 DESCRIPTION:Stories\, lap bounces\, music and fingerplays for ages 0–2 wi
  th an adult caregiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSour
@@ -1026,8 +913,8 @@ DTEND:20270107T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:Coloring time for adults.\n\nCost: Free\n\nSource: Merced Count
  y Library\nhttps://www.countyofmerced.com/Calendar.aspx?EID=21621&month=1&
@@ -1043,8 +930,8 @@ DTEND:20270107T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bookmobile-stephen-leonard-park-2027-01-07@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bookmobile — Stephen Leonard Park
 DESCRIPTION:Borrow books in English or Spanish and use computers and Wi-Fi 
  on the county library’s mobile stop in South Merced.\n\nCost: Free\n\nSo
@@ -1063,8 +950,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teens-nintendo-switch-merced-library-2027-01-07@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Nintendo Switch — Merced Main Library
 DESCRIPTION:Nintendo Switch gaming in the Teens Department for ages 12–18
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -1082,8 +969,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-08@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -1105,8 +992,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conversation-circles-merced-library-2027-01-08@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Conversation Circles — English Practice — Merced Main Library
 DESCRIPTION:Practice everyday English over free coffee. All levels are welc
  ome. No registration needed. Practica inglés con café gratis. Todos los 
@@ -1125,8 +1012,8 @@ DTEND:20270108T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-merced-library-2027-01-08@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Merced Main Library
 DESCRIPTION:Picture books\, songs and fingerplays for ages 3–6 with an ad
  ult caregiver. Craft time starts at 11 a.m.\n\nCost: Free\n\nSource: Merce
@@ -1144,8 +1031,8 @@ DTEND:20270108T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:crochet-club-merced-library-2027-01-08@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults’ Crochet Club — Merced Main Library
 DESCRIPTION:Join other adults for an afternoon of crochet. Ages 18+.\n\nCos
  t: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/C
@@ -1162,8 +1049,8 @@ DTEND:20270109T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:lego-time-atwater-library-2027-01-08@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Family LEGO Time — Atwater Library
 DESCRIPTION:A family building session for children of all ages.\n\nCost: Fr
  ee\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calend
@@ -1180,8 +1067,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-family-movie-night-super-mario-galaxy-2027-01-08@community.g
  amechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Family Movie Night — Super Mario Galaxy
 DESCRIPTION:Decorate a ceramic piece to take home that evening. Popcorn and
   hot chocolate are included. All ages are welcome. Children under 10 must 
@@ -1200,8 +1087,8 @@ DTEND:20270109T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:playhouse-merced-misery-2027-01-08@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Misery at Playhouse Merced
 DESCRIPTION:A novelist wakes up in the home of an obsessive fan in this sta
  ge adaptation of Stephen King’s thriller. Playhouse Merced rates the pro
@@ -1219,8 +1106,8 @@ DTSTART:20270109T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:gateway-merced-mens-breakfast-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Men’s Breakfast at Gateway Church
 DESCRIPTION:Gateway invites men to breakfast in the gym. Friends and family
   members attending as guests should be 14 or older. Optional prayer starts
@@ -1238,8 +1125,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-certified-farmers-market-reopening-2027-01-09@community.gamechan
  gersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced Certified Farmers’ Market Reopening
 DESCRIPTION:The downtown certified market reopens after its holiday break. 
  Local growers sell produce\, nuts\, meat and eggs.\n\nCost: No admission f
@@ -1258,8 +1145,8 @@ DTEND:20270109T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-flea-farmers-market-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
   free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
@@ -1276,8 +1163,8 @@ DTEND:20270109T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:summit-refresh-day-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Summit Kids Refresh Day
 DESCRIPTION:Help clean\, organize\, paint or decorate the children’s mini
  stry rooms at Summit Church. Volunteers of all skill levels can join for p
@@ -1295,8 +1182,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adult-makerspace-twilight-forest-atwater-library-2027-01-09@community.g
  amechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Makerspace — Twilight Forest Display — Atwater Library
 DESCRIPTION:Make a twilight forest display in this makerspace session for a
  ges 18+.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.count
@@ -1312,8 +1199,8 @@ DTEND:20270109T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:coloring-corner-atwater-library-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Coloring Corner — Atwater Library
 DESCRIPTION:The library’s all-day coloring activity is for children ages 
  6–11.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.county
@@ -1330,8 +1217,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-paper-bag-alchemy-2027-01-09@community.gamechangersai.or
  g
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Paper Bag Alchemy — Faux-Leather Journal
 DESCRIPTION:Make a journal from paper grocery bags using texturing and book
  making techniques.\n\nCost: $45. Registration through Merced College.\n\nS
@@ -1348,8 +1235,8 @@ DTEND:20270109T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speed-of-light-merced-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Speed of Light 5K & 10K
 DESCRIPTION:Run\, jog or walk in this community fundraiser at Fahrens Park.
   Both distances start at 10 a.m. A timed bib and finisher medal are includ
@@ -1366,9 +1253,29 @@ CLASS:PUBLIC
 DTSTART:20270109T180000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:earthworks-storystudio-dragons-love-tacos-2027-01-09@community.gamechan
+ gersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:StoryStudio — Dragons Love Tacos
+DESCRIPTION:Make a book-inspired art project with a parent or caregiver. Be
+ st suited to ages 4–8. The studio typically uses art materials other tha
+ n clay.\n\nCost: $20 for one child and one grown-up. Ticket sales close Ja
+ nuary 8 at 6 p.m.\n\nSource: EarthWorks ClaySpace\nhttps://www.earthworksc
+ layspace.com/event-details/storystudio-dragons-love-tacos
+LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/storystudio-dragons-l
+ ove-tacos
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270109T183000Z
+DTEND:20270109T193000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:teen-d-and-d-merced-library-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Dungeons & Dragons — Merced Main Library
 DESCRIPTION:Dungeons & Dragons for ages 12–18 in the Teens Department.\n\
  nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.c
@@ -1385,8 +1292,8 @@ DTEND:20270110T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:snowflake-crafts-merced-library-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Snowflake Crafts — Merced Main Library
 DESCRIPTION:Make snowflake crafts in the Children’s Department. Ages 6–
  11.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofme
@@ -1403,8 +1310,8 @@ DTEND:20270110T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:improv-club-merced-library-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults’ Improv Club — Merced Main Library
 DESCRIPTION:Try improvisation with the library’s adult group. Ages 18+.\n
  \nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.
@@ -1422,8 +1329,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-m-basketball-porterville-2027-01-09@community.gamechange
  rsai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Men’s Basketball vs. Porterville
 DESCRIPTION:The Blue Devils host Porterville College in a men’s conferenc
  e basketball game.\n\nCost: The home schedule does not list spectator admi
@@ -1442,8 +1349,8 @@ DTSTART:20270110T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-take-a-spin-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Take a Spin — Pottery Wheel Lesson
 DESCRIPTION:Try the pottery wheel with a demonstration and individual instr
  uction. For ages 14 and up. Finished work is ready for pickup in about fou
@@ -1460,8 +1367,8 @@ DTEND:20270110T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mainzer-linkin-park-experience-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:The Linkin Park Experience — A Live Tribute to Linkin Park
 DESCRIPTION:All ages are welcome at this live tribute concert. Doors open a
  t 6 p.m. Contact the Mainzer about accessible seating.\n\nCost: $15–$90\
@@ -1477,8 +1384,8 @@ DTEND:20270110T050000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:playhouse-merced-misery-2027-01-09@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Misery at Playhouse Merced
 DESCRIPTION:A novelist wakes up in the home of an obsessive fan in this sta
  ge adaptation of Stephen King’s thriller. Playhouse Merced rates the pro
@@ -1496,8 +1403,8 @@ DTSTART:20270110T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-10@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -1513,9 +1420,29 @@ DTSTART:20270110T150000Z
 DTEND:20270110T230000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:earthworks-clayclub-ufos-tuesday-morning-2027-01-12@community.gamechang
+ ersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:ClayClub — UFOs
+DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
+ up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
+ ales close at 10 a.m. on January 10.\n\nMoved from Tuesday\, January 12\, 
+ to Sunday\, January 10\, at 1 p.m.\n\nSource: EarthWorks ClaySpace\nhttps:
+ //www.earthworksclayspace.com/event-details/clayclub-ufos-sunday-afternoon
+LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/clayclub-ufos-sunday-
+ afternoon
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270110T210000Z
+DTEND:20270110T223000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:playhouse-merced-misery-2027-01-10@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Misery at Playhouse Merced
 DESCRIPTION:A novelist wakes up in the home of an obsessive fan in this sta
  ge adaptation of Stephen King’s thriller. Playhouse Merced rates the pro
@@ -1533,8 +1460,8 @@ DTSTART:20270110T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:clc-art-of-marriage-opening-2027-01-10@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:The Art of Marriage — Opening Session
 DESCRIPTION:The first session of a six-week course on communication and rel
  ationships. Everyone is welcome\, including people who are single\, engage
@@ -1555,8 +1482,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-11@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -1577,8 +1504,8 @@ DTEND;VALUE=DATE:20270112
 END:VEVENT
 BEGIN:VEVENT
 UID:teens-movie-merced-library-2027-01-11@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Movie — Merced Main Library
 DESCRIPTION:A movie program in the Teens Department for ages 12–18.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -1595,8 +1522,8 @@ DTEND:20270112T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-city-council-2027-01-11@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater City Council Meeting
 DESCRIPTION:Regular public meeting of the Atwater City Council. The council
   asks speakers to complete a speaker card.\n\nCost: No admission fee is li
@@ -1615,29 +1542,29 @@ CLASS:PUBLIC
 DTSTART:20270112T020000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:earthworks-clayclub-ufos-tuesday-morning-2027-01-12@community.gamechang
- ersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:ClayClub — UFOs
-DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
- up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
- ales close at 10 p.m. on January 11.\n\nSource: EarthWorks ClaySpace\nhttp
- s://www.earthworksclayspace.com/event-details/clayclub-ufos-tuesday-mornin
- g
-LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://www.earthworksclayspace.com/event-details/clayclub-ufos-tuesday
- -morning
+UID:merced-county-board-of-supervisors-2027-01-12@community.gamechangersai.
+ org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced County Board of Supervisors Meeting
+DESCRIPTION:Attend the regular public session at 10 a.m. The earlier 9 a.m.
+  session is closed. Check the board agenda for changes and public comment 
+ instructions.\n\nCost: No fee or advance registration is listed for observ
+ ers.\n\nEnd time not published\; confirm with the organizer.\n\nSource: Me
+ rced County Board of Supervisors\nhttps://www.countyofmerced.com/Calendar.
+ aspx?EID=23785
+LOCATION:Board Room\, 3rd floor\, Merced County Administration Building\, 2
+ 222 M Street\, Merced\, CA 95340
+CATEGORIES:Community
+URL:https://www.countyofmerced.com/Calendar.aspx?EID=23785
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
-DTSTART:20270112T183000Z
-DTEND:20270112T200000Z
+DTSTART:20270112T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-12@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:A coloring session for adults ages 18 and up.\n\nCost: Free\n\n
  Source: Merced County Library\nhttps://www.countyofmerced.com/Calendar.asp
@@ -1654,8 +1581,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sensory-playgroup-atwater-library-2027-01-12@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Sensory Playgroup — Atwater Library
 DESCRIPTION:Sensory play for babies and toddlers ages 0–2.\n\nCost: Free\
  n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calendar.
@@ -1672,8 +1599,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-young-artist-drop-in-2027-01-12@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Young Artist Academy — Drop-In Art Class
 DESCRIPTION:A one-day drop-off art program at Kids Discovery Station.\n\nCo
  st: $15 for a single session. Tickets are available from Kids Discovery St
@@ -1693,8 +1620,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chompsaw-freestyle-merced-library-2027-01-12@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Chompsaw Freestyle — Merced Main Library
 DESCRIPTION:A Chompsaw craft session in the Children’s Department for age
  s 6–11.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.coun
@@ -1712,8 +1639,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teens-sewing-tutorial-merced-library-2027-01-12@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Sewing Tutorial — Merced Main Library
 DESCRIPTION:A sewing tutorial for ages 12–18.\n\nCost: Free\n\nSource: Me
  rced County Library\nhttps://www.countyofmerced.com/Calendar.aspx?EID=2063
@@ -1731,8 +1658,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-design-your-destiny-2027-01-12@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Design Your Destiny — Session 2 of 3
 DESCRIPTION:Part of a three-Tuesday course on setting goals. Participants m
  ake a vision board and plan practical steps toward their goals.\n\nCost: $
@@ -1750,8 +1677,8 @@ DTEND:20270113T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tabletop-rpgs-merced-library-2027-01-12@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tabletop Role-Playing Games — Merced Main Library
 DESCRIPTION:Join a tabletop role-playing session for ages 18 and older.\n\n
  Cost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.co
@@ -1769,8 +1696,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-city-council-town-hall-rivera-2027-01-12@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced City Council Town Hall — Rivera Middle School
 DESCRIPTION:Meet City Council members and staff\, ask questions about city 
  services and share priorities for the coming budget year. All residents ar
@@ -1790,8 +1717,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-13@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -1812,8 +1739,8 @@ DTEND;VALUE=DATE:20270114
 END:VEVENT
 BEGIN:VEVENT
 UID:south-merced-center-noncredit-2027-01-13@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Noncredit Programs Workshop
 DESCRIPTION:Learn about GED preparation\, English as a second language and 
  citizenship classes.\n\nCost: Free. Registration is available on the colle
@@ -1828,9 +1755,30 @@ DTSTART:20270113T170000Z
 DTEND:20270113T180000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:usda-food-pickup-atwater-2027-01-13@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Free USDA Food Pickup — Atwater Baptist Church
+DESCRIPTION:Monthly food packages for income-eligible households. Call Merc
+ ed County Food Bank at (209) 726-3663 to confirm eligibility and the site 
+ assigned to your ZIP code.\n\nCost: Free. Register on site with your name\
+ , address and household size and self-certify your income eligibility. No 
+ documents are required for TEFAP registration.\n\nThe food bank lists this
+  pickup on the second Wednesday of each month. Check for schedule changes 
+ before traveling.\n\nSource: Merced County Food Bank — USDA distribution
+  sites\nhttps://mmcfb.org/usda-commodities-site-list/
+LOCATION:Atwater Baptist Church\, 2124 First Street\, Atwater\, CA
+CATEGORIES:Community services
+URL:https://mmcfb.org/usda-commodities-site-list/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:tiny-tales-atwater-library-2027-01-13@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Atwater Library
 DESCRIPTION:Stories\, music and fingerplays for ages 3–6 with an adult ca
  regiver\, followed by Stay & Play at 11 a.m.\n\nCost: Free\n\nSource: Merc
@@ -1847,8 +1795,8 @@ DTEND:20270113T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-merced-library-2027-01-13@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read Story Time — Merced Main Library
 DESCRIPTION:Stories\, songs and lap bounces for ages 0–2 with an adult ca
  regiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSource: Merced Cou
@@ -1866,8 +1814,8 @@ DTEND:20270113T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:central-valley-pace-lunch-learn-2027-01-13@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Central Valley PACE Lunch & Learn
 DESCRIPTION:Learn about services for older adults\, meet the team and tour 
  the center. The information session includes lunch.\n\nCost: Free with reg
@@ -1886,8 +1834,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-science-engineering-biology-2027-01-13@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Science and Engineering Academy — January Biology Series\, Sessio
  n 2
 DESCRIPTION:Second class in the four-Wednesday biology series for ages 8–
@@ -1906,8 +1854,8 @@ DTEND:20270114T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-game-night-merced-library-2027-01-13@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults: Game Night — Merced Main Library
 DESCRIPTION:Play tabletop games with the Central Valley Tabletop Community.
   The library lists Dungeons & Dragons\, Magic: The Gathering and Settlers 
@@ -1927,8 +1875,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teen-crochet-club-merced-library-2027-01-13@community.gamechangersai.or
  g
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Crochet Club — Merced Main Library
 DESCRIPTION:Join other teens for an evening of crochet. Ages 12–18.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -1946,8 +1894,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-mystery-mentor-experience-2027-01-13@community.gamechang
  ersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Mystery Mentor Experience
 DESCRIPTION:Meet a mentor over a shared meal. Participants complete a surve
  y before the event so the college can match them by interests.\n\nCost: $4
@@ -1964,8 +1912,8 @@ DTEND:20270114T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -1983,8 +1931,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-food-box-distribution-2027-01-14@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Drive-Through Food Box Distribution
 DESCRIPTION:Drive through for a food box while supplies last. Bring ID show
  ing your address.\n\nCost: No charge is listed on the organizer’s distri
@@ -2002,8 +1950,8 @@ DTEND:20270114T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-lao-family-food-drive-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Free Food Drive — Merced Lao Family
 DESCRIPTION:Pick up groceries from Merced Lao Family and the Merced County 
  Food Bank. Join the drive-through line behind the building. Food selection
@@ -2025,8 +1973,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spanish-bilingual-story-time-merced-library-2027-01-14@community.gamech
  angersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Spanish Bilingual Story Time — Merced Main Library
 DESCRIPTION:Stories in Spanish and English\, music and fingerplays for ages
   3–6 with an adult caregiver. Crafts start at 11 a.m. Cuentos en españo
@@ -2045,8 +1993,8 @@ DTEND:20270114T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-atwater-library-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read — Atwater Library
 DESCRIPTION:Stories\, lap bounces\, music and fingerplays for ages 0–2 wi
  th an adult caregiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSour
@@ -2063,8 +2011,8 @@ DTEND:20270114T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:Coloring time for adults.\n\nCost: Free\n\nSource: Merced Count
  y Library\nhttps://www.countyofmerced.com/Calendar.aspx?EID=21622&month=1&
@@ -2080,8 +2028,8 @@ DTEND:20270114T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bookmobile-stephen-leonard-park-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bookmobile — Stephen Leonard Park
 DESCRIPTION:Borrow books in English or Spanish and use computers and Wi-Fi 
  on the county library’s mobile stop in South Merced.\n\nCost: Free\n\nSo
@@ -2100,8 +2048,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-clayclub-ufos-thursday-afternoon-2027-01-14@community.gamech
  angersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:ClayClub — UFOs
 DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
  up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
@@ -2120,8 +2068,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coding-from-scratch-merced-library-2027-01-14@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Coding From Scratch — Merced Main Library
 DESCRIPTION:A coding workshop for children ages 8–11.\n\nCost: Free\n\nSo
  urce: Merced County Library\nhttps://www.countyofmerced.com/Calendar.aspx?
@@ -2139,8 +2087,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:craft-with-scraps-merced-library-2027-01-14@community.gamechangersai.or
  g
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Craft with Scraps — Merced Main Library
 DESCRIPTION:Turn scraps into a craft at a session for adults ages 18 and up
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -2158,8 +2106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teens-nintendo-switch-merced-library-2027-01-14@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Nintendo Switch — Merced Main Library
 DESCRIPTION:Nintendo Switch gaming in the Teens Department for ages 12–18
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -2177,8 +2125,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-hoppy-pottery-beverage-mug-2027-01-14@community.gamechangers
  ai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Hoppy Pottery — Paint a Beverage Mug
 DESCRIPTION:Glaze a ceramic mug at the taproom. Supplies and two beverages 
  are included\, one at the workshop and one when picking up the fired mug. 
@@ -2197,8 +2145,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-city-council-town-hall-civic-center-2027-01-14@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced City Council Town Hall — Civic Center
 DESCRIPTION:Meet City Council members and staff\, ask questions about city 
  services and share priorities for the coming budget year. All residents ar
@@ -2218,8 +2166,8 @@ DTSTART:20270115T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nk-designs-bookish-craft-2027-01-14@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bookish Craft Night
 DESCRIPTION:Personalize a book case with patches\, stickers and other decor
  ations.\n\nCost: $30 plus a $0.75 service fee. Advance registration and pr
@@ -2236,8 +2184,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conversation-circles-merced-library-2027-01-15@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Conversation Circles — English Practice — Merced Main Library
 DESCRIPTION:Practice everyday English over free coffee. All levels are welc
  ome. No registration needed. Practica inglés con café gratis. Todos los 
@@ -2256,8 +2204,8 @@ DTEND:20270115T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-merced-library-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Merced Main Library
 DESCRIPTION:Picture books\, songs and fingerplays for ages 3–6 with an ad
  ult caregiver. Craft time starts at 11 a.m.\n\nCost: Free\n\nSource: Merce
@@ -2276,8 +2224,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-healthy-eating-on-a-budget-2027-01-15@community.gamechan
  gersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Healthy Eating on a Budget
 DESCRIPTION:Learn to plan affordable meals\, stretch groceries and reduce f
  ood waste.\n\nCost: $20. Registration through Merced College.\n\nSource: M
@@ -2293,9 +2241,29 @@ DTSTART:20270115T200000Z
 DTEND:20270115T210000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:usda-food-pickup-merced-2027-01-15@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Free USDA Food Pickup — St. Patrick’s Parish
+DESCRIPTION:Monthly food packages for income-eligible households. Call Merc
+ ed County Food Bank at (209) 726-3663 to confirm eligibility and the site 
+ assigned to your ZIP code.\n\nCost: Free. Register on site with your name\
+ , address and household size and self-certify your income eligibility. No 
+ documents are required for TEFAP registration.\n\nPickup may end early if 
+ supplies run out.\n\nSource: Merced County Food Bank — USDA distribution
+  sites\nhttps://mmcfb.org/usda-commodities-site-list/
+LOCATION:St. Patrick’s Parish\, 671 E Yosemite Avenue\, Merced\, CA
+CATEGORIES:Community services
+URL:https://mmcfb.org/usda-commodities-site-list/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270115T210000Z
+DTEND:20270115T230000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:bad-art-club-merced-library-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bad Art Club — Merced Main Library
 DESCRIPTION:Try making art at the library’s Bad Art Club. Ages 18+.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -2312,8 +2280,8 @@ DTEND:20270116T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:lego-time-atwater-library-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Family LEGO Time — Atwater Library
 DESCRIPTION:A family building session for children of all ages.\n\nCost: Fr
  ee\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calend
@@ -2329,8 +2297,8 @@ DTEND:20270116T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nk-designs-wip-craft-night-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bring Your Own Project — W.I.P. Craft Night
 DESCRIPTION:Bring a project and work alongside other crafters. The ticket c
  overs workspace only. Projects and supplies cost extra.\n\nCost: $5 plus a
@@ -2347,8 +2315,8 @@ DTEND:20270116T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mainzer-high-ground-screening-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:High Ground — Film Screening and Q&A
 DESCRIPTION:Watch a documentary about Yosemite\, followed by a Q&A with Ric
  k Schloss and Ken Yager. All ages are welcome. Doors open at 6 p.m.\n\nCos
@@ -2366,8 +2334,8 @@ DTEND:20270116T050000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:playhouse-merced-misery-2027-01-15@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Misery at Playhouse Merced
 DESCRIPTION:A novelist wakes up in the home of an obsessive fan in this sta
  ge adaptation of Stephen King’s thriller. Playhouse Merced rates the pro
@@ -2385,8 +2353,8 @@ DTSTART:20270116T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-flea-farmers-market-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced Flea & Farmers Market
 DESCRIPTION:Weekly market\, rain or shine. Entry $1\; children 10 and under
   free. Free parking.\n\nCost: $1 admission\; ages 10 and under free\; free
@@ -2403,8 +2371,8 @@ DTEND:20270116T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-brunch-club-adult-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Brunch Club — Glazing Workshop
 DESCRIPTION:Glaze a ceramic piece over coffee and mimosas. Pickup is in abo
  ut two weeks. Ages 21 and up only. Bring a physical ID.\n\nCost: $40 per p
@@ -2420,9 +2388,26 @@ DTSTART:20270116T180000Z
 DTEND:20270116T200000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-card-show-joystiq-2027-01-16@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced Card Show at Joystiq
+DESCRIPTION:Meet local trading card vendors and browse collectibles in down
+ town Merced. Check with the venue about youth entry.\n\nCost: Free admissi
+ on. Purchases are optional.\n\nSource: Merced Card Show\nhttps://www.insta
+ gram.com/mercedcardshow/p/DhTCdkVTxcK/
+LOCATION:Joystiq\, 325 W Main Street\, Merced\, CA
+CATEGORIES:Markets & fairs
+URL:https://www.instagram.com/mercedcardshow/p/DhTCdkVTxcK/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270116T190000Z
+DTEND:20270117T030000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:nk-designs-scrap-yap-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Scrap & Yap — Paper Craft Social
 DESCRIPTION:Bring photos and supplies for scrapbooking\, cards or other pap
  er crafts. A separate Create a Page workshop with supplies runs from 10 to
@@ -2440,8 +2425,8 @@ DTEND:20270117T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:clc-ladies-lunch-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Ladies Lunch at Christian Life Center
 DESCRIPTION:All women are welcome for lunch and conversation. Bringing a de
  ssert is optional.\n\nCost: Free. RSVP ahead of time so the hosts can prep
@@ -2459,8 +2444,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mac-theater-camp-wish-upon-a-song-early-2027-01-16@community.gamechange
  rsai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wish Upon a Song — MAC Theater Camp
 DESCRIPTION:MAC Theater Camp performers ages 8–18 sing Disney Channel son
  gs with a live band. Audience members of all ages are welcome. Select a pe
@@ -2479,8 +2464,8 @@ DTEND:20270117T023000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:clc-mens-night-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Men’s Night at Christian Life Center
 DESCRIPTION:A faith-based evening for men with dinner and a guest speaker.\
  n\nCost: Free. RSVP required for dinner.\n\nSource: Christian Life Center\
@@ -2496,8 +2481,8 @@ DTEND:20270117T043000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-pints-pots-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Pints + Pots
 DESCRIPTION:Handbuild a pinch pot. Beer is included. Pickup is in about fou
  r weeks. Ages 21 and up only. Bring a physical ID.\n\nCost: $70 per person
@@ -2513,8 +2498,8 @@ DTEND:20270117T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-wine-wheel-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wine + Wheel
 DESCRIPTION:Learn to use a pottery wheel and select a glaze for your piece.
   Pickup is in about four weeks. Ages 21 and up only. Bring a physical ID.\
@@ -2532,8 +2517,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mac-theater-camp-wish-upon-a-song-late-2027-01-16@community.gamechanger
  sai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wish Upon a Song — MAC Theater Camp
 DESCRIPTION:MAC Theater Camp performers ages 8–18 sing Disney Channel son
  gs with a live band. Audience members of all ages are welcome. Select a pe
@@ -2552,8 +2537,8 @@ DTEND:20270117T043000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:playhouse-merced-misery-2027-01-16@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Misery at Playhouse Merced
 DESCRIPTION:A novelist wakes up in the home of an obsessive fan in this sta
  ge adaptation of Stephen King’s thriller. Playhouse Merced rates the pro
@@ -2571,8 +2556,8 @@ DTSTART:20270117T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-17@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission\; parking 
@@ -2588,30 +2573,30 @@ DTSTART:20270117T150000Z
 DTEND:20270117T230000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:earthworks-storystudio-a-color-of-his-own-2027-01-17@community.gamechan
- gersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:StoryStudio — A Color of His Own
-DESCRIPTION:Make a book-inspired art project with a grown-up. Best suited t
- o ages 4–8. Drop-off requires an emergency contact form. This session ty
- pically uses art materials other than clay.\n\nCost: $20 for one child and
-  one grown-up. Ticket sales close at 6 p.m. on January 16.\n\nSource: Eart
- hWorks ClaySpace\nhttps://www.earthworksclayspace.com/event-details/storys
- tudio-a-color-of-his-own
+UID:earthworks-clayclub-poptart-pal-tuesday-morning-2027-01-19@community.ga
+ mechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:ClayClub — PopTart Pal
+DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
+ up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
+ ales close at 10 a.m. on January 17.\n\nMoved from Tuesday\, January 19\, 
+ to Sunday\, January 17\, at 1 p.m.\n\nSource: EarthWorks ClaySpace\nhttps:
+ //www.earthworksclayspace.com/event-details/clayclub-poptart-pal-sunday-af
+ ternoon
 LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
 CATEGORIES:Arts & performances
-URL:https://www.earthworksclayspace.com/event-details/storystudio-a-color-o
- f-his-own
+URL:https://www.earthworksclayspace.com/event-details/clayclub-poptart-pal-
+ sunday-afternoon
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
-DTSTART:20270117T190000Z
-DTEND:20270117T200000Z
+DTSTART:20270117T210000Z
+DTEND:20270117T223000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nk-designs-handknit-throw-2027-01-17@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Chunky Handknit Throw
 DESCRIPTION:Learn to hand-knit a chunky throw and select yarn colors at the
   workshop.\n\nCost: $80 plus a $2 service fee. Optional finishing service 
@@ -2627,9 +2612,30 @@ DTSTART:20270117T210000Z
 DTEND:20270118T000000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:petvet-atwater-community-clinic-2027-01-17@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Walk-In Pet Vaccination Clinic — Atwater
+DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
+ een in arrival order. Optional preregistration does not reserve a place in
+  line. Bring vaccination records\, leash dogs and bring cats in carriers.\
+ n\nCost: Prices vary by service. The standard rabies vaccine is $41 à la 
+ carte. A $6 medical disposal fee applies per pet and tests have a $1 labor
+ atory fee. Boosters cost extra.\n\nSource: PetVet — Atwater community cl
+ inic\nhttps://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/17
+ 89/
+LOCATION:Tractor Supply Company\, 1700 Bell Lane\, Atwater\, CA 95301
+CATEGORIES:Community services
+URL:https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270117T213000Z
+DTEND:20270117T230000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:playhouse-merced-misery-2027-01-17@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Misery at Playhouse Merced
 DESCRIPTION:A novelist wakes up in the home of an obsessive fan in this sta
  ge adaptation of Stephen King’s thriller. Playhouse Merced rates the pro
@@ -2647,13 +2653,13 @@ DTSTART:20270117T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:petvet-merced-community-clinic-2027-01-17@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Walk-In Pet Vaccination Clinic — Merced
 DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
  een in arrival order. Optional preregistration does not reserve a place in
   line. Bring vaccination records\, leash dogs and bring cats in carriers.\
- n\nCost: Prices vary by service. The standard rabies vaccine is $40 à la 
+ n\nCost: Prices vary by service. The standard rabies vaccine is $41 à la 
  carte. A $6 medical disposal fee applies per pet and tests have a $1 labor
  atory fee. Boosters cost extra.\n\nSource: PetVet — Merced community cli
  nic\nhttps://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/587
@@ -2670,8 +2676,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-18@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -2693,8 +2699,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-january-half-day-claycamp-2027-01-18@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:EarthWorks January half-day ClayCamp
 DESCRIPTION:Children ages 5–11 can try handbuilding with clay and mixed-m
  edia art in this half-day workshop.\n\nCost: $50 per child. Ticket sales a
@@ -2711,8 +2717,8 @@ DTEND:20270118T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-unity-march-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:MLK Unity March
 DESCRIPTION:Gather at the Amtrak station for the march to the Merced Theatr
  e. Volunteers arrive at 10 a.m. The public march starts at 11 a.m.\n\nCost
@@ -2730,8 +2736,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mlk-valley-childrens-service-project-2027-01-18@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Valley Children’s Service Project
 DESCRIPTION:Make stuffed snowpeople for children receiving care at Valley C
  hildren’s Hospital. Community volunteers can drop in.\n\nCost: No regist
@@ -2748,8 +2754,8 @@ DTEND:20270118T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-community-program-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:MLK Community Program
 DESCRIPTION:The program after the Unity March features performances\, speak
  ers\, vendors and community service awards.\n\nCost: No admission fee info
@@ -2766,8 +2772,8 @@ DTSTART:20270118T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-south-merced-cleanup-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:South Merced Clean-Up with Mayor Serratto
 DESCRIPTION:Help remove litter from South Merced alleys. Meet at the parkin
  g lot at 1:50 p.m. and sign up through the organizer.\n\nCost: No admissio
@@ -2784,8 +2790,8 @@ DTEND:20270119T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mlk-park-merced-volunteer-bingo-2027-01-18@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Park Merced volunteer bingo
 DESCRIPTION:Volunteer to help residents play bingo at Park Merced Assisted 
  Living. Arrive at 2:50 p.m. and sign up through the organizer.\n\nCost: No
@@ -2801,29 +2807,9 @@ DTSTART:20270118T230000Z
 DTEND:20270119T000000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:earthworks-clayclub-poptart-pal-tuesday-morning-2027-01-19@community.ga
- mechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:ClayClub — PopTart Pal
-DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
- up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
- ales close at 10 p.m. on January 18.\n\nSource: EarthWorks ClaySpace\nhttp
- s://www.earthworksclayspace.com/event-details/clayclub-poptart-pal-tuesday
- -morning
-LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://www.earthworksclayspace.com/event-details/clayclub-poptart-pal-
- tuesday-morning
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20270119T183000Z
-DTEND:20270119T200000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-19@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:A coloring session for adults ages 18 and up.\n\nCost: Free\n\n
  Source: Merced County Library\nhttps://www.countyofmerced.com/Calendar.asp
@@ -2840,8 +2826,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sensory-playgroup-atwater-library-2027-01-19@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Sensory Playgroup — Atwater Library
 DESCRIPTION:Sensory play for babies and toddlers ages 0–2.\n\nCost: Free\
  n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calendar.
@@ -2858,8 +2844,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teen-build-your-own-journal-merced-library-2027-01-19@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Build Your Own Journal — Merced Main Library
 DESCRIPTION:Make your own journal in the Teens Department. Ages 12–18.\n\
  nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.c
@@ -2877,8 +2863,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-design-your-destiny-2027-01-19@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Design Your Destiny — Session 3 of 3
 DESCRIPTION:Part of a three-Tuesday course on setting goals. Participants m
  ake a vision board and plan practical steps toward their goals.\n\nCost: $
@@ -2895,10 +2881,29 @@ DTSTART:20270120T013000Z
 DTEND:20270120T033000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-city-council-regular-meeting-2027-01-19@community.gamechangersai
+ .org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced City Council Meeting
+DESCRIPTION:Attend the regular Merced City Council meeting. Check the city 
+ calendar for the agenda\, any changes and public comment instructions.\n\n
+ Cost: No fee or advance registration is listed for observers.\n\nEnd time 
+ not published\; confirm with the organizer.\n\nSource: City of Merced — 
+ meeting calendar\nhttps://cityofmerced.legistar.com/Calendar.aspx
+LOCATION:City Council Chamber\, 2nd floor\, Merced Civic Center\, 678 W 18t
+ h Street\, Merced\, CA 95340
+CATEGORIES:Community
+URL:https://cityofmerced.legistar.com/Calendar.aspx
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270120T020000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-20@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -2919,8 +2924,8 @@ DTEND;VALUE=DATE:20270121
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-atwater-library-2027-01-20@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Atwater Library
 DESCRIPTION:Stories\, music and fingerplays for ages 3–6 with an adult ca
  regiver\, followed by Stay & Play at 11 a.m.\n\nCost: Free\n\nSource: Merc
@@ -2937,8 +2942,8 @@ DTEND:20270120T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-merced-library-2027-01-20@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read Story Time — Merced Main Library
 DESCRIPTION:Stories\, songs and lap bounces for ages 0–2 with an adult ca
  regiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSource: Merced Cou
@@ -2957,8 +2962,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:south-merced-center-rising-scholars-2027-01-20@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Rising Scholars Information Session
 DESCRIPTION:Learn about academic and career support for people impacted by 
  the justice system. Community members are welcome.\n\nCost: Free. Registra
@@ -2975,8 +2980,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-science-engineering-biology-2027-01-20@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Science and Engineering Academy — January Biology Series\, Sessio
  n 3
 DESCRIPTION:Third class in the four-Wednesday biology series for ages 8–1
@@ -2995,8 +3000,8 @@ DTEND:20270121T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:makerspace-merced-library-2027-01-20@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Makerspace — Merced Main Library
 DESCRIPTION:A makerspace session for teens ages 12–18.\n\nCost: Free\n\nS
  ource: Merced County Library\nhttps://www.countyofmerced.com/Calendar.aspx
@@ -3013,8 +3018,8 @@ DTEND:20270121T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:beads-banter-merced-library-2027-01-20@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults’ Beads & Banter — Merced Main Library
 DESCRIPTION:Meet other adults for beading and conversation. Ages 18+.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -3031,8 +3036,8 @@ DTEND:20270121T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-club-merced-library-2027-01-20@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Chess Club — Merced Main Library
 DESCRIPTION:Meet other chess players for casual games in the Gracey Meeting
   Room.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyo
@@ -3050,8 +3055,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-beyond-the-needle-kinusaiga-2027-01-20@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Beyond the Needle — Kinusaiga Art
 DESCRIPTION:Make a textured picture by tucking scraps of fabric into a patt
  ern. This beginner workshop requires no sewing.\n\nCost: $65. Register thr
@@ -3068,8 +3073,8 @@ DTEND:20270121T040000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-planning-commission-2027-01-20@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Planning Commission Meeting
 DESCRIPTION:Regular public meeting of the Atwater Planning Commission. See 
  the commission agenda for the matters up for discussion.\n\nCost: No admis
@@ -3089,8 +3094,8 @@ DTSTART:20270121T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -3107,8 +3112,8 @@ DTEND:20270121T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-lao-family-food-drive-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Free Food Drive — Merced Lao Family
 DESCRIPTION:Pick up groceries from Merced Lao Family and the Merced County 
  Food Bank. Join the drive-through line behind the building. Food selection
@@ -3130,8 +3135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-yosemite-falls-watercolor-2027-01-21@community.gamechang
  ersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Yosemite Falls: Watercolor Workshop
 DESCRIPTION:Paint a winter view of Yosemite Falls in this beginner watercol
  or workshop. Participants take home a 5-by-7-inch painting. No previous ex
@@ -3150,8 +3155,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spanish-bilingual-story-time-merced-library-2027-01-21@community.gamech
  angersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Spanish Bilingual Story Time — Merced Main Library
 DESCRIPTION:Stories in Spanish and English\, music and fingerplays for ages
   3–6 with an adult caregiver. Crafts start at 11 a.m. Cuentos en españo
@@ -3170,8 +3175,8 @@ DTEND:20270121T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-atwater-library-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read — Atwater Library
 DESCRIPTION:Stories\, lap bounces\, music and fingerplays for ages 0–2 wi
  th an adult caregiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSour
@@ -3188,8 +3193,8 @@ DTEND:20270121T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:Coloring time for adults.\n\nCost: Free\n\nSource: Merced Count
  y Library\nhttps://www.countyofmerced.com/Calendar.aspx?EID=21623&month=1&
@@ -3205,8 +3210,8 @@ DTEND:20270121T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bookmobile-stephen-leonard-park-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bookmobile — Stephen Leonard Park
 DESCRIPTION:Borrow books in English or Spanish and use computers and Wi-Fi 
  on the county library’s mobile stop in South Merced.\n\nCost: Free\n\nSo
@@ -3225,8 +3230,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:south-merced-center-financial-aid-2027-01-21@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Financial Aid Workshop
 DESCRIPTION:Learn about grants\, scholarships\, tuition assistance and Cali
  fornia residency provisions. Families helping a prospective student are we
@@ -3244,8 +3249,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-clayclub-poptart-pal-thursday-afternoon-2027-01-21@community
  .gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:ClayClub — PopTart Pal
 DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
  up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
@@ -3264,8 +3269,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teens-nintendo-switch-merced-library-2027-01-21@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Nintendo Switch — Merced Main Library
 DESCRIPTION:Nintendo Switch gaming in the Teens Department for ages 12–18
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -3283,8 +3288,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uc-merced-basketball-doubleheader-2027-01-21@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:UC Merced Basketball Doubleheader vs. Stanislaus State
 DESCRIPTION:The women tip off at 5:30 p.m. and the men at 7:30 p.m. Spectat
  or parking is in the Bellevue Lot. A weekday parking permit is required.\n
@@ -3307,8 +3312,8 @@ DTEND:20270122T053000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:nk-designs-kinusaiga-2027-01-21@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Kinusaiga — No-Sew Fabric Art
 DESCRIPTION:Choose a design and fabrics for a no-sew art project. Supplies 
  are included.\n\nCost: $40 plus a $1 service fee. Advance registration and
@@ -3325,8 +3330,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-22@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -3348,8 +3353,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conversation-circles-merced-library-2027-01-22@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Conversation Circles — English Practice — Merced Main Library
 DESCRIPTION:Practice everyday English over free coffee. All levels are welc
  ome. No registration needed. Practica inglés con café gratis. Todos los 
@@ -3368,8 +3373,8 @@ DTEND:20270122T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-merced-library-2027-01-22@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Merced Main Library
 DESCRIPTION:Picture books\, songs and fingerplays for ages 3–6 with an ad
  ult caregiver. Craft time starts at 11 a.m.\n\nCost: Free\n\nSource: Merce
@@ -3387,8 +3392,8 @@ DTEND:20270122T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:crochet-club-merced-library-2027-01-22@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults’ Crochet Club — Merced Main Library
 DESCRIPTION:Join other adults for an afternoon of crochet. Ages 18+.\n\nCos
  t: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/C
@@ -3405,8 +3410,8 @@ DTEND:20270123T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:lego-time-atwater-library-2027-01-22@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Family LEGO Time — Atwater Library
 DESCRIPTION:A family building session for children of all ages.\n\nCost: Fr
  ee\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calend
@@ -3422,8 +3427,8 @@ DTEND:20270123T003000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-baseball-shasta-2027-01-22@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Baseball vs. Shasta
 DESCRIPTION:The Blue Devils host Shasta for a regional college baseball gam
  e.\n\nCost: Merced College Athletics does not list a spectator admission p
@@ -3439,9 +3444,27 @@ CLASS:PUBLIC
 DTSTART:20270123T010000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:earthworks-t-w-een-glaze-go-2027-01-22@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:T(w)een Glaze+Go
+DESCRIPTION:Artists ages 10–17 choose and glaze a ceramic piece in this d
+ rop-off workshop. Pick up the fired piece about two weeks later.\n\nCost: 
+ $25 per participant. Ticket sales close January 22 at 5:30 p.m.\n\nSource:
+  EarthWorks ClaySpace\nhttps://www.earthworksclayspace.com/event-details/t
+ -w-een-glaze-go
+LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/t-w-een-glaze-go
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270123T020000Z
+DTEND:20270123T033000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:mainzer-roses-n-guns-tribute-2027-01-22@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Roses N’ Guns — Guns N’ Roses Tribute Show
 DESCRIPTION:All ages are welcome at this tribute concert. Doors open at 6 p
  .m. and music starts at 7 p.m. Accessible seating is available through the
@@ -3457,8 +3480,8 @@ DTEND:20270123T050000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:coloring-corner-atwater-library-2027-01-23@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Coloring Corner — Atwater Library
 DESCRIPTION:The library’s all-day coloring activity is for children ages 
  6–11.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.county
@@ -3474,8 +3497,8 @@ DTEND:20270124T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:cvc-merced-card-show-2027-01-23@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:CVC Merced Card Show
 DESCRIPTION:Browse\, buy and trade sports cards\, Pokémon cards\, comics a
  nd other collectibles with local vendors.\n\nCost: Children 10 and under g
@@ -3493,8 +3516,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:adult-book-club-dune-atwater-library-2027-01-23@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Book Club — Dune Graphic Novel — Atwater Library
 DESCRIPTION:Discuss the graphic novel adaptation of Dune with the adult boo
  k club. Ages 18+.\n\nCost: Free\n\nSource: Merced County Library\nhttps://
@@ -3512,8 +3535,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bellevue-bowl-january-tournament-2027-01-23@community.gamechangersai.or
  g
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:January Bowling Tournament at Bellevue Bowl
 DESCRIPTION:Bowl three singles games with a handicap of 90% of 220. Open to
   bowlers 18 and older at all skill levels.\n\nCost: $25 for early entry or
@@ -3530,8 +3553,8 @@ DTSTART:20270123T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-baseball-shasta-2027-01-23@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Baseball vs. Shasta
 DESCRIPTION:The Blue Devils host Shasta for a regional college baseball gam
  e.\n\nCost: Merced College Athletics does not list a spectator admission p
@@ -3549,8 +3572,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uc-merced-basketball-doubleheader-2027-01-23@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:UC Merced Basketball Doubleheader vs. San Francisco State
 DESCRIPTION:The women tip off at 1 p.m. and the men at 3 p.m. Spectator par
  king is in the Bellevue Lot.\n\nCost: Children 12 and under are free. The 
@@ -3572,8 +3595,8 @@ DTEND:20270124T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:teen-d-and-d-merced-library-2027-01-23@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Dungeons & Dragons — Merced Main Library
 DESCRIPTION:Dungeons & Dragons for ages 12–18 in the Teens Department.\n\
  nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.c
@@ -3591,8 +3614,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tote-bag-decorating-merced-library-2027-01-23@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:New Year Tote Bag Decorating — Merced Main Library
 DESCRIPTION:Decorate a tote bag for the new year. For children ages 6–11.
  \n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerce
@@ -3610,8 +3633,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drop-in-digital-help-merced-library-2027-01-23@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Drop-In Digital Help — Merced Main Library
 DESCRIPTION:Bring your technology questions to the library’s drop-in help
   session for adults 18 and older.\n\nCost: Free\n\nSource: Merced County L
@@ -3630,8 +3653,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-w-basketball-coalinga-2027-01-23@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Women’s Basketball vs. Coalinga
 DESCRIPTION:The Blue Devils host Coalinga in a women’s conference basketb
  all game.\n\nCost: The home schedule does not list spectator admission pri
@@ -3651,8 +3674,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-m-basketball-coalinga-2027-01-23@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Men’s Basketball vs. Coalinga
 DESCRIPTION:The Blue Devils host Coalinga in a men’s conference basketbal
  l game.\n\nCost: The home schedule does not list spectator admission price
@@ -3670,9 +3693,30 @@ CLASS:PUBLIC
 DTSTART:20270124T010000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:earthworks-clayclub-gecko-glaze-tuesday-morning-2027-01-26@community.ga
+ mechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:ClayClub — Gecko & Glaze
+DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
+ up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
+ ales close at 10 a.m. on January 24.\n\nMoved from Tuesday\, January 26\, 
+ to Sunday\, January 24\, at 1 p.m.\n\nSource: EarthWorks ClaySpace\nhttps:
+ //www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-sunday-af
+ ternoon
+LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-
+ sunday-afternoon
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270124T210000Z
+DTEND:20270124T223000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:canine-stars-stunt-dog-show-2027-01-24@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:The Canine Stars Stunt Dog Show
 DESCRIPTION:Rescue dogs perform freestyle dance\, flying disc catches and h
  igh jumps in this family show.\n\nCost: Tickets are $23–$48. Advance tic
@@ -3688,8 +3732,8 @@ DTSTART:20270124T230000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:clc-discover-2027-01-24@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Discover CLC — Membership Information Class
 DESCRIPTION:Newcomers and longtime attendees can learn about the church\, a
  sk questions and explore membership.\n\nCost: Free. Registration is requir
@@ -3707,8 +3751,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-25@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -3729,8 +3773,8 @@ DTEND;VALUE=DATE:20270126
 END:VEVENT
 BEGIN:VEVENT
 UID:lego-time-merced-library-2027-01-25@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:LEGO Time — Merced Main Library
 DESCRIPTION:Children ages 6–11 can build with LEGO at the library.\n\nCos
  t: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/C
@@ -3747,8 +3791,8 @@ DTEND:20270126T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:teens-movie-merced-library-2027-01-25@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Movie — Merced Main Library
 DESCRIPTION:A movie program in the Teens Department for ages 12–18.\n\nCo
  st: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/
@@ -3766,8 +3810,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:atwater-audit-and-finance-committee-2027-01-25@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Audit & Finance Committee Meeting
 DESCRIPTION:Regular public meeting of the Atwater Audit & Finance Committee
  . See the committee agenda for the matters up for discussion.\n\nCost: No 
@@ -3787,8 +3831,8 @@ DTSTART:20270126T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-clam-chowder-2027-01-25@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:From Scratch: Clam Chowder
 DESCRIPTION:Watch a clam chowder cooking demonstration\, share dinner and t
  ake home the recipe.\n\nCost: $55. Register through Merced College Communi
@@ -3805,8 +3849,8 @@ DTEND:20270126T033000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-city-council-2027-01-25@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater City Council Meeting
 DESCRIPTION:Regular public meeting of the Atwater City Council. The council
   asks speakers to complete a speaker card.\n\nCost: No admission fee is li
@@ -3825,29 +3869,9 @@ CLASS:PUBLIC
 DTSTART:20270126T020000Z
 END:VEVENT
 BEGIN:VEVENT
-UID:earthworks-clayclub-gecko-glaze-tuesday-morning-2027-01-26@community.ga
- mechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
-SUMMARY:ClayClub — Gecko & Glaze
-DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
- up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
- ales close at 10 p.m. on January 25.\n\nSource: EarthWorks ClaySpace\nhttp
- s://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-tuesday
- -morning
-LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
-CATEGORIES:Arts & performances
-URL:https://www.earthworksclayspace.com/event-details/clayclub-gecko-glaze-
- tuesday-morning
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-DTSTART:20270126T183000Z
-DTEND:20270126T200000Z
-END:VEVENT
-BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-26@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:A coloring session for adults ages 18 and up.\n\nCost: Free\n\n
  Source: Merced County Library\nhttps://www.countyofmerced.com/Calendar.asp
@@ -3864,8 +3888,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sensory-playgroup-atwater-library-2027-01-26@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Sensory Playgroup — Atwater Library
 DESCRIPTION:Sensory play for babies and toddlers ages 0–2.\n\nCost: Free\
  n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calendar.
@@ -3882,8 +3906,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-baseball-west-valley-2027-01-26@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Baseball vs. West Valley
 DESCRIPTION:The Blue Devils host West Valley for a regional college basebal
  l game.\n\nCost: Merced College Athletics does not list a spectator admiss
@@ -3900,8 +3924,8 @@ DTSTART:20270126T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:south-merced-center-cte-2027-01-26@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Career and Technical Education Workshop
 DESCRIPTION:Explore Merced College training in automotive technology\, HVAC
   and welding.\n\nCost: Free. Registration is available on the college even
@@ -3920,8 +3944,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-young-artist-drop-in-2027-01-26@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Young Artist Academy — Drop-In Art Class
 DESCRIPTION:A one-day drop-off art program at Kids Discovery Station.\n\nCo
  st: $15 for a single session. Tickets are available from Kids Discovery St
@@ -3941,8 +3965,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teen-cooking-tutorial-merced-library-2027-01-26@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Cooking Tutorial — Merced Main Library
 DESCRIPTION:A cooking tutorial for ages 12–18.\n\nCost: Free\n\nSource: M
  erced County Library\nhttps://www.countyofmerced.com/Calendar.aspx?EID=206
@@ -3959,8 +3983,8 @@ DTEND:20270127T013000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-ornament-merced-library-2027-01-26@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Make a Winter Ornament — Merced Main Library
 DESCRIPTION:Children ages 4 and up can make a winter ornament.\n\nCost: Fre
  e\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calenda
@@ -3977,8 +4001,8 @@ DTEND:20270127T013000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tabletop-rpgs-merced-library-2027-01-26@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tabletop Role-Playing Games — Merced Main Library
 DESCRIPTION:Join a tabletop role-playing session for ages 18 and older.\n\n
  Cost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced.co
@@ -3996,8 +4020,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-perishable-food-pickup-2027-01-27@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m. · TI
  ME TBD
 DESCRIPTION:Walk-up perishable food pickup. Bring two grocery bags and be i
@@ -4018,8 +4042,8 @@ DTEND;VALUE=DATE:20270128
 END:VEVENT
 BEGIN:VEVENT
 UID:uc-merced-in-our-own-words-2027-01-27@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:In Our Own Words — La Galería
 DESCRIPTION:Explore how people tell stories of migration and memory through
   art\, archival material and student writing. The exhibition is open to th
@@ -4039,8 +4063,8 @@ DTEND;VALUE=DATE:20270314
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-atwater-library-2027-01-27@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Atwater Library
 DESCRIPTION:Stories\, music and fingerplays for ages 3–6 with an adult ca
  regiver\, followed by Stay & Play at 11 a.m.\n\nCost: Free\n\nSource: Merc
@@ -4057,8 +4081,8 @@ DTEND:20270127T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-merced-library-2027-01-27@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read Story Time — Merced Main Library
 DESCRIPTION:Stories\, songs and lap bounces for ages 0–2 with an adult ca
  regiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSource: Merced Cou
@@ -4077,8 +4101,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kids-discovery-science-engineering-biology-2027-01-27@community.gamecha
  ngersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Science and Engineering Academy — January Biology Series\, Sessio
  n 4
 DESCRIPTION:Final class in the four-Wednesday biology series for ages 8–1
@@ -4098,8 +4122,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teen-percy-jackson-merced-library-2027-01-27@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Percy Jackson Activity Night — Merced Main Library
 DESCRIPTION:An evening of Percy Jackson activities for teens ages 12–18.\
  n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerced
@@ -4117,8 +4141,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-w-basketball-taft-2027-01-27@community.gamechangersai.or
  g
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Women’s Basketball vs. Taft
 DESCRIPTION:The Blue Devils host Taft in a women’s conference basketball 
  game.\n\nCost: The home schedule does not list spectator admission prices.
@@ -4137,8 +4161,8 @@ DTSTART:20270128T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-game-night-merced-library-2027-01-27@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adults: Game Night — Merced Main Library
 DESCRIPTION:Play tabletop games with the Central Valley Tabletop Community.
   The library lists Dungeons & Dragons\, Magic: The Gathering and Settlers 
@@ -4158,8 +4182,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-city-council-town-hall-farmdale-2027-01-27@community.gamechanger
  sai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced City Council Town Hall — Farmdale Elementary School
 DESCRIPTION:Meet City Council members and staff\, ask questions about city 
  services and share priorities for the coming budget year. All residents ar
@@ -4178,8 +4202,8 @@ DTSTART:20270128T020000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:telescope-talks-merced-library-2027-01-27@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Telescope Talks — Merced Main Library
 DESCRIPTION:A library discussion about telescopes for adults ages 18 and up
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -4197,8 +4221,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-m-basketball-columbia-2027-01-27@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Merced College Men’s Basketball vs. Columbia
 DESCRIPTION:The Blue Devils host Columbia in a men’s conference basketbal
  l game.\n\nCost: The home schedule does not list spectator admission price
@@ -4217,8 +4241,8 @@ DTSTART:20270128T030000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-flea-farmers-market-2027-01-28@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Atwater Flea & Farmers Market
 DESCRIPTION:Weekly outdoor market\, rain or shine. Free entry\; Thursday pa
  rking free\, Sunday parking $2 per car.\n\nCost: Free admission and parkin
@@ -4236,8 +4260,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harvest-time-food-box-distribution-2027-01-28@community.gamechangersai.
  org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Harvest Time Drive-Through Food Box Distribution
 DESCRIPTION:Drive through for a food box while supplies last. Bring ID show
  ing your address.\n\nCost: No charge is listed on the organizer’s distri
@@ -4256,8 +4280,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spanish-bilingual-story-time-merced-library-2027-01-28@community.gamech
  angersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Spanish Bilingual Story Time — Merced Main Library
 DESCRIPTION:Stories in Spanish and English\, music and fingerplays for ages
   3–6 with an adult caregiver. Crafts start at 11 a.m. Cuentos en españo
@@ -4276,8 +4300,8 @@ DTEND:20270128T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:wiggle-read-atwater-library-2027-01-28@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Wiggle & Read — Atwater Library
 DESCRIPTION:Stories\, lap bounces\, music and fingerplays for ages 0–2 wi
  th an adult caregiver. Stay & Play starts at 11 a.m.\n\nCost: Free\n\nSour
@@ -4294,8 +4318,8 @@ DTEND:20270128T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:adult-coloring-atwater-library-2027-01-28@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Coloring — Atwater Library
 DESCRIPTION:Coloring time for adults.\n\nCost: Free\n\nSource: Merced Count
  y Library\nhttps://www.countyofmerced.com/Calendar.aspx?EID=21624&month=1&
@@ -4311,8 +4335,8 @@ DTEND:20270128T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:bookmobile-stephen-leonard-park-2027-01-28@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bookmobile — Stephen Leonard Park
 DESCRIPTION:Borrow books in English or Spanish and use computers and Wi-Fi 
  on the county library’s mobile stop in South Merced.\n\nCost: Free\n\nSo
@@ -4331,8 +4355,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:earthworks-clayclub-gecko-glaze-thursday-afternoon-2027-01-28@community
  .gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:ClayClub — Gecko & Glaze
 DESCRIPTION:A drop-off-only clay workshop best suited to ages 4–12. Pick 
  up the fired artwork in about four weeks.\n\nCost: $35 per child. Ticket s
@@ -4351,8 +4375,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teens-nintendo-switch-merced-library-2027-01-28@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Nintendo Switch — Merced Main Library
 DESCRIPTION:Nintendo Switch gaming in the Teens Department for ages 12–18
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -4369,8 +4393,8 @@ DTEND:20270129T010000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merced-college-valentine-banner-2027-01-28@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Be Mine: Valentine Banner Workshop
 DESCRIPTION:Make a vintage-style Valentine banner with decorative paper\, l
  ace and ribbon. Beginners are welcome.\n\nCost: $45. Register through Merc
@@ -4388,8 +4412,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conversation-circles-merced-library-2027-01-29@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Conversation Circles — English Practice — Merced Main Library
 DESCRIPTION:Practice everyday English over free coffee. All levels are welc
  ome. No registration needed. Practica inglés con café gratis. Todos los 
@@ -4408,8 +4432,8 @@ DTEND:20270129T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tiny-tales-merced-library-2027-01-29@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Tiny Tales — Merced Main Library
 DESCRIPTION:Picture books\, songs and fingerplays for ages 3–6 with an ad
  ult caregiver. Craft time starts at 11 a.m.\n\nCost: Free\n\nSource: Merce
@@ -4427,8 +4451,8 @@ DTEND:20270129T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:lego-time-atwater-library-2027-01-29@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Family LEGO Time — Atwater Library
 DESCRIPTION:A family building session for children of all ages.\n\nCost: Fr
  ee\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calend
@@ -4445,8 +4469,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:playhouse-merced-how-to-train-your-dragon-jr-2027-01-29@community.gamec
  hangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:How to Train Your Dragon Jr. — The Musical
 DESCRIPTION:Playhouse Merced’s Young Artist Conservatory and the Merced E
  lks Lodge present a family musical about a young Viking who befriends a dr
@@ -4463,10 +4487,30 @@ CLASS:PUBLIC
 DTSTART:20270130T030000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:merced-city-council-strategic-planning-2027-01-30@community.gamechanger
+ sai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced City Council Strategic Planning Session
+DESCRIPTION:The council will review town hall feedback and set priorities f
+ or city projects and services. The public may attend and observe the counc
+ il discussion.\n\nCost: No fee or advance registration is listed for obser
+ vers.\n\nEnd time not published\; confirm with the organizer.\n\nSource: C
+ ity of Merced — meeting calendar\nhttps://cityofmerced.legistar.com/Cale
+ ndar.aspx
+LOCATION:City Council Chamber\, 2nd floor\, Merced Civic Center\, 678 W 18t
+ h Street\, Merced\, CA 95340
+CATEGORIES:Community
+URL:https://cityofmerced.legistar.com/Calendar.aspx
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270130T170000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:adult-makerspace-new-year-journal-atwater-library-2027-01-30@community.
  gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Adult Makerspace — New Year\, New Hobby Journal — Atwater Libra
  ry
 DESCRIPTION:Make a journal for a new hobby. Ages 18+.\n\nCost: Free\n\nSour
@@ -4483,8 +4527,8 @@ DTEND:20270130T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:coloring-corner-atwater-library-2027-01-30@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Coloring Corner — Atwater Library
 DESCRIPTION:The library’s all-day coloring activity is for children ages 
  6–11.\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.county
@@ -4499,10 +4543,51 @@ DTSTART:20270130T180000Z
 DTEND:20270131T010000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:atwater-takedown-the-new-year-kids-race-2027-01-30@community.gamechange
+ rsai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Takedown the New Year — Kids Race
+DESCRIPTION:Children 10 and younger run one lap on the school track. All ki
+ ds who finish receive a medal.\n\nCost: $16.90 online\, including the list
+ ed $1.90 fee. Online registration closes January 28 at 6 p.m.\n\nPostponed
+  from January 2 because of weather. Packet pickup and race-day registratio
+ n run from 10 to 11:30 a.m. on January 30.\n\nSource: Buhach Colony Wrestl
+ ing — RunSignup\nhttps://runsignup.com/Race/CA/Atwater/StAnthonysResolut
+ ionRun
+LOCATION:Buhach Colony High School\, 1800 Buhach Road\, Atwater\, CA 95301
+CATEGORIES:Sports
+URL:https://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270130T193000Z
+DTEND:20270130T194500Z
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-takedown-the-new-year-5k-2027-01-30@community.gamechangersai.or
+ g
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Takedown the New Year — 5K Run or Walk
+DESCRIPTION:Run or walk a chip-timed 5K in support of the Buhach Colony wre
+ stling program.\n\nCost: $27.50 online\, including the listed $2.50 fee. O
+ nline registration closes January 28 at 6 p.m.\n\nPostponed from January 2
+  because of weather. Packet pickup and race-day registration run from 10 t
+ o 11:30 a.m. on January 30.\n\nSource: Buhach Colony Wrestling — RunSign
+ up\nhttps://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun
+LOCATION:Buhach Colony High School\, 1800 Buhach Road\, Atwater\, CA 95301
+CATEGORIES:Sports
+URL:https://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270130T200000Z
+DTEND:20270130T213000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:horn-photo-merced-wildlife-refuge-2027-01-30@community.gamechangersai.o
  rg
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Bird Photography at Merced National Wildlife Refuge
 DESCRIPTION:Join Horn Photo to photograph migrating birds. Look for the can
  opy near the entrance. Follow posted refuge signs and use only designated 
@@ -4525,8 +4610,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teen-beads-and-banter-merced-library-2027-01-30@community.gamechangersa
  i.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Teens’ Beads & Banter — Merced Main Library
 DESCRIPTION:A beading and conversation session for ages 12–18.\n\nCost: F
  ree\n\nSource: Merced County Library\nhttps://www.countyofmerced.com/Calen
@@ -4544,8 +4629,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drop-in-digital-help-merced-library-2027-01-30@community.gamechangersai
  .org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Drop-In Digital Help — Merced Main Library
 DESCRIPTION:Bring your technology questions to the library’s drop-in help
   session for adults 18 and older.\n\nCost: Free\n\nSource: Merced County L
@@ -4564,8 +4649,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:last-saturday-silent-book-club-merced-library-2027-01-30@community.game
  changersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Last Saturday Silent Book Club — Merced Main Library
 DESCRIPTION:Join the silent book club for a quiet hour of reading. Ages 18+
  .\n\nCost: Free\n\nSource: Merced County Library\nhttps://www.countyofmerc
@@ -4582,8 +4667,8 @@ DTEND:20270131T000000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:mainzer-drag-into-the-new-year-2027-01-30@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Drag Into the New Year — A Night of Drag
 DESCRIPTION:An all-ages drag show at the Mainzer. Contact the theatre for a
  ccessible seating.\n\nCost: $10–$80. Check the ticket page for seats and
@@ -4600,8 +4685,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:playhouse-merced-how-to-train-your-dragon-jr-2027-01-30@community.gamec
  hangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:How to Train Your Dragon Jr. — The Musical
 DESCRIPTION:Playhouse Merced’s Young Artist Conservatory and the Merced E
  lks Lodge present a family musical about a young Viking who befriends a dr
@@ -4618,9 +4703,130 @@ CLASS:PUBLIC
 DTSTART:20270131T030000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:atwater-flea-farmers-market-2027-01-31@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Atwater Flea & Farmers Market
+DESCRIPTION:Browse the outdoor market on Atwater Boulevard\, rain or shine.
+ \n\nCost: Free admission. Parking is $2 per car.\n\nBased on the organizer
+ ’s published weekly schedule. Check for holiday or weather changes.\n\nS
+ ource: Merced/Atwater Flea & Farmers Market\nhttps://mercedatwaterflea.com
+ /atwater-market
+LOCATION:2877 Atwater Boulevard\, Atwater\, CA
+CATEGORIES:Markets
+URL:https://mercedatwaterflea.com/atwater-market
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270131T150000Z
+DTEND:20270131T230000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-college-baseball-feather-river-2027-01-31@community.gamechangers
+ ai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Merced College Baseball vs. Feather River
+DESCRIPTION:The Blue Devils host Feather River in a college baseball game.\
+ n\nCost: Merced College Athletics does not list a spectator admission pric
+ e for this game.\n\nEnd time not published\; confirm with the organizer.\n
+ \nSource: Merced College Athletics — Baseball\nhttps://mercedcollegeblue
+ devils.com/sports/bsb/2026-27/schedule?eid=ponr30n6lj98mqa8
+LOCATION:Merced College Baseball Field\, 3600 M St\, Merced\, CA 95348
+CATEGORIES:Sports
+URL:https://mercedcollegebluedevils.com/sports/bsb/2026-27/schedule?eid=pon
+ r30n6lj98mqa8
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270131T200000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:queer-craft-meetup-merced-2027-01-31@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Queer Craft Meetup
+DESCRIPTION:Bring a craft project to work on with others at this open socia
+ l hosted by LGBTQ Merced. Everyone is welcome. Some supplies are provided.
+ \n\nCost: The organizer lists no admission price or advance registration.\
+ n\nSource: LGBTQ Merced\nhttps://www.lgbtqmerced.org/events/queer-craft-me
+ etup/
+LOCATION:Coffee Bandits\, 309 W Main Street\, Merced\, CA 95340
+CATEGORIES:Arts & performances
+URL:https://www.lgbtqmerced.org/events/queer-craft-meetup/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270131T200000Z
+DTEND:20270131T220000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:petvet-atwater-community-clinic-2027-01-31@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Walk-In Pet Vaccination Clinic — Atwater
+DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
+ een in arrival order. Optional preregistration does not reserve a place in
+  line. Bring vaccination records\, leash dogs and bring cats in carriers.\
+ n\nCost: Prices vary by service. The standard rabies vaccine is $41 à la 
+ carte. A $6 medical disposal fee applies per pet and tests have a $1 labor
+ atory fee. Boosters cost extra.\n\nSource: PetVet — Atwater community cl
+ inic\nhttps://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/17
+ 89/
+LOCATION:Tractor Supply Company\, 1700 Bell Lane\, Atwater\, CA 95301
+CATEGORIES:Community services
+URL:https://locations.petvet.vippetcare.com/ca/atwater/1700-bell-lane/1789/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270131T213000Z
+DTEND:20270131T230000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:petvet-merced-community-clinic-2027-01-31@community.gamechangersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:Walk-In Pet Vaccination Clinic — Merced
+DESCRIPTION:PetVet offers preventive care for dogs and cats. Walk-ins are s
+ een in arrival order. Optional preregistration does not reserve a place in
+  line. Bring vaccination records\, leash dogs and bring cats in carriers.\
+ n\nCost: Prices vary by service. The standard rabies vaccine is $41 à la 
+ carte. A $6 medical disposal fee applies per pet and tests have a $1 labor
+ atory fee. Boosters cost extra.\n\nSource: PetVet — Merced community cli
+ nic\nhttps://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/587
+ 0/
+LOCATION:Tractor Supply Company\, 882 South Coffee Street\, Merced\, CA 953
+ 41
+CATEGORIES:Community services
+URL:https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270201T000000Z
+DTEND:20270201T013000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:earthworks-storystudio-a-color-of-his-own-2027-01-17@community.gamechan
+ gersai.org
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
+SUMMARY:StoryStudio — A Color of His Own
+DESCRIPTION:Children and their grown-ups make a project inspired by A Color
+  of His Own. Best suited to ages 4–8. The studio typically uses art mate
+ rials other than clay.\n\nCost: $20 for one child and one grown-up. Ticket
+  sales close at 6 p.m. on January 16.\n\nMoved from January 17 to Saturday
+ \, February 6. The ticket page still lists a January 16 sales deadline. Co
+ nfirm with the studio before booking.\n\nSource: EarthWorks ClaySpace\nhtt
+ ps://www.earthworksclayspace.com/event-details/storystudio-a-color-of-his-
+ own
+LOCATION:EarthWorks ClaySpace\, 355 W Main Street\, Merced\, CA 95340
+CATEGORIES:Arts & performances
+URL:https://www.earthworksclayspace.com/event-details/storystudio-a-color-o
+ f-his-own
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+DTSTART:20270206T183000Z
+DTEND:20270206T193000Z
+END:VEVENT
+BEGIN:VEVENT
 UID:nineteen-minutes-later-2026-10-30@community.gamechangersai.org
-DTSTAMP:20261231T172212Z
-LAST-MODIFIED:20261231T172212Z
+DTSTAMP:20270101T171434Z
+LAST-MODIFIED:20270101T171434Z
 SUMMARY:Nineteen Minutes Later
 DESCRIPTION:Ticketed performance. End time not published in the venue listi
  ng.\n\nDate updated from October 30\, 2026 to February 19\, 2027 to match 
