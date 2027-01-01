@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:28:09.245042-08:00",
+  "updatedAt": "2027-01-01T09:35:01.608193-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -3309,7 +3309,7 @@
     {
       "name": "Merced County Animal Services",
       "url": "https://www.countyofmerced.com/3003/Pet-Vaccination-Clinic",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2027-01-01"
     },
     {
       "name": "Gateway Church — public event registration",
@@ -4969,6 +4969,11 @@
     {
       "name": "The Tarmac — Atwater event calendar",
       "url": "https://www.blakerbrewing.com/event-calendar?tag=The+Tarmac",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "VIP Petcare — Merced County Animal Services at Castle",
+      "url": "https://locations.vippetcare.com/ca/atwater/2150-shuttle-dr/331/",
       "lastChecked": "2027-01-01"
     }
   ]

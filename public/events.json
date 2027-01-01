@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:14:34.317037-08:00",
+  "updatedAt": "2027-01-01T09:35:01.608193-08:00",
   "events": [
     {
       "startTime": null,
@@ -1492,6 +1492,20 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=21622&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "merced-county-pet-vaccination-clinic-atwater-2027-01-14",
+      "title": "Low-Cost Rabies Vaccination & Microchip Clinic at Castle",
+      "date": "2027-01-14",
+      "startTime": "12:00",
+      "endTime": "15:00",
+      "city": "Atwater",
+      "location": "Merced County Animal Services, 2150 Shuttle Drive, Atwater, CA 95301",
+      "category": "Community services",
+      "description": "Bring dogs and cats to the Castle Commerce Center clinic. Walk-ins are welcome. Check in on arrival. Preregistration does not reserve a spot. Leash dogs or use a carrier and keep cats confined or restrained. Veterinary staff decide whether they can safely vaccinate each pet.",
+      "cost": "Merced County lists standard rabies shots at $5 and microchips at $15 plus tax. VIP Petcare adds a $6 disposal fee per pet and a $1 lab fee for tests. Other services cost extra. Confirm current fees at check-in.",
+      "sourceName": "Merced County Animal Services",
+      "sourceUrl": "https://www.countyofmerced.com/3003/Pet-Vaccination-Clinic"
     },
     {
       "id": "bookmobile-stephen-leonard-park-2027-01-14",
