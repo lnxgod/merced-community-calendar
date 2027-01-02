@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:17:51.922661-08:00",
+  "updatedAt": "2027-01-02T09:30:04.060362-08:00",
   "events": [
     {
       "startTime": null,
@@ -49,21 +49,6 @@
       "timeNote": "The organizer’s January 2 holiday notice lists 7 a.m. to 3 p.m. The usual Saturday opening time is 8 a.m.",
       "cost": "$1 admission. Children 10 and under enter free. Free parking.",
       "id": "merced-flea-farmers-market-2027-01-02"
-    },
-    {
-      "id": "learn-to-play-hockey-castle-2027-01-02",
-      "title": "Learn to Play Hockey at The Rink at Castle",
-      "date": "2027-01-02",
-      "startTime": "07:30",
-      "endTime": "09:30",
-      "city": "Atwater",
-      "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
-      "category": "Sports",
-      "description": "Beginner ice hockey lesson with a chance to play a scrimmage. Space is limited. Sign up for the specific session with the rink.",
-      "cost": "Ages 15 and under $20 per session. Ages 16 and up $25. The rink offers $5 off each session when signing up for five or more.",
-      "sourceName": "The Rink at Castle — Learn to Play Hockey registration",
-      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSevZyttvgn2fz2snKeZo2GfeflMJ5gXXsKS4Qs5kAt74wjZqQ/viewform",
-      "timeNote": "These are the times on the dated registration form. The rink advises that session times may change."
     },
     {
       "id": "home-depot-merced-claw-machine-bank-2027-01-02",
