@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:29:27.955749-08:00",
+  "updatedAt": "2027-01-02T08:40:32.716084-08:00",
   "events": [
     {
       "startTime": null,
@@ -95,15 +95,15 @@
     },
     {
       "id": "nk-designs-meditative-art-2027-01-02",
-      "title": "Meditative Art Experience",
+      "title": "Canceled — Meditative Art Experience",
       "date": "2027-01-02",
       "startTime": "11:00",
       "endTime": null,
       "city": "Merced",
       "location": "NK Designs & Gifts, 2836 G Street, Merced, CA 95340",
       "category": "Arts & performances",
-      "description": "Explore meditative art in a relaxed studio session. The organizer’s ticket page says tickets are not on sale. Confirm availability with the studio before traveling.",
-      "cost": "Previously advertised at $25 plus a $0.63 service fee, with advance registration and nonrefundable prepayment required.",
+      "description": "NK Designs & Gifts has marked this workshop canceled. The original time and location are shown for reference.",
+      "cost": "Canceled. Tickets are not on sale.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/meditative-art-experience"
     },
@@ -117,7 +117,7 @@
       "location": "Joystiq, 325 W Main Street, Merced, CA 95340",
       "category": "Community",
       "description": "Join the Chess Club of Merced for open play downtown. All ages and skill levels are welcome, including beginners. The club provides chessboards.",
-      "cost": "Free to play chess.",
+      "cost": "Free for all ages.",
       "sourceName": "Chess Club of Merced — opening weekend schedule",
       "sourceUrl": "https://www.facebook.com/groups/513149325390641/posts/29816799824598869/"
     },
@@ -231,8 +231,8 @@
       "city": "Atwater",
       "location": "The Rink at Castle, 3450 D Street, Atwater, CA 95301",
       "category": "Community",
-      "description": "Play chess with the Chess Club of Merced. Players of all ages and skill levels are welcome. Boards are provided.",
-      "cost": "Chess is free. Ice skating costs extra.",
+      "description": "Play chess with the Chess Club of Merced. Beginners and experienced players of all ages are welcome. Boards are provided. Ice skating costs extra.",
+      "cost": "Free for all ages.",
       "sourceName": "Chess Club of Merced",
       "sourceUrl": "https://www.facebook.com/ChessClubofMerced/posts/pfbid04yEp3iQByC4UT78MyndHwnSbn2ke6eZxhrC9gREa6NLb7kHxUDMedMg1iQ5QK13Bl",
       "timeNote": "Check the rink’s weather updates before leaving."
@@ -1048,6 +1048,21 @@
       "id": "atwater-flea-farmers-market-2027-01-10"
     },
     {
+      "id": "earthworks-beginning-wheel-sunday-mornings-2027-01-10",
+      "title": "Beginning Wheel — Sunday Mornings",
+      "date": "2027-01-10",
+      "startTime": "09:30",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "EarthWorks Studio, 435 W 16th Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Learn to center, shape and glaze pottery on the wheel. No prior experience is needed. This four-week course is for adults 18 and older. Attendance at the first class is required.",
+      "cost": "$195 for four classes. Includes five pounds of clay, glazes and firing. Register by 6 p.m. on January 9.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/beginning-wheel-sunday-mornings",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
+    },
+    {
       "id": "earthworks-clayclub-ufos-tuesday-morning-2027-01-12",
       "title": "ClayClub — UFOs",
       "date": "2027-01-10",
@@ -1133,6 +1148,21 @@
       "sourceName": "City of Atwater — 2027 meeting schedule",
       "sourceUrl": "https://www.atwater.org/wp-content/uploads/2026/12/2027-Regular-Meeting-Schedule-Calendar.pdf",
       "timeNote": "The city lists this date on its annual schedule. Check the meeting agenda before going."
+    },
+    {
+      "id": "earthworks-level-up-wheel-bottles-bud-vases-2027-01-11",
+      "title": "Level Up Wheel — Bottles and Bud Vases",
+      "date": "2027-01-11",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "city": "Merced",
+      "location": "EarthWorks Studio, 435 W 16th Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Make narrow-necked bottles and vases. Intermediate wheel experience equivalent to Next Level Wheel and the ability to work independently are required. This four-week course is for adults 18 and older. Attendance at the first class is required.",
+      "cost": "$175 for four classes. Clay must be purchased separately. Register by 6 p.m. on January 10.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/level-up-wheel-bottles-bud-vases",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
     },
     {
       "id": "merced-county-board-of-supervisors-2027-01-12",
@@ -1262,6 +1292,21 @@
       "sourceUrl": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43399"
     },
     {
+      "id": "earthworks-next-level-wheel-tuesday-evenings-2027-01-12",
+      "title": "Next Level Wheel — Tuesday Evenings",
+      "date": "2027-01-12",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "city": "Merced",
+      "location": "EarthWorks Studio, 435 W 16th Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Practice throwing, trimming and adding handles. Complete Beginning Wheel or have equivalent experience before enrolling. This four-week course is for adults 18 and older. Attendance at the first class is required.",
+      "cost": "$175 for four classes. Clay must be purchased separately. Register by 6 p.m. on January 11.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/next-level-wheel-tuesday-evenings",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
+    },
+    {
       "id": "harvest-time-perishable-food-pickup-2027-01-13",
       "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
       "date": "2027-01-13",
@@ -1346,6 +1391,21 @@
       "cost": "Free. Registration required.",
       "sourceName": "Golden Valley Health Centers",
       "sourceUrl": "https://www.eventbrite.com/e/central-valley-pace-lunch-learn-tickets-2003836303325"
+    },
+    {
+      "id": "earthworks-t-w-een-wheel-wednesday-afternoons-2027-01-13",
+      "title": "Pottery Wheel for Ages 10–17 — Wednesday Afternoons",
+      "date": "2027-01-13",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A four-week pottery course for ages 10–17. Beginners are welcome. Adults must drop off participants and cannot stay during class. Open studio time and makeup sessions are not included.",
+      "cost": "$135 for four classes. Includes five pounds of clay, glazes and firing. Register by 6 p.m. on January 11.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/t-w-een-wheel-wednesday-afternoons",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
     },
     {
       "id": "kids-discovery-science-engineering-biology-2027-01-13",
@@ -1616,6 +1676,36 @@
       "sourceUrl": "https://www.engage.cityofmerced.gov/2027-community-town-halls-strategic-planning-session/widgets/124998/key_dates#43400"
     },
     {
+      "id": "earthworks-beginning-wheel-thursday-evenings-2027-01-14",
+      "title": "Beginning Wheel — Thursday Evenings",
+      "date": "2027-01-14",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "city": "Merced",
+      "location": "EarthWorks Studio, 435 W 16th Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Learn to center, shape and glaze pottery on the wheel. No prior experience is needed. This four-week course is for adults 18 and older. Attendance at the first class is required.",
+      "cost": "$195 for four classes. Includes five pounds of clay, glazes and firing. Register by 6 p.m. on January 13.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/beginning-wheel-thursday-evenings",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
+    },
+    {
+      "id": "earthworks-beginning-wheel-friday-mornings-2027-01-15",
+      "title": "Beginning Wheel — Friday Mornings",
+      "date": "2027-01-15",
+      "startTime": "09:30",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "EarthWorks Studio, 435 W 16th Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Learn to center, shape and glaze pottery on the wheel. No prior experience is needed. This four-week course is for adults 18 and older. Attendance at the first class is required.",
+      "cost": "$195 for four classes. Includes five pounds of clay, glazes and firing. Register by 6 p.m. on January 14.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/beginning-wheel-friday-mornings",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
+    },
+    {
       "id": "conversation-circles-merced-library-2027-01-15",
       "title": "Conversation Circles — English Practice — Merced Main Library",
       "date": "2027-01-15",
@@ -1642,6 +1732,21 @@
       "cost": "Free",
       "sourceName": "Merced County Library",
       "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=21312&month=1&year=2027&day=30&calType=0"
+    },
+    {
+      "id": "earthworks-t-w-een-wheel-friday-mornings-2027-01-15",
+      "title": "Pottery Wheel for Ages 10–17 — Friday Mornings",
+      "date": "2027-01-15",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "EarthWorks ClaySpace, 355 W Main Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "A four-week pottery course for ages 10–17. Beginners are welcome. Adults must drop off participants and cannot stay during class. Open studio time and makeup sessions are not included.",
+      "cost": "$135 for four classes. Includes five pounds of clay, glazes and firing. Register by 6 p.m. on January 14.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/t-w-een-wheel-friday-mornings",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
     },
     {
       "id": "merced-college-healthy-eating-on-a-budget-2027-01-15",
@@ -1770,6 +1875,21 @@
       "cost": "$40 per person. Ticket sales close at 10 p.m. on January 15.",
       "sourceName": "EarthWorks ClaySpace",
       "sourceUrl": "https://www.earthworksclayspace.com/event-details/brunch-club-adult"
+    },
+    {
+      "id": "earthworks-pottery-lab-saturday-mornings-2027-01-16",
+      "title": "Pottery Lab — Saturday Mornings",
+      "date": "2027-01-16",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "city": "Merced",
+      "location": "EarthWorks Studio, 435 W 16th Street, Merced, CA 95340",
+      "category": "Arts & performances",
+      "description": "Work on your own wheel or handbuilding projects with instructor guidance. Previous ceramics experience and the ability to work independently are required. This four-week course is for adults 18 and older. Attendance at the first class is required.",
+      "cost": "$155 for four classes. Clay must be purchased separately. Register by 6 p.m. on January 15.",
+      "sourceName": "EarthWorks ClaySpace",
+      "sourceUrl": "https://www.earthworksclayspace.com/event-details/pottery-lab-saturday-mornings",
+      "timeNote": "First class in a four-week course. See the studio schedule for the remaining classes."
     },
     {
       "id": "nk-designs-scrap-yap-2027-01-16",
