@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:40:32.716084-08:00",
+  "updatedAt": "2027-01-02T09:17:51.922661-08:00",
   "events": [
     {
       "startTime": null,
@@ -796,7 +796,7 @@
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-08",
       "startTime": "19:30",
-      "endTime": null,
+      "endTime": "21:30",
       "city": "Merced",
       "location": "452 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
@@ -1023,7 +1023,7 @@
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-09",
       "startTime": "19:30",
-      "endTime": null,
+      "endTime": "21:30",
       "city": "Merced",
       "location": "452 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
@@ -1082,7 +1082,7 @@
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-10",
       "startTime": "14:00",
-      "endTime": null,
+      "endTime": "16:00",
       "city": "Merced",
       "location": "452 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
@@ -1838,7 +1838,7 @@
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-15",
       "startTime": "19:30",
-      "endTime": null,
+      "endTime": "21:30",
       "city": "Merced",
       "location": "452 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
@@ -2008,7 +2008,7 @@
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-16",
       "startTime": "19:30",
-      "endTime": null,
+      "endTime": "21:30",
       "city": "Merced",
       "location": "452 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
@@ -2080,7 +2080,7 @@
       "title": "Misery at Playhouse Merced",
       "date": "2027-01-17",
       "startTime": "14:00",
-      "endTime": null,
+      "endTime": "16:00",
       "city": "Merced",
       "location": "452 W Main Street, Merced, CA 95340",
       "category": "Arts & performances",
@@ -2785,6 +2785,20 @@
       "timeNote": "The ticket office lists the end time for the doubleheader. Individual game lengths can vary.",
       "sourceName": "UC Merced Athletics ticket office",
       "sourceUrl": "https://tickets.ucmercedbobcats.com/event/mens-and-womens-basketball-vs-san-francisco-stat-z2cimc"
+    },
+    {
+      "id": "love-your-village-donation-drive-merced-2027-01-23",
+      "title": "Love Your Village — Drive-Through Donation Drive",
+      "date": "2027-01-23",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "location": "Parking lot, 1777 G Street, Merced, CA 95340",
+      "city": "Merced",
+      "category": "Community services",
+      "description": "Drop off maternity or baby clothing, diapers, wipes and other pregnancy or infant supplies in the parking lot. The organizer screens donations and accepts new items or approved gently used items in clean, good condition. Car seats must be new and personal care products unopened.",
+      "cost": "Donation drop-off only. The organizer has not listed fees or registration requirements for donors.",
+      "sourceName": "The Positive Pregnancy Journey Organization",
+      "sourceUrl": "https://thepositivepregnancyjourney.onrender.com/?page=events"
     },
     {
       "id": "teen-d-and-d-merced-library-2027-01-23",
@@ -3516,6 +3530,20 @@
       "sourceName": "Buhach Colony Wrestling — RunSignup",
       "sourceUrl": "https://runsignup.com/Race/CA/Atwater/StAnthonysResolutionRun",
       "timeNote": "Postponed from January 2 because of weather. Packet pickup and race-day registration run from 10 to 11:30 a.m. on January 30."
+    },
+    {
+      "id": "lovers-and-fools-merced-2027-01-30",
+      "title": "Lovers & Fools — Merced Medieval Market",
+      "date": "2027-01-30",
+      "startTime": "12:00",
+      "endTime": "17:00",
+      "location": "Cien Ojos Studio, 1740 Canal Street, Merced, CA 95340",
+      "city": "Merced",
+      "category": "Markets & fairs",
+      "description": "Shop for handmade jewelry, costumes and vintage clothing at this market from Fools Faire and Merced Medieval Market. The program includes tabletop games, poetry and live performances. Find additional vendors and craft activities across the street at Luna Luna 209.",
+      "cost": "The organizer has not listed admission prices or age restrictions. Check before visiting. Food, drinks and goods are available for purchase.",
+      "sourceName": "Fools Faire and Merced Medieval Market",
+      "sourceUrl": "https://www.instagram.com/fools_faire/p/DhswdEdAaKO/"
     },
     {
       "id": "horn-photo-merced-wildlife-refuge-2027-01-30",
