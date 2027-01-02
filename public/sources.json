@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:35:01.608193-08:00",
+  "updatedAt": "2027-01-02T08:29:27.955749-08:00",
   "sources": [
     {
       "name": "Merced/Atwater Flea & Farmers Market",
@@ -669,7 +669,7 @@
     {
       "name": "City of Atwater Recreation & Community Events",
       "url": "https://secure.rec1.com/CA/atwater-ca/catalog",
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2027-01-02"
     },
     {
       "name": "The City of Atwater — public Facebook page",
@@ -2539,7 +2539,7 @@
     {
       "name": "City of Merced — council and commission meeting calendar",
       "url": "https://cityofmerced.legistar.com/Calendar.aspx",
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     {
       "name": "City of Merced — council legislation and event permits",
@@ -2804,7 +2804,7 @@
     {
       "name": "Harvest Time — public distribution calendar",
       "url": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html",
-      "lastChecked": "2026-12-29"
+      "lastChecked": "2027-01-02"
     },
     {
       "name": "NK Designs & Gifts — organizer announcement and flyer",
@@ -4975,6 +4975,16 @@
       "name": "VIP Petcare — Merced County Animal Services at Castle",
       "url": "https://locations.vippetcare.com/ca/atwater/2150-shuttle-dr/331/",
       "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Chess Club of Merced — opening weekend schedule",
+      "url": "https://www.facebook.com/groups/513149325390641/posts/29816799824598869/",
+      "lastChecked": "2027-01-02"
+    },
+    {
+      "name": "Merced County Library",
+      "url": "https://www.countyofmerced.com/Calendar.aspx?EID=20525&month=1&year=2027&day=2&calType=0",
+      "lastChecked": "2027-01-02"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:46:22.819837-08:00",
+  "updatedAt": "2027-01-02T08:29:27.955749-08:00",
   "events": [
     {
       "startTime": null,
@@ -34,24 +34,6 @@
       "timeNote": "Final week hours are 1–9 p.m. December 30–31, 1–10 p.m. January 1–2 and 1–9 p.m. on closing day, January 3. Check for weather closures before leaving. Sessions start every 30 minutes and tickets are first come, first served.",
       "sourceName": "The Rink at Castle — Thunderbird Community Partner",
       "sourceUrl": "https://therinkatcastle.com/ice-skating-info"
-    },
-    {
-      "id": "mcswain-hatzer-family-holiday-lights-show-2026",
-      "title": "McSwain Holiday Lights Show",
-      "date": "2026-11-27",
-      "startTime": null,
-      "endTime": null,
-      "allDay": true,
-      "endDate": "2027-01-01",
-      "lightShow": true,
-      "city": "McSwain",
-      "location": "4874 W. State Highway 140, Atwater, CA 95301",
-      "category": "Festivals & community",
-      "description": "See the Hatzer family’s lights synchronized to music. Tune your car radio to 103.5 FM. The show page has directions, videos, and information about requesting songs.",
-      "sourceUrl": "https://community.gamechangersai.org/toydrive/#show",
-      "sourceName": "GameChangers AI — official show page",
-      "cost": "Free to watch.",
-      "timeNote": "The organizer recommends visiting nightly from dusk to midnight, through January 1, 2027."
     },
     {
       "title": "Merced Flea & Farmers Market",
@@ -124,6 +106,20 @@
       "cost": "Previously advertised at $25 plus a $0.63 service fee, with advance registration and nonrefundable prepayment required.",
       "sourceName": "NK Designs & Gifts",
       "sourceUrl": "https://www.nkdesignsgifts.com/events/meditative-art-experience"
+    },
+    {
+      "id": "chess-club-merced-joystiq-open-play-2027-01-02",
+      "title": "Free Open Chess at Joystiq",
+      "date": "2027-01-02",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "city": "Merced",
+      "location": "Joystiq, 325 W Main Street, Merced, CA 95340",
+      "category": "Community",
+      "description": "Join the Chess Club of Merced for open play downtown. All ages and skill levels are welcome, including beginners. The club provides chessboards.",
+      "cost": "Free to play chess.",
+      "sourceName": "Chess Club of Merced — opening weekend schedule",
+      "sourceUrl": "https://www.facebook.com/groups/513149325390641/posts/29816799824598869/"
     },
     {
       "id": "for-local-communities-diapers-2027-01-02",
@@ -3557,6 +3553,79 @@
       "cost": "Prices vary by service. The standard rabies vaccine is $41 à la carte. A $6 medical disposal fee applies per pet and tests have a $1 laboratory fee. Boosters cost extra.",
       "sourceName": "PetVet — Merced community clinic",
       "sourceUrl": "https://locations.petvet.vippetcare.com/ca/merced/882-s-coffee-st/5870/"
+    },
+    {
+      "id": "harvest-time-perishable-food-pickup-2027-02-01",
+      "title": "Harvest Time Perishable Food Pick-Up — Be in Line by 9 a.m.",
+      "date": "2027-02-01",
+      "startTime": null,
+      "endTime": null,
+      "city": "Merced",
+      "location": "Harvest Time, 1155 W 10th Street, Merced, CA 95341",
+      "category": "Community services",
+      "description": "Bring two grocery bags and be in line by 9 a.m. for perishable food pickup at Harvest Time.",
+      "cost": "No charge is listed on the organizer’s distribution calendar.",
+      "timeNote": "9 a.m. is the line cutoff. The organizer has not published pickup start or end times.",
+      "sourceName": "Harvest Time — public distribution calendar",
+      "sourceUrl": "https://www-harvesttimemerced-org.filesusr.com/html/96edcd_acf97bf5fa2edd0dd89c851a234827b1.html"
+    },
+    {
+      "id": "atwater-aerobic-dancerzise-february-2027-02-01",
+      "title": "Aerobic Dancerzise — February Session Begins",
+      "date": "2027-02-01",
+      "startTime": "08:30",
+      "endTime": "09:30",
+      "city": "Atwater",
+      "location": "Atwater Community Center, Andy Longinotti Room, 760 E Bellevue Road, Atwater, CA 95301",
+      "category": "Sports",
+      "description": "Try low-impact dance fitness for all ages. Registration opens at midnight on February 1 for up to 35 participants. Use a computer to set up a city recreation account and register.",
+      "cost": "$35 for the February session.",
+      "sourceName": "City of Atwater Recreation & Community Events",
+      "sourceUrl": "https://secure.rec1.com/CA/atwater-ca/catalog",
+      "timeNote": "The first class is February 1. The session runs weekdays from 8:30 to 9:30 a.m. through February 28, with no class on February 15."
+    },
+    {
+      "id": "atwater-a-matter-of-balance-2027-02-01",
+      "title": "A Matter of Balance — First Class",
+      "date": "2027-02-01",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "city": "Atwater",
+      "location": "Atwater Community Center, Evelyn Chambers Room, 760 E Bellevue Road, Atwater, CA 95301",
+      "category": "Community",
+      "description": "Adults 60 and older can learn practical ways to prevent falls with the Merced County Area Agency on Aging. Register by January 28 at 11:59 p.m. using a computer and a city recreation account. The class is limited to 12 participants.",
+      "cost": "Free. Advance registration required.",
+      "timeNote": "This listing covers the first class. The program runs through March 29, with no class February 15. Confirm the remaining class dates with Atwater Recreation.",
+      "sourceName": "City of Atwater Recreation & Community Events",
+      "sourceUrl": "https://secure.rec1.com/CA/atwater-ca/catalog"
+    },
+    {
+      "id": "teens-movie-merced-library-2027-02-01",
+      "title": "Teens’ Movie — Merced Main Library",
+      "date": "2027-02-01",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "city": "Merced",
+      "location": "Merced Main Library, Teens Department, 2100 O Street, Merced, CA 95340",
+      "category": "Library & learning",
+      "description": "A movie program in the Teens Department for ages 12–18.",
+      "cost": "Free",
+      "sourceName": "Merced County Library",
+      "sourceUrl": "https://www.countyofmerced.com/Calendar.aspx?EID=20525&month=1&year=2027&day=2&calType=0"
+    },
+    {
+      "id": "merced-city-council-regular-meeting-2027-02-01",
+      "title": "Merced City Council Meeting",
+      "date": "2027-02-01",
+      "startTime": "18:00",
+      "endTime": null,
+      "city": "Merced",
+      "location": "City Council Chamber, 2nd floor, Merced Civic Center, 678 W 18th Street, Merced, CA 95340",
+      "category": "Community",
+      "description": "Attend the regular Merced City Council meeting. Check the city calendar for the agenda, any changes and public comment instructions.",
+      "cost": "No fee or advance registration is listed for observers.",
+      "sourceName": "City of Merced — meeting calendar",
+      "sourceUrl": "https://cityofmerced.legistar.com/Calendar.aspx"
     },
     {
       "id": "earthworks-storystudio-a-color-of-his-own-2027-01-17",
